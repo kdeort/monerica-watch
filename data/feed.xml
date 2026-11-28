@@ -4,7 +4,49 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 28 Nov 2026 12:45:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:34:54 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] CryptoSwap — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/cryptoswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">cryptoswap-NEW_LISTING-2026-11-28T18:34:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] FaustSwap — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/faustswap</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">faustswap-NEW_LISTING-2026-11-28T18:34:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Gaine — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/gaine</link>
+      <description>Category: Wallets › Desktop Wallets | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">gaine-NEW_LISTING-2026-11-28T18:34:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] LetMail.in — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/letmail-in</link>
+      <description>Category: Businesses › Email Providers/ Forwarders | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">letmail-in-NEW_LISTING-2026-11-28T18:34:54Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] NeironVPS — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/neironvps</link>
+      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">neironvps-STATUS_CHANGE-2026-11-28T18:34:54Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] NeironVPS — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/neironvps</link>
+      <description>Category: Web Hosting › VPS Hosting | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">neironvps-WARNING_ADDED-2026-11-28T18:34:54Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] FAUST SWAP — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/faust-swap</link>
+      <description>Category: Exchanges › Aggregators | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">faust-swap-REMOVED_LISTING-2026-11-28T18:34:54Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] SwapRouter — Status changed: Admitted → Verified</title>
       <link>https://monerica.com/site/swaprouter</link>
@@ -202,48 +244,6 @@
       <link>https://monerica.com/site/kastelo-traducciones</link>
       <description>Category: Businesses › Local &amp; Professional Services | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">kastelo-traducciones-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] KYCless — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/kycless</link>
-      <description>Category: Other Directories › No KYC Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">kycless-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] LitePay — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/litepay</link>
-      <description>Category: Merchant Services › Integrations | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">litepay-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] MMGen Wallet — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/mmgen-wallet</link>
-      <description>Category: Wallets › Desktop Wallets | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">mmgen-wallet-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] MoneroSMS — Removed from directory (was Scam)</title>
-      <link>https://monerica.com/site/monerosms</link>
-      <description>Category: Phone &amp; SMS › SMS Verification &amp; Virtual Numbers | Removed from directory (was Scam)</description>
-      <guid isPermaLink="false">monerosms-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Philara — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/philara</link>
-      <description>Category: Businesses › Digital Goods/ Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">philara-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Saxemberg — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/saxemberg</link>
-      <description>Category: Nodes › Public Remote Nodes &amp; Operators | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">saxemberg-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] SlowBearDigger — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/slowbeardigger</link>
-      <description>Category: Jobs &amp; Freelancers › Developers &amp; Consultants | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">slowbeardigger-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
     </item>
   </channel>
 </rss>

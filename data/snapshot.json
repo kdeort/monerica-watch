@@ -288,6 +288,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-02-09",
     "description": "Advanced, open-source web-based control panel designed for managing Xray-core server. It offers a user-friendly interface for configuring and monitoring various VPN an",
     "added": "2026-01-15",
     "updated": "2026-11-13"
@@ -520,6 +521,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-08-17",
     "description": "Open-source Rust library and self-hosted payment gateway for accepting Monero (XMR). Tracks payments to subaddresses using only a view key, with no hot wallet.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -765,6 +767,7 @@
       "Sells Tor Exit Hosting"
     ],
     "country": "DE",
+    "founded": "2025-04-13",
     "description": "Hosting provider with fully automated deployment, no authentication, no monitoring.",
     "added": "2025-07-11",
     "updated": "2026-11-12"
@@ -1195,6 +1198,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-03-23",
     "description": "Open-source anti-forensic shell tool that corrupts, renames and deletes files and metadata to prevent data recovery on SSDs and flash drives where secure erase fails.",
     "added": "2025-06-03",
     "updated": "2026-11-13"
@@ -1527,6 +1531,7 @@
     "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-12-02",
     "description": "A native Android Monero wallet application built with Kotlin and Jetpack Compose.",
     "added": "2026-01-26",
     "updated": "2026-11-13"
@@ -1793,6 +1798,7 @@
     "subcategory": "Telegram",
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
+    "founded": "2026-01-14",
     "description": "AutoMonero - Powered by Squad is a public Telegram group about Monero (XMR); a small community chat open to join from the Telegram app or web.",
     "added": "2026-02-21",
     "updated": "2026-10-30"
@@ -2468,6 +2474,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "AE",
+    "founded": "2022-04-07",
     "description": "A Dubai-based digital agency delivering world-class SEO, PPC, and web design services to ambitious brands across the GCC and beyond.",
     "added": "2025-10-31",
     "updated": "2026-11-12"
@@ -3180,6 +3187,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "RU",
+    "founded": "2022-05-05",
     "description": "An open space for events, clubs, concerts, and film screenings\u2014where anyone can share knowledge and connect in a cozy, welcoming setting.",
     "added": "2024-10-15",
     "updated": "2026-11-12"
@@ -3244,6 +3252,7 @@
     "tags": [
       "Sells Sponsorship"
     ],
+    "founded": "2026-05-17",
     "description": "Private search engine with no search history, tracking or profiling. Real web results from Brave and Bing indexes sent through its own servers, with contextual ads only.",
     "added": "2026-11-22",
     "updated": "2026-11-22"
@@ -3486,6 +3495,7 @@
     "subcategory": "Knowledge",
     "categoryUrl": "https://monerica.com/education/knowledge",
     "status": "Admitted",
+    "founded": "2019-11-20",
     "description": "YouTube series of 14 episodes explaining Monero (XMR) privacy weaknesses: ring signatures, decoy selection, remote nodes, timing attacks, and Janus and EAE attacks.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -3990,6 +4000,7 @@
     "categoryUrl": "https://monerica.com/businesses/miscellaneous",
     "status": "Admitted",
     "country": "AR",
+    "founded": "2025-07-30",
     "description": "Sports complex with courts for pickleball, padel and tennis, listed via its Instagram profile.",
     "added": "2025-09-14",
     "updated": "2026-11-10"
@@ -4169,6 +4180,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2014-07-31",
     "description": "Open-source Firefox extension that blocks or fakes JavaScript APIs used for browser fingerprinting, including canvas, WebGL, audio, DOMRect, SVG, screen and navigator.",
     "added": "2025-06-16",
     "updated": "2026-11-13"
@@ -5024,6 +5036,7 @@
     "categoryUrl": "https://monerica.com/businesses/email-providers-forwarders",
     "status": "Admitted",
     "javascript": "None",
+    "founded": "2014-01-29",
     "description": "Free public email hosting service running since 2013, with webmail, SMTP/IMAP access and a range of domain names for addresses. Funded by donations.",
     "added": "2025-08-16",
     "updated": "2026-11-09"
@@ -5937,6 +5950,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2024-10-17",
     "description": "A standalone way to donate in sovereign cryptocurrency : Monero XMR, Bitcoin BTC & June G1",
     "added": "2025-07-29",
     "updated": "2026-11-13"
@@ -6216,6 +6230,29 @@
     "added": "2022-06-22",
     "updated": "2026-11-12"
   },
+  "cryptoswap": {
+    "name": "CryptoSwap",
+    "slug": "cryptoswap",
+    "profileUrl": "https://monerica.com/site/cryptoswap",
+    "website": "https://cryptoswap.is",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Required",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "country": "PA",
+    "founded": "2026-07-30",
+    "description": "Non-custodial crypto swaps routed across DEXs and bridges, signed from your own wallet. BTC to XMR, ETH, USDT, SOL and more, with the route shown on a live quote.",
+    "added": "2026-11-28",
+    "updated": "2026-11-28"
+  },
   "cryptowoo": {
     "name": "CryptoWoo",
     "slug": "cryptowoo",
@@ -6302,6 +6339,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "DE",
+    "founded": "2021-03-31",
     "description": "German website tracking domains blocked by the CUII internet-blocking body, letting users check if they are affected and showing how to get around the blocks.",
     "added": "2025-08-25",
     "updated": "2026-11-12"
@@ -6361,6 +6399,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-06-10",
     "description": "a decentralized, privacy-preserving, multi-party messaging protocol that can be used to build metadata resistant applications.",
     "added": "2025-04-17",
     "updated": "2026-11-12"
@@ -6673,6 +6712,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "DE",
+    "founded": "2022-03-14",
     "description": "Hosting provider in Frankfurt am Main, Germany, offering KVM VPS, dedicated servers, game servers, web hosting, Nextcloud hosting, S3 object storage and colocation.",
     "added": "2024-04-18",
     "updated": "2026-11-12"
@@ -6922,6 +6962,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "CH",
+    "founded": "2011-06-19",
     "description": "Swiss digital rights organization (Digitale Gesellschaft) campaigning on data protection, mass surveillance, facial recognition, e-ID, net neutrality and digital sovereignty.",
     "added": "2025-08-25",
     "updated": "2026-11-12"
@@ -7081,6 +7122,7 @@
     "categoryUrl": "https://monerica.com/nodes/node-software-and-deployment",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-09-03",
     "description": "A docker-compose project to package a Monero node with an advanced monitoring dashboard.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -7200,6 +7242,7 @@
     "subcategory": "Individuals",
     "categoryUrl": "https://monerica.com/non-profits/individuals",
     "status": "Admitted",
+    "founded": "2021-02-10",
     "description": "CoinTr.ee tip page for dragonwolftech, a technology and crypto journalist who covers privacy, cybersecurity and DeFi topics.",
     "added": "2025-03-29",
     "updated": "2026-11-10"
@@ -7229,6 +7272,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-07-12",
     "description": "DroidFS is an open-source Android app for encrypted virtual file systems (gocryptfs, CryFS) with a built-in file explorer, media viewer, encrypted camera, fingerprint unlock.",
     "added": "2025-04-17",
     "updated": "2026-11-12"
@@ -7398,6 +7442,7 @@
     "categoryUrl": "https://monerica.com/nodes/node-software-and-deployment",
     "status": "Verified",
     "javascript": "Optional",
+    "founded": "2025-02-17",
     "description": "Open-source script and GUI that installs a Monero (XMR) full node on Ubuntu/Debian in a few steps, with Tor onion access for mobile wallets, SSH over Tor and ban-list setup.",
     "rating": {
       "average": 5,
@@ -7551,6 +7596,7 @@
     "subcategory": "YouTube Channels (Other Languages)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-other-languages",
     "status": "Admitted",
+    "founded": "2021-02-16",
     "description": "Spanish-language podcast channel discussing Monero and the privacy cryptocurrency space.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -7658,6 +7704,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Required",
+    "founded": "2018-10-03",
     "description": "Ergo is an open-source Qt-based toolkit from the Calm OS project for developing converged applications that adapt across desktop and mobile. GPLv3 licensed.",
     "added": "2025-04-20",
     "updated": "2026-11-13"
@@ -7734,6 +7781,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-10-22",
     "description": "Open-source implementation of ETH-XMR atomic swaps (beta) by Athanor Labs: swapd daemon and swapcli tool to find peers, make and take offers and swap Ethereum for Monero.",
     "added": "2023-09-12",
     "updated": "2026-11-13"
@@ -8082,6 +8130,7 @@
     "categoryUrl": "https://monerica.com/non-profits/miscellaneous",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-05-26",
     "description": "Comparison table of privacy-respecting and open-source cloud storage, file sync and email services, for people moving away from Big Tech providers.",
     "added": "2025-02-28",
     "updated": "2026-11-12"
@@ -8134,10 +8183,10 @@
     "added": "2025-07-29",
     "updated": "2026-11-12"
   },
-  "faust-swap": {
-    "name": "FAUST SWAP",
-    "slug": "faust-swap",
-    "profileUrl": "https://monerica.com/site/faust-swap",
+  "faustswap": {
+    "name": "FaustSwap",
+    "slug": "faustswap",
+    "profileUrl": "https://monerica.com/site/faustswap",
     "website": "https://faustswap.com",
     "category": "Exchanges",
     "subcategory": "Aggregators",
@@ -8153,7 +8202,7 @@
     "founded": "2026-09-08",
     "description": "Privacy-focused cryptocurrency swap aggregator for exchanging XMR and BTC through multiple exchange providers without requiring a user account.",
     "added": "2026-09-11",
-    "updated": "2026-11-12"
+    "updated": "2026-11-28"
   },
   "feather": {
     "name": "Feather",
@@ -8531,6 +8580,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "UA",
+    "founded": "2024-03-12",
     "description": "Open-source Flutter app for managing email users across multiple FastPanel servers and Voiso/CommPeak VoIP clusters. Unfinished work-in-progress project on GitHub.",
     "added": "2025-09-06",
     "updated": "2026-11-12"
@@ -8577,6 +8627,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-07-11",
     "description": "Searchable database and directory of free software, hardware and assets, run by volunteers, with a knowledge base and an onion service for Tor access.",
     "added": "2025-07-06",
     "updated": "2026-11-12"
@@ -8893,6 +8944,23 @@
     "description": "Nonprofit 501(c)(3) refuge providing a safe home, food, veterinary care and enrichment for wolfdogs in need. Also runs an online shop.",
     "added": "2026-01-22",
     "updated": "2026-11-12"
+  },
+  "gaine": {
+    "name": "Gaine",
+    "slug": "gaine",
+    "profileUrl": "https://monerica.com/site/gaine",
+    "website": "https://lab.slitaz.org/gaine/",
+    "category": "Wallets",
+    "subcategory": "Desktop Wallets",
+    "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "country": "CH",
+    "founded": "2007-06-27",
+    "description": "Lightweight Linux desktop wallet in a single GTK 3 window, built in C over monero-wallet-cli and Electrum. Uses a remote node, no blockchain download, optional Bitcoin.",
+    "added": "2026-11-28",
+    "updated": "2026-11-28"
   },
   "gamegram-com": {
     "name": "Gamegram.com",
@@ -9286,6 +9354,7 @@
     "categoryUrl": "https://monerica.com/non-profits/individuals",
     "status": "Admitted",
     "javascript": "None",
+    "founded": "2021-01-19",
     "description": "Personal page of glassez, a hobbyist open-source developer who mainly contributes to the qBittorrent BitTorrent client.",
     "added": "2026-01-11",
     "updated": "2026-11-13"
@@ -9695,6 +9764,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-02-04",
     "description": "Open-source proof-of-concept project building payment channels for Monero (XMR) between merchants and customers; the v1 CLI is archived while it moves to monero-oxide/FCMP++.",
     "added": "2025-10-03",
     "updated": "2026-11-13"
@@ -9851,6 +9921,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "CH",
+    "founded": "2013-07-01",
     "description": "Online butcher shop in Cossonay, Switzerland selling Swiss beef, veal, pork, poultry, lamb, game and dry-aged meats, with delivery around Lausanne or store pickup.",
     "added": "2023-05-24",
     "updated": "2026-11-12"
@@ -10131,6 +10202,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-04-26",
     "description": "A user-friendly all-in-one cross-platform, (uni-curses compatible component, module and uitility) software for orchestrating and debloating your Android devices from unwanted",
     "added": "2025-09-06",
     "updated": "2026-11-12"
@@ -10534,6 +10606,7 @@
       "Sells Tor Exit Hosting"
     ],
     "country": "NL",
+    "founded": "2011-04-13",
     "description": "Hosting provider in Amsterdam and Tallinn offering dedicated servers, KVM VPS, colocation, IP transit and RIPE LIR services on its own AS207083 network.",
     "added": "2025-09-07",
     "updated": "2026-11-12"
@@ -11579,6 +11652,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2017-02-16",
     "description": "Open-source point-of-sale system for accepting Monero (XMR) payments: a progressive web app for phones or tablets plus a server running a view-only wallet.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -11593,6 +11667,7 @@
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
     "country": "US",
+    "founded": "2023-01-07",
     "description": "YouTube channel with Monero (XMR) tutorials: running your own node, solo mining XMR, verifying GUI wallet hashes, vanity addresses and receiving stream donations.",
     "added": "2025-12-22",
     "updated": "2026-11-03"
@@ -11667,6 +11742,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Required",
+    "founded": "2018-06-04",
     "description": "Keyboard Visualizer syncs your OpenRGB lights to music, visualizing audio from any app, site, or game using input or loopback devices.",
     "added": "2025-04-20",
     "updated": "2026-11-13"
@@ -11750,6 +11826,7 @@
     "categoryUrl": "https://monerica.com/mining/software",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-09-09",
     "description": "Extremely high performance Monero (XMR) and Cryptonote Stratum mining protocol proxy.",
     "added": "2023-09-15",
     "updated": "2026-11-13"
@@ -12273,6 +12350,7 @@
     "kycPolicy": "Not Stated",
     "javascript": "Required",
     "country": "FR",
+    "founded": "2026-03-07",
     "description": "Online grocery marketplace of French producers selling vegetables, honey, seeds and artisan products, shipped across France to Mondial Relay pickup points.",
     "added": "2026-11-21",
     "updated": "2026-11-21"
@@ -12474,6 +12552,26 @@
     "added": "2025-09-06",
     "updated": "2026-11-12"
   },
+  "letmail-in": {
+    "name": "LetMail.in",
+    "slug": "letmail-in",
+    "profileUrl": "https://monerica.com/site/letmail-in",
+    "website": "https://LetMail.In",
+    "category": "Businesses",
+    "subcategory": "Email Providers/ Forwarders",
+    "categoryUrl": "https://monerica.com/businesses/email-providers-forwarders",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "Required",
+    "tags": [
+      "Email Not Required"
+    ],
+    "country": "SE",
+    "founded": "2026-10-23",
+    "description": "One-time-purchase @letmail.in email addresses with webmail and IMAP access. Receive-only by default, with optional sending after a separate paid verification.",
+    "added": "2026-11-28",
+    "updated": "2026-11-28"
+  },
   "letters": {
     "name": "Letters",
     "slug": "letters",
@@ -12638,6 +12736,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/integrations",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
+    "founded": "2025-11-28",
     "description": "Hosted Monero payment detection API for merchants, using a view-only wallet and per-customer subaddresses. Non-custodial, webhooks, no server to run. Free plan; Pro \u20ac8/month.",
     "added": "2026-11-21",
     "updated": "2026-11-21"
@@ -12652,6 +12751,7 @@
     "categoryUrl": "https://monerica.com/non-profits/miscellaneous",
     "status": "Admitted",
     "javascript": "Required",
+    "founded": "2018-06-05",
     "description": "LibreTorrent is a free, open-source (copyleft) torrent client for Android with BitTorrent 2.0 and WebTorrent support, available on F-Droid.",
     "added": "2025-01-05",
     "updated": "2026-11-13"
@@ -12756,6 +12856,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-09-07",
     "description": "Self-hostable service that watches a Monero wallet and pushes live donation updates to a JSON wishlist for display on websites.",
     "added": "2023-09-28",
     "updated": "2026-11-13"
@@ -12865,6 +12966,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "IE",
+    "founded": "2024-04-09",
     "description": "VPS hosting in Dublin, Ireland with SSD or HDD storage, hourly or monthly billing and Nostr key login, plus a VPN, managed Nostr relays and Minecraft servers.",
     "added": "2026-11-11",
     "updated": "2026-11-12"
@@ -12933,6 +13035,7 @@
     "subcategory": "Reddit",
     "categoryUrl": "https://monerica.com/communities/reddit",
     "status": "Admitted",
+    "founded": "2021-06-07",
     "description": "Our goal is to establish a safe and easy-to-use person-to-person platform to allow anyone to trade their local currency for Monero, anywhere.",
     "added": "2022-06-22",
     "updated": "2026-03-19"
@@ -12967,6 +13070,7 @@
     "subcategory": "YouTube Channels (Other Languages)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-other-languages",
     "status": "Admitted",
+    "founded": "2023-02-14",
     "description": "Spanish-language educational channel covering Monero mining, wallets, nodes, news, and privacy tools.",
     "added": "2023-08-23",
     "updated": "2026-08-12"
@@ -13143,6 +13247,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-12-01",
     "description": "A self-hosted Monero light-wallet service, allowing for an always-on, immediate use wallet without sync times and with private connectivity over Tor.",
     "added": "2026-01-25",
     "updated": "2026-11-13"
@@ -13193,6 +13298,7 @@
     "categoryUrl": "https://monerica.com/non-profits/research",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-04-10",
     "description": "Madaidan's Insecurities, a blog of in-depth security and privacy evaluations of operating systems, browsers and software, analyzing attack surface and exploit mitigations.",
     "added": "2025-09-10",
     "updated": "2026-11-12"
@@ -13346,6 +13452,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-06-13",
     "description": "Documentation and download site for NekoBox for Android, an open-source sing-box universal proxy toolchain app.",
     "added": "2025-09-08",
     "updated": "2026-11-12"
@@ -13508,6 +13615,7 @@
     "subcategory": "Reddit",
     "categoryUrl": "https://monerica.com/communities/reddit",
     "status": "Admitted",
+    "founded": "2018-03-24",
     "description": "Moonero subreddit (r/Moonero) for sharing Monero (XMR) memes, jokes and humorous images from the community.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -13571,6 +13679,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-12-26",
     "description": "A cross-platform mobile application for communicating with MeshCore LoRa mesh network devices via Bluetooth Low Energy (BLE).",
     "added": "2026-08-08",
     "updated": "2026-11-13"
@@ -13696,6 +13805,7 @@
     "subcategory": "Reddit",
     "categoryUrl": "https://monerica.com/communities/reddit",
     "status": "Admitted",
+    "founded": "2017-05-20",
     "description": "Reddit community r/MoneroMining for discussing Monero (XMR) mining, including CPU mining software, hardware, pools and mining setups.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14013,6 +14123,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Required",
+    "founded": "2023-11-17",
     "description": "Monero transacting and wallet management via the interactive mmgen-xmrwallet command.",
     "added": "2025-04-20",
     "updated": "2026-11-13"
@@ -14166,6 +14277,7 @@
     "categoryUrl": "https://monerica.com/nodes/node-indexes-and-policy-lists",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2024-10-21",
     "description": "GitHub-hosted, GPG-signed ban list of Monero nodes showing abnormal behavior, for use with monerod via --ban-list or bitmonero.conf, signed by several Monero developers.",
     "added": "2025-09-08",
     "updated": "2026-11-12"
@@ -14244,6 +14356,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "BR",
+    "founded": "2022-04-10",
     "description": "Monero (XMR) is the leading cryptocurrency focusing on private, censorship-resistant transactions. Monero transactions are confidential and untraceable.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -14257,6 +14370,7 @@
     "subcategory": "Telegram",
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
+    "founded": "2026-01-14",
     "description": "Telegram channel posting Monero (XMR) news, covering technology, software, mining, exchanges and other topics from the Monero community.",
     "added": "2026-01-11",
     "updated": "2026-10-30"
@@ -14319,6 +14433,7 @@
     "subcategory": "YouTube Channels (English)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
+    "founded": "2019-08-13",
     "description": "Official Monero Community Workgroup channel streaming community meetings, talks, and live discussions.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -14333,6 +14448,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "DK",
+    "founded": "2026-01-14",
     "description": "Danish-language Telegram group for Monero (XMR) users in Denmark to discuss Monero, privacy and the local community.",
     "added": "2026-02-21",
     "updated": "2026-10-30"
@@ -14393,6 +14509,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-09-01",
     "description": "This plugin enables you to give your users access to private Discourse groups and categories for Monero payments.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -14422,6 +14539,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2018-04-09",
     "description": "GitHub organization hosting community-maintained Monero (XMR) projects, including Python and C# RPC libraries, the Monero GUI guide, translations and outreach docs.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -14525,6 +14643,7 @@
     "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
+    "founded": "2017-06-05",
     "description": "Open-source WooCommerce plugin for accepting Monero (XMR) payments in WordPress stores, with wallet-rpc or explorer validation, live price updates and XMR price display.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -14538,6 +14657,7 @@
     "subcategory": "Other",
     "categoryUrl": "https://monerica.com/communities/other",
     "status": "Admitted",
+    "founded": "2024-06-08",
     "description": "X (Twitter) account posting alerts for Monero (XMR) donations to the Monero Community Crowdfunding System (CCS) general fund, with amounts and USD values.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14567,6 +14687,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "DE",
+    "founded": "2019-08-19",
     "description": "German-language Telegram group for Monero (XMR) users in Germany to discuss Monero, privacy and the local community.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14705,6 +14826,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "IL",
+    "founded": "2022-11-27",
     "description": "Hebrew-language Telegram group for discussing Monero (XMR), its use and news, for the Israeli Monero community.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14719,6 +14841,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "IT",
+    "founded": "2018-06-12",
     "description": "Monero Italia is an Italian-language Telegram group for discussing Monero (XMR), news and privacy, open to anyone with Telegram (about 580 members).",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14766,6 +14889,7 @@
     "categoryUrl": "https://monerica.com/media/news-english",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-05-10",
     "description": "Monero news and practical guides to wallets, mining and privacy, plus public nodes, a block explorer, network statistics and pool monitoring.",
     "added": "2026-11-27",
     "updated": "2026-11-27"
@@ -14779,6 +14903,7 @@
     "subcategory": "YouTube Channels (English)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
+    "founded": "2023-01-24",
     "description": "Magazine-style channel covering Monero news, developments, and the privacy cryptocurrency community.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -14824,6 +14949,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2026-02-12",
     "description": "Open-source MCP server that gives AI agents a Monero (XMR) wallet: check balances, create addresses, and send or receive XMR. Read-only by default, sending is opt-in.",
     "added": "2026-03-02",
     "updated": "2026-11-13"
@@ -14853,6 +14979,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-11-06",
     "description": "Free and open-source Android point-of-sale (POS) app for accepting Monero (XMR) payments, with a self-hosted backend, Bluetooth receipt printing and QR/NFC payments.",
     "added": "2025-07-29",
     "updated": "2026-11-13"
@@ -14896,6 +15023,7 @@
     "subcategory": "YouTube Channels (English)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
+    "founded": "2021-08-18",
     "description": "YouTube channel with Monero (XMR) educational videos: the history of Monero, fungibility, atomic swaps, Haveno, Triptych, and Linux GUI wallet and mining guides.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14910,6 +15038,7 @@
     "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-09-27",
     "description": "Open-source Qt desktop app for creating and coordinating Monero (XMR) multisig wallets (e.g. 2-of-3) and multisig transfers between parties, using Tor; Linux AppImage.",
     "added": "2025-10-07",
     "updated": "2026-11-13"
@@ -14924,6 +15053,7 @@
     "categoryUrl": "https://monerica.com/media/youtube-channels-other-languages",
     "status": "Admitted",
     "country": "DE",
+    "founded": "2022-12-07",
     "description": "German-language monthly Monero discussion group (Stammtisch) covering Monero, privacy, and crypto topics.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -14954,6 +15084,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "NL",
+    "founded": "2022-11-27",
     "description": "MoneroNL is a Dutch Monero (XMR) Telegram group for discussion among Monero users in the Netherlands. Conversations are in Dutch, with English by exception.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -14998,6 +15129,7 @@
     "categoryUrl": "https://monerica.com/nodes/node-software-and-deployment",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-03-14",
     "description": "Unofficial Umbrel app for running a Monero (XMR) full node on an Umbrel personal server, with a web dashboard. Open-source on GitHub.",
     "added": "2023-07-26",
     "updated": "2026-11-13"
@@ -15137,6 +15269,7 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "country": "BR",
+    "founded": "2025-05-13",
     "description": "Buy/sell Monero with PIX (Brazil's main payment system) with no KYC. You can also create a personal link to the bot to accept PIX and automatically receive in Monero.",
     "rating": {
       "average": 3,
@@ -15155,6 +15288,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "PL",
+    "founded": "2022-11-28",
     "description": "Polish-language Telegram group (moneroPL) for Monero (XMR) users in Poland to discuss Monero, privacy and the local community.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -15226,6 +15360,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "RU",
+    "founded": "2019-11-15",
     "description": "Russian-language Telegram group for Monero (XMR) discussion and questions, linked to XMR.RU, with a separate news thread, off-topic chat and a SimpleX group.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -15326,6 +15461,7 @@
     "subcategory": "Social Media (Twitter)",
     "categoryUrl": "https://monerica.com/media/social-media-twitter",
     "status": "Admitted",
+    "founded": "2021-08-23",
     "description": "An active, project-focused Monero workgroup that provides services to the Monero community.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -15339,6 +15475,7 @@
     "subcategory": "YouTube Channels (English)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
+    "founded": "2021-05-01",
     "description": "YouTube channel of Monero Space, a Monero (XMR) community focused on projects and outreach, with videos for people who want to learn about and contribute to Monero.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -15353,6 +15490,7 @@
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
     "country": "ES",
+    "founded": "2020-12-20",
     "description": "Spanish-language Telegram group about Monero (XMR) for Spanish speakers, linked to getmonero.org/es, a Spanish mining group and the #moneroes Matrix room.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -15413,6 +15551,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-05-06",
     "description": "Open-source Python desktop wallet for Windows, Mac and Linux that automatically pays recurring Monero (XMR) subscriptions using the Monero Payment Request Protocol.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -15533,6 +15672,7 @@
     "subcategory": "YouTube Channels (English)",
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
+    "founded": "2020-11-12",
     "description": "Monero-focused channel featuring interviews, talks, and privacy cryptocurrency coverage.",
     "added": "2022-06-22",
     "updated": "2026-08-12"
@@ -15574,6 +15714,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-04-17",
     "description": "CUDA-accelerated tool that generates Monero vanity wallet addresses matching user-specified patterns on NVIDIA GPUs.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -15655,6 +15796,7 @@
     "subcategory": "Integrations",
     "categoryUrl": "https://monerica.com/merchant-services/integrations",
     "status": "Admitted",
+    "founded": "2023-09-23",
     "description": "WordPress plugin for WooCommerce stores to accept Monero (XMR) payments, verified via monero-wallet-rpc or a wallet address and viewkey with the xmrchain.net explorer.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -15668,6 +15810,7 @@
     "subcategory": "Telegram",
     "categoryUrl": "https://monerica.com/communities/telegram",
     "status": "Admitted",
+    "founded": "2018-02-11",
     "description": "Telegram group for the Monero (XMR) community with over 16,000 members, linking to GetMonero.org, r/Monero and the CCS funding page.",
     "added": "2025-08-24",
     "updated": "2026-10-30"
@@ -15697,6 +15840,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-03-15",
     "description": "Open-source C# (.NET) library for interacting with Monero (XMR) daemon and wallet RPCs, published on NuGet as MoneroNet by the btcpay-monero project. MIT licensed.",
     "added": "2026-04-01",
     "updated": "2026-11-13"
@@ -15711,6 +15855,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-05-24",
     "description": "Sign a message/file with GPG and include the current Monero block stats at the bottom.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -15854,6 +15999,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-01-23",
     "description": "Open-source command-line tool that automates churning Monero (XMR) through monero-wallet-rpc, creating accounts and moving funds between them with randomized delays.",
     "added": "2025-02-16",
     "updated": "2026-11-13"
@@ -15868,6 +16014,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-04-02",
     "description": "Open-source Discord bot with Monero (XMR) commands for price, price charts, transaction, block and network info, plus prices for other cryptocurrencies.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -15900,6 +16047,7 @@
     "tags": [
       "API Available"
     ],
+    "founded": "2022-08-21",
     "description": "Open-source API for accepting Monero (XMR) payments, with invoice creation, wallet sync status endpoints and interactive API docs for merchant integration.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -15980,6 +16128,7 @@
     "categoryUrl": "https://monerica.com/nodes/node-software-and-deployment",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2025-12-27",
     "description": "MoneroDroid is an open-source Android app for running a full or pruned Monero (XMR) node on a phone, with SD card storage, background service and start on boot.",
     "added": "2026-01-27",
     "updated": "2026-11-13"
@@ -16171,6 +16320,7 @@
     "subcategory": "Reddit",
     "categoryUrl": "https://monerica.com/communities/reddit",
     "status": "Admitted",
+    "founded": "2023-02-10",
     "description": "Reddit community (r/MoneroMeansMoney) for off-topic and casual discussion among Monero (XMR) holders and users.",
     "added": "2025-12-18",
     "updated": "2026-10-30"
@@ -16238,6 +16388,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
     "status": "Admitted",
     "javascript": "Required",
+    "founded": "2021-03-08",
     "description": "Open-source (GPLv3) standalone Monero (XMR) payment processor for receiving and sending payments, run as a self-hosted gateway for e-commerce sites.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -17171,17 +17322,21 @@
     "name": "NeironVPS",
     "slug": "neironvps",
     "profileUrl": "https://monerica.com/site/neironvps",
-    "website": "https://neironvps.com",
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "javascript": "Optional",
     "country": "US",
     "founded": "2011-11-03",
     "description": "VPS hosting provider with NVMe Linux and Windows VPS plans and dedicated servers in Switzerland and Central Europe, plus free site migration and 24/7 support.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2025-09-07",
-    "updated": "2026-11-12"
+    "updated": "2026-11-28"
   },
   "neromail": {
     "name": "NeroMail",
@@ -18204,6 +18359,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2016-04-06",
     "description": "Currently available Monero blockchain explorers have several limitations which are of special importance to privacy-oriented users.",
     "added": "2025-09-08",
     "updated": "2026-11-13"
@@ -18979,6 +19135,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2026-03-15",
     "description": "A lightweight, fully self-hosted Point-of-Sale (POS) backend and embeddable checkout widget for accepting Monero (XMR) payments.",
     "added": "2026-03-19",
     "updated": "2026-11-13"
@@ -19428,6 +19585,7 @@
     "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2026-01-21",
     "description": "Person-to-person crypto swap service run by a Bitcointalk user, handling each deal manually for XMR, BTC, LTC, ETH, ZEC, SOL, XRP and ADA for a flat 5% fee.",
     "added": "2026-01-15",
     "updated": "2026-11-12"
@@ -19475,6 +19633,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2017-02-01",
     "description": "Pimux.de is a free XMPP chat server on the decentralized, federated Jabber network. No IP logging; files and messages auto-delete after 30 days. Signup by invite.",
     "added": "2025-06-20",
     "updated": "2026-11-12"
@@ -19526,6 +19685,7 @@
     "categoryUrl": "https://monerica.com/nodes/node-software-and-deployment",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-04-11",
     "description": "Free open-source tool suite for running a full or pruned Monero (XMR) node on Raspberry Pi and other ARM64 hardware, with web interface, Tor/I2P and block explorer.",
     "added": "2025-07-14",
     "updated": "2026-11-13"
@@ -19581,6 +19741,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-11-11",
     "description": "Piped is an open-source (AGPLv3) alternative YouTube frontend for watching videos and listening to content without YouTube's tracking, with public instances.",
     "added": "2025-04-17",
     "updated": "2026-11-12"
@@ -19595,6 +19756,7 @@
     "categoryUrl": "https://monerica.com/businesses/ai-services",
     "status": "Admitted",
     "kycPolicy": "Not Stated",
+    "founded": "2026-08-05",
     "description": "Index of open-weight AI models shared as torrents and magnet links, with checksums and a provenance log so models stay available independent of any single platform.",
     "added": "2026-11-15",
     "updated": "2026-11-15"
@@ -19860,6 +20022,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-03-22",
     "description": "Port Authority is a Firefox add-on that blocks websites from using JavaScript to port scan your computer or internal network and blocks LexisNexis tracking scripts.",
     "added": "2025-03-29",
     "updated": "2026-11-13"
@@ -20054,6 +20217,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "None",
+    "founded": "2020-12-26",
     "description": "privacy.sexy is a free, open-source tool that applies privacy and security settings on Windows, macOS and Linux.",
     "added": "2025-01-09",
     "updated": "2026-11-10"
@@ -20635,6 +20799,7 @@
     "categoryUrl": "https://monerica.com/non-profits/individuals",
     "status": "Admitted",
     "country": "UA",
+    "founded": "2025-03-22",
     "description": "An Ukrainian open source developer who is involved in multiple projects like TGcrawl and uptime monitor.",
     "added": "2025-03-23",
     "updated": "2025-07-16"
@@ -21166,6 +21331,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-03-15",
     "description": "Open-source Android gallery app built with Jetpack Compose for browsing and organizing photos and videos. Available on F-Droid, Google Play and GitHub.",
     "added": "2025-11-28",
     "updated": "2026-11-13"
@@ -21775,6 +21941,7 @@
     "categoryUrl": "https://monerica.com/businesses/clothing-apparel-and-accessories",
     "status": "Admitted",
     "country": "DE",
+    "founded": "2021-05-06",
     "description": "German online clothing shop with apparel for Swabians, printed with sayings in the Swabian dialect.",
     "added": "2025-03-26",
     "updated": "2026-10-30"
@@ -22253,26 +22420,26 @@
     "name": "ShadowRelay",
     "slug": "shadowrelay",
     "profileUrl": "https://monerica.com/site/shadowrelay",
-    "website": "https://shadowrelay.org/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://zukxzs5lvvwl2wuxlupgk6pyfmbt4nkhsk3epi5fff5a44gh7ckbvtid.onion"
-      }
-    ],
-    "category": "VPNs & Proxies",
-    "subcategory": "Jurisdiction Not Disclosed",
-    "categoryUrl": "https://monerica.com/vpns/jurisdiction-not-disclosed",
+    "website": "https://shadowrelay.info",
+    "category": "Web Hosting",
+    "subcategory": "Offshore & Privacy Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/offshore",
     "status": "Admitted",
     "javascript": "None",
+    "tags": [
+      "API Available",
+      "DMCA Ignored",
+      "Email Not Required"
+    ],
+    "country": "SC",
     "founded": "2026-01-08",
-    "description": "VPN with no email or username, just a 4-word token. WireGuard tunnels with shared exit IPs. EU and US servers. Onion mirror available.",
+    "description": "No-KYC KVM VPS and RDP in 32 locations with 1 Gbps+ ports, a failover proxy network that hides your server's real IP, and domain registration.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2026-01-21",
-    "updated": "2026-11-10"
+    "updated": "2026-11-28"
   },
   "shadowswap": {
     "name": "Shadowswap",
@@ -22511,6 +22678,7 @@
     "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2018-05-08",
     "description": "Free open-source companion app for Monerujo that turns a spare offline phone into a DIY Bluetooth hardware wallet for signing Monero (XMR) transactions. On F-Droid and GitHub.",
     "added": "2025-07-11",
     "updated": "2026-11-13"
@@ -23034,6 +23202,7 @@
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "country": "EE",
+    "founded": "2024-12-22",
     "description": "No KYC, privacy-focused hosting provider founded in Ukraine. Legal entity in Estonia, offers KVM VPS in Europe.",
     "added": "2023-10-01",
     "updated": "2026-11-12"
@@ -23152,6 +23321,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-09-03",
     "description": "Free, open-source YouTube client for Android TV and set-top boxes with up to 8K playback, casting from phones and support for devices without Google services.",
     "added": "2025-01-23",
     "updated": "2026-11-13"
@@ -23926,6 +24096,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-09-15",
     "description": "Open-source GitHub project that packages the Monero (XMR) daemon, monerod, as a service for StartOS (formerly EmbassyOS), with build instructions.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -24201,6 +24372,7 @@
       "Owns Physical Servers"
     ],
     "country": "PL",
+    "founded": "2025-02-15",
     "description": "VPS hosting on AMD Ryzen servers with NVMe SSD storage and DDoS protection, in Poland, the USA and Singapore.",
     "added": "2025-06-30",
     "updated": "2026-11-12"
@@ -24366,6 +24538,7 @@
       "Account Not Required",
       "API Available"
     ],
+    "founded": "2026-11-06",
     "description": "Instant crypto swaps across 21 coins and networks including BTC, XMR, LTC, USDT and PIVX. Floating rates, itemized fees shown before you send, and swap tracking by ID.",
     "added": "2026-11-10",
     "updated": "2026-11-17"
@@ -24430,6 +24603,7 @@
     "subcategory": "Bots",
     "categoryUrl": "https://monerica.com/exchanges/bots",
     "status": "Admitted",
+    "founded": "2025-10-24",
     "description": "Mini-app on Telegram that allows you to exchange Monero (XMR) for over a thousand different cryptocurrencies, fast, simple and no registration required.",
     "added": "2025-10-03",
     "updated": "2026-07-24"
@@ -25051,6 +25225,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "CH",
+    "founded": "2021-10-19",
     "description": "Swiss online dealer selling gold, silver, platinum, palladium and rhodium bars and coins, with vault storage in Zurich.",
     "added": "2025-09-09",
     "updated": "2026-11-12"
@@ -25217,6 +25392,7 @@
     "subcategory": "Job Boards",
     "categoryUrl": "https://monerica.com/jobs/job-boards",
     "status": "Admitted",
+    "founded": "2021-04-26",
     "description": "Telegram group for Monero (XMR) jobs and proposals, where members post and find paid work in XMR. Running since 2018.",
     "added": "2022-06-22",
     "updated": "2026-10-30"
@@ -25292,6 +25468,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "IL",
+    "founded": "2026-10-15",
     "description": "Yurts in the forest of Amirim, Galilee, Israel. Family-run, kosher-friendly and dog friendly. Book direct, and contact the hosts before booking.",
     "added": "2026-11-07",
     "updated": "2026-11-12"
@@ -25337,6 +25514,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "UA",
+    "founded": "2024-08-27",
     "description": "Open-source Android app that indexes Telegram channels by scanning reposts and maps the connections between channels, with relation graphs and statistics.",
     "added": "2025-09-06",
     "updated": "2026-11-12"
@@ -25469,6 +25647,7 @@
     "categoryUrl": "https://monerica.com/media/youtube-channels-english",
     "status": "Admitted",
     "country": "US",
+    "founded": "2023-05-03",
     "description": "Envisions a future where money can not be controlled or manipulated by any person, institution, or nation",
     "added": "2022-06-22",
     "updated": "2026-02-16"
@@ -25616,6 +25795,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2022-01-07",
     "description": "Open-source, noncustodial livestream tipping service for Monero (XMR) that lets streamers receive XMR tips from viewers. Self-hostable code on GitHub.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -26413,6 +26593,7 @@
     "categoryUrl": "https://monerica.com/businesses/accounting-and-legal-services",
     "status": "Admitted",
     "country": "DE",
+    "founded": "2021-01-24",
     "description": "Criminal defense and tax law firm in Dresden, Germany (Michael van Eckert): white-collar, tax, drug, IT and cybercrime cases and asset forfeiture.",
     "added": "2025-04-08",
     "updated": "2026-11-10"
@@ -26788,6 +26969,7 @@
     "subcategory": "Jurisdiction Not Disclosed",
     "categoryUrl": "https://monerica.com/vpns/jurisdiction-not-disclosed",
     "status": "Admitted",
+    "founded": "2025-06-16",
     "description": "Telegram-based VPN. Multihop, no logs, DPI-resistant protocols (VLESS, AmneziaWG, SS, Trojan, VMESS), advanced security practices.",
     "added": "2025-09-18",
     "updated": "2026-11-03"
@@ -26953,6 +27135,7 @@
       ]
     },
     "country": "HK",
+    "founded": "2025-09-28",
     "description": "Virtual prepaid Visa and Mastercard for online and in-store spending, usable with Apple Pay and Google Pay. Email-only signup and cards issued in about 10 minutes.",
     "added": "2026-11-25",
     "updated": "2026-11-25"
@@ -27046,6 +27229,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2016-02-27",
     "description": "Free, open-source webcam app for Windows, Linux and Android with multiple camera support, video effects, a virtual camera and live streaming to Twitch and YouTube.",
     "added": "2025-05-27",
     "updated": "2026-11-12"
@@ -27605,6 +27789,7 @@
     "categoryUrl": "https://monerica.com/businesses/proxy-shopping",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2024-07-23",
     "description": "Open-source guide to buying Amazon products with Monero (XMR) via XMR Bazaar, and to earning XMR by purchasing Amazon wishlist items for other users.",
     "added": "2026-01-22",
     "updated": "2026-11-12"
@@ -27681,6 +27866,7 @@
     "subcategory": "Miscellaneous",
     "categoryUrl": "https://monerica.com/non-profits/miscellaneous",
     "status": "Admitted",
+    "founded": "2021-11-17",
     "description": "Web app for finding people and projects that accept Monero (XMR) donations, so users can donate XMR and help out.",
     "added": "2025-05-26",
     "updated": "2026-10-30"
@@ -27850,6 +28036,7 @@
     "categoryUrl": "https://monerica.com/utilities/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-09-28",
     "description": "Open-source CLI for trustless Bitcoin-to-Monero (BTC to XMR) atomic swaps by COMIT. Now archived and unmaintained; development continues in the eigenwallet fork.",
     "added": "2023-09-12",
     "updated": "2026-11-13"
@@ -28016,6 +28203,7 @@
     "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-03-12",
     "description": "No-KYC travel eSIMs for 200+ countries, LBMA .9999 gold and silver bullion with insured delivery, and a sandboxed privacy AI assistant with pay-per-session access.",
     "added": "2026-11-23",
     "updated": "2026-11-23"
@@ -28069,6 +28257,7 @@
     "categoryUrl": "https://monerica.com/cards/gift-cards",
     "status": "Scam",
     "warning": "Listed as a scam: do not use.",
+    "founded": "2026-09-24",
     "description": "Digital gift cards for Amazon, Steam, Apple, Uber, Netflix and 30+ other brands, plus prepaid Visa and Mastercard, with guest checkout and optional email delivery.",
     "added": "2026-11-15",
     "updated": "2026-11-15"
@@ -28446,6 +28635,7 @@
     "categoryUrl": "https://monerica.com/mining/software",
     "status": "Verified",
     "javascript": "Optional",
+    "founded": "2017-04-15",
     "description": "High-performance, open source CPU/GPU miner for RandomX, KawPow, CryptoNight, AstroBWT & GhostRider. Official builds for Windows, Linux, macOS & FreeBSD.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -28460,6 +28650,7 @@
     "categoryUrl": "https://monerica.com/mining/software",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-11-13",
     "description": "XMRig for Android App uses android arm/x86 version of XMRig to run on mobile (for Android)",
     "added": "2022-06-22",
     "updated": "2026-11-12"
@@ -28633,6 +28824,7 @@
     "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2021-07-18",
     "description": "A simple, easily deployable, lightweight Monero payment processor that connects to your own Monero node.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
@@ -28720,6 +28912,7 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "US",
+    "founded": "2023-04-26",
     "description": "Self-hosted, open-source Monero (XMR) payment gateway for web stores. Runs in Docker, uses view-only wallets and an HTTP API to create invoices and send payment callbacks.",
     "added": "2023-10-16",
     "updated": "2026-11-13"
@@ -28734,6 +28927,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2023-12-26",
     "description": "XPL-EX (XPrivacyLua EX) is an open-source Xposed privacy manager for Android 6+ that spoofs device identifiers and feeds apps fake data to block tracking and fingerprinting.",
     "added": "2026-01-25",
     "updated": "2026-11-13"
@@ -28748,6 +28942,7 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "javascript": "Optional",
+    "founded": "2020-11-09",
     "description": "Xray-core is an open-source network proxy platform by Project X (XTLS), origin of the XTLS and REALITY protocols, used to build proxy and VPN tools.",
     "added": "2026-01-15",
     "updated": "2026-11-12"
@@ -29241,6 +29436,7 @@
       "API Available",
       "Email Not Required"
     ],
+    "founded": "2026-09-05",
     "description": "Instant crypto swaps across 196 pairs with signed quotes and receipts, refund address protection and a Tor onion mirror.",
     "added": "2026-11-26",
     "updated": "2026-11-26"

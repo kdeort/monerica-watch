@@ -1,13 +1,23 @@
 {
-  "generated": "2026-11-28T11:27:19Z",
-  "total": 1456,
+  "generated": "2026-11-28T18:34:31Z",
+  "total": 1459,
   "verified": 293,
-  "admitted": 1010,
+  "admitted": 1012,
   "questionable": 94,
-  "scam": 59,
-  "no_kyc": 379,
-  "tor_enabled": 155,
+  "scam": 60,
+  "no_kyc": 380,
+  "tor_enabled": 154,
   "active_warnings": [
+    {
+      "name": "NeironVPS",
+      "slug": "neironvps",
+      "profileUrl": "https://monerica.com/site/neironvps",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-11-28"
+    },
     {
       "name": "67.tax",
       "slug": "67-tax",
@@ -495,16 +505,6 @@
       "category": "Businesses \u203a Precious Metals",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-11-12"
-    },
-    {
-      "name": "Bull Miners",
-      "slug": "bull-miners",
-      "profileUrl": "https://monerica.com/site/bull-miners",
-      "category": "Businesses \u203a Electronics/ Computer Hardware",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-11-12"
     }

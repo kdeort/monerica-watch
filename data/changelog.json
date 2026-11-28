@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "CryptoSwap",
+    "slug": "cryptoswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/cryptoswap",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "FaustSwap",
+    "slug": "faustswap",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/faustswap",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Gaine",
+    "slug": "gaine",
+    "category": "Wallets \u203a Desktop Wallets",
+    "profileUrl": "https://monerica.com/site/gaine",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "LetMail.in",
+    "slug": "letmail-in",
+    "category": "Businesses \u203a Email Providers/ Forwarders",
+    "profileUrl": "https://monerica.com/site/letmail-in",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "NeironVPS",
+    "slug": "neironvps",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/neironvps",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "NeironVPS",
+    "slug": "neironvps",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/neironvps",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-11-28T18:34:54Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "FAUST SWAP",
+    "slug": "faust-swap",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/faust-swap",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-11-28T06:54:36Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1928,75 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps",
     "profileUrl": "https://monerica.com/site/swapnoir",
     "detail": "Added to directory (Status: Admitted, KYC: Shotgun KYC)"
-  },
-  {
-    "timestamp": "2026-11-04T00:35:00Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "WebMonero",
-    "slug": "webmonero",
-    "category": "Wallets \u203a Web & Browser Wallets",
-    "profileUrl": "https://monerica.com/site/webmonero",
-    "detail": "Status changed: Scam \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-03T18:37:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "EasynodeDroid",
-    "slug": "easynodedroid",
-    "category": "Nodes \u203a Node Software & Deployment",
-    "profileUrl": "https://monerica.com/site/easynodedroid",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-03T18:37:35Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "FleetProxy.io",
-    "slug": "fleetproxy-io",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/fleetproxy-io",
-    "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-03T18:37:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Freedomia",
-    "slug": "freedomia",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/freedomia",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-03T18:37:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "moos",
-    "slug": "moos",
-    "category": "Utilities \u203a Open Source Projects",
-    "profileUrl": "https://monerica.com/site/moos",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-03T18:37:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "XMRadar",
-    "slug": "xmradar",
-    "category": "Utilities \u203a Open Source Projects",
-    "profileUrl": "https://monerica.com/site/xmradar",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-03T18:37:35Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "AnyCOLO",
-    "slug": "anycolo",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/anycolo",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]
