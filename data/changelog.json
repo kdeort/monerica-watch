@@ -1,5 +1,395 @@
 [
   {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AnonMarket",
+    "slug": "anonmarket",
+    "category": "Businesses \u203a Marketplaces",
+    "profileUrl": "https://monerica.com/site/anonmarket",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "BuyUKeSIM",
+    "slug": "buyukesim",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/buyukesim",
+    "detail": "Added to directory (Status: Verified, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Nodecode",
+    "slug": "nodecode",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/nodecode",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SyntheticSwap",
+    "slug": "syntheticswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/syntheticswap",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "0kyc",
+    "slug": "0kyc",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/0kyc",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Agorist Market",
+    "slug": "agorist-market",
+    "category": "Other Directories \u203a Business Directories",
+    "profileUrl": "https://monerica.com/site/agorist-market",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Antikyc",
+    "slug": "antikyc",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/antikyc",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Antiswap",
+    "slug": "antiswap",
+    "category": "Other Directories \u203a Exchange Monitors",
+    "profileUrl": "https://monerica.com/site/antiswap",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Bank Exit",
+    "slug": "bank-exit",
+    "category": "Other Directories \u203a Business Directories",
+    "profileUrl": "https://monerica.com/site/bank-exit",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Bitcoin VPS",
+    "slug": "bitcoin-vps",
+    "category": "Other Directories \u203a Business Directories",
+    "profileUrl": "https://monerica.com/site/bitcoin-vps",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "BitList",
+    "slug": "bitlist",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/bitlist",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Buy UK eSIM",
+    "slug": "buy-uk-esim",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/buy-uk-esim",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Cryptwerk",
+    "slug": "cryptwerk",
+    "category": "Other Directories \u203a Business Directories",
+    "profileUrl": "https://monerica.com/site/cryptwerk",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Donate Monero",
+    "slug": "donate-monero",
+    "category": "Other Directories \u203a Miscellaneous",
+    "profileUrl": "https://monerica.com/site/donate-monero",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Heroes of Hyperinflation",
+    "slug": "heroes-of-hyperinflation",
+    "category": "Other Directories \u203a Business Directories",
+    "profileUrl": "https://monerica.com/site/heroes-of-hyperinflation",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "IsItKYC",
+    "slug": "isitkyc",
+    "category": "Other Directories \u203a Exchange Monitors",
+    "profileUrl": "https://monerica.com/site/isitkyc",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "KYCnone",
+    "slug": "kycnone",
+    "category": "Other Directories \u203a Exchange Monitors",
+    "profileUrl": "https://monerica.com/site/kycnone",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "KYCnot.me",
+    "slug": "kycnot-me",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/kycnot-me",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "KycNotList",
+    "slug": "kycnotlist",
+    "category": "Other Directories \u203a Exchange Monitors",
+    "profileUrl": "https://monerica.com/site/kycnotlist",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monereo",
+    "slug": "monereo",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/monereo",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Community Index",
+    "slug": "monero-community-index",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/monero-community-index",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Directory",
+    "slug": "monero-directory",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/monero-directory",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Eco system",
+    "slug": "monero-eco-system",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/monero-eco-system",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Friendly",
+    "slug": "monero-friendly",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/monero-friendly",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Tier List",
+    "slug": "monero-tier-list",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/monero-tier-list",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "MoneroDir",
+    "slug": "monerodir",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/monerodir",
+    "detail": "Removed from directory (was Scam)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "MoneroIndex.com",
+    "slug": "moneroindex-com",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/moneroindex-com",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Moneroist",
+    "slug": "moneroist",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/moneroist",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "MoneroMaps",
+    "slug": "moneromaps",
+    "category": "Other Directories \u203a Business Directories",
+    "profileUrl": "https://monerica.com/site/moneromaps",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "MoneroShameList.com",
+    "slug": "moneroshamelist-com",
+    "category": "Other Directories \u203a Miscellaneous",
+    "profileUrl": "https://monerica.com/site/moneroshamelist-com",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "NULL_ROUTE Privacy Directory",
+    "slug": "null-route-privacy-directory",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/null-route-privacy-directory",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "OrangeFren",
+    "slug": "orangefren",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/orangefren",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Private Coffee",
+    "slug": "private-coffee",
+    "category": "Other Directories \u203a Miscellaneous",
+    "profileUrl": "https://monerica.com/site/private-coffee",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "SwapRaven",
+    "slug": "swapraven",
+    "category": "Other Directories \u203a Exchange Monitors",
+    "profileUrl": "https://monerica.com/site/swapraven",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "VPS Price Tracker",
+    "slug": "vps-price-tracker",
+    "category": "Other Directories \u203a Miscellaneous",
+    "profileUrl": "https://monerica.com/site/vps-price-tracker",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "XMR Land",
+    "slug": "xmr-land",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/xmr-land",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "XMR List",
+    "slug": "xmr-list",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/xmr-list",
+    "detail": "Removed from directory (was Scam)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "xmr.club",
+    "slug": "xmr-club",
+    "category": "Other Directories \u203a No KYC Services",
+    "profileUrl": "https://monerica.com/site/xmr-club",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-11-29T18:38:11Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "XMRHub",
+    "slug": "xmrhub",
+    "category": "Other Directories \u203a Monero Directories",
+    "profileUrl": "https://monerica.com/site/xmrhub",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
     "timestamp": "2026-11-29T00:41:33Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1608,395 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps",
     "profileUrl": "https://monerica.com/site/0trace",
     "detail": "Status changed: Questionable \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "0trace",
-    "slug": "0trace",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/0trace",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "KYC_CHANGE",
-    "severity": "high",
-    "name": "Bitcoin2Monero",
-    "slug": "bitcoin2monero",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/bitcoin2monero",
-    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Rare KYC"
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "FreeSocks",
-    "slug": "freesocks",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/freesocks",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Internet Privacy Foundation",
-    "slug": "internet-privacy-foundation",
-    "category": "Non-Profits \u203a Activism",
-    "profileUrl": "https://monerica.com/site/internet-privacy-foundation",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "LateLune",
-    "slug": "latelune",
-    "category": "Businesses \u203a Pornography & Adult Products",
-    "profileUrl": "https://monerica.com/site/latelune",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "NOWPayments",
-    "slug": "nowpayments",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/nowpayments",
-    "detail": "KYC policy changed: Not Stated \u2192 Rare KYC"
-  },
-  {
-    "timestamp": "2026-11-08T00:36:04Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Bitcoin2Monero",
-    "slug": "bitcoin2monero",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/bitcoin2monero",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-08T00:36:04Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SilentSIMs",
-    "slug": "silentsims",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/silentsims",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-08T00:36:04Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Silo",
-    "slug": "silo",
-    "category": "Exchanges \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/silo",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-08T00:36:04Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Teva Galilee & Arts",
-    "slug": "teva-galilee-and-arts",
-    "category": "Businesses \u203a Travel & Accommodation",
-    "profileUrl": "https://monerica.com/site/teva-galilee-and-arts",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-07T18:27:56Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Rdp.Vision",
-    "slug": "rdp-vision",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/rdp-vision",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-07T06:40:36Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "CryptoPostage",
-    "slug": "cryptopostage",
-    "category": "Businesses \u203a Postage & Shipping Services",
-    "profileUrl": "https://monerica.com/site/cryptopostage",
-    "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-07T06:40:36Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Monero Miner",
-    "slug": "monero-miner",
-    "category": "Mining \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/monero-miner",
-    "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-07T06:40:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "xmr.fan",
-    "slug": "xmr-fan",
-    "category": "Utilities \u203a Open Source Projects",
-    "profileUrl": "https://monerica.com/site/xmr-fan",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-07T00:36:25Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Monero Miner",
-    "slug": "monero-miner",
-    "category": "Mining \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/monero-miner",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-07T00:36:25Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "sms.lease",
-    "slug": "sms-lease",
-    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-    "profileUrl": "https://monerica.com/site/sms-lease",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-06T18:40:00Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "0trace",
-    "slug": "0trace",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/0trace",
-    "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-06T18:40:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "DataPasa",
-    "slug": "datapasa",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/datapasa",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-11-06T18:40:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Fasting Host",
-    "slug": "fasting-host",
-    "category": "Web Hosting \u203a Cloud & Web Hosting Providers",
-    "profileUrl": "https://monerica.com/site/fasting-host",
-    "detail": "Added to directory (Status: Admitted, KYC: Shotgun KYC)"
-  },
-  {
-    "timestamp": "2026-11-06T18:40:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Localmonero.io",
-    "slug": "localmonero-io",
-    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
-    "profileUrl": "https://monerica.com/site/localmonero-io",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-06T18:40:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "PhantomVPS",
-    "slug": "phantomvps",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/phantomvps",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-06T18:40:00Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "StereoSwap",
-    "slug": "stereoswap",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/stereoswap",
-    "detail": "KYC policy changed: Rare KYC \u2192 Guaranteed No KYC"
-  },
-  {
-    "timestamp": "2026-11-06T00:39:44Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "AltcoinSwap",
-    "slug": "altcoinswap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/altcoinswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-06T00:39:44Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "bauruine",
-    "slug": "bauruine",
-    "category": "Nodes \u203a Public Remote Nodes & Operators",
-    "profileUrl": "https://monerica.com/site/bauruine",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-05T18:41:28Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "StereoSwap",
-    "slug": "stereoswap",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/stereoswap",
-    "detail": "KYC policy changed: Shotgun KYC \u2192 Rare KYC"
-  },
-  {
-    "timestamp": "2026-11-05T18:41:28Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Xedo",
-    "slug": "xedo",
-    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-    "profileUrl": "https://monerica.com/site/xedo",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-11-05T18:41:28Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "Xedo",
-    "slug": "xedo",
-    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-    "profileUrl": "https://monerica.com/site/xedo",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-11-05T12:49:50Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Nonease",
-    "slug": "nonease",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/nonease",
-    "detail": "Added to directory (Status: Admitted, KYC: Shotgun KYC)"
-  },
-  {
-    "timestamp": "2026-11-05T12:49:50Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Peerbox",
-    "slug": "peerbox",
-    "category": "Web Hosting \u203a Cloud & Web Hosting Providers",
-    "profileUrl": "https://monerica.com/site/peerbox",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-05T00:41:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "hide router",
-    "slug": "hide-router",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/hide-router",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-05T00:41:35Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "LucidSwap",
-    "slug": "lucidswap",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/lucidswap",
-    "detail": "KYC policy changed: Rare KYC \u2192 Varies By Provider"
-  },
-  {
-    "timestamp": "2026-11-05T00:41:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "The Monero Table",
-    "slug": "the-monero-table",
-    "category": "Businesses \u203a Gambling",
-    "profileUrl": "https://monerica.com/site/the-monero-table",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-04T18:44:01Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Christhunt Productions",
-    "slug": "christhunt-productions",
-    "category": "Businesses \u203a Clothing, Apparel & Accessories",
-    "profileUrl": "https://monerica.com/site/christhunt-productions",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-11-04T18:44:01Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "LucidSwap",
-    "slug": "lucidswap",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/lucidswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-11-04T06:54:34Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "BIM Exchange",
-    "slug": "bim-exchange",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/bim-exchange",
-    "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-04T06:54:34Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "XOR.SC",
-    "slug": "xor-sc",
-    "category": "Web Hosting \u203a Offshore & Privacy-Focused Hosting",
-    "profileUrl": "https://monerica.com/site/xor-sc",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-04T00:35:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "BIM Exchange",
-    "slug": "bim-exchange",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/bim-exchange",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-04T00:35:00Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "EasynodeDroid",
-    "slug": "easynodedroid",
-    "category": "Nodes \u203a Node Software & Deployment",
-    "profileUrl": "https://monerica.com/site/easynodedroid",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-04T00:35:00Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "FleetProxy.io",
-    "slug": "fleetproxy-io",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/fleetproxy-io",
-    "detail": "Status changed: Questionable \u2192 Verified"
   }
 ]

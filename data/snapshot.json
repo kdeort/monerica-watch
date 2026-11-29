@@ -33,32 +33,6 @@
     "added": "2026-09-23",
     "updated": "2026-10-30"
   },
-  "0kyc": {
-    "name": "0kyc",
-    "slug": "0kyc",
-    "profileUrl": "https://monerica.com/site/0kyc",
-    "website": "https://0kyc.io",
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Admitted",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "API Available",
-      "DMCA Ignored",
-      "Email Not Required",
-      "Letter of Guarantee",
-      "Owns Physical Servers",
-      "Perpetuals",
-      "Sells Sponsorship",
-      "Sells Tor Exit Hosting"
-    ],
-    "founded": "2026-07-17",
-    "description": "Independent directory of no-KYC exchanges, VPNs and cards. Claims independently verified with dated timestamps and incident history.",
-    "added": "2026-09-07",
-    "updated": "2026-11-16"
-  },
   "0xesim": {
     "name": "0xEsim",
     "slug": "0xesim",
@@ -717,21 +691,6 @@
     "added": "2026-09-17",
     "updated": "2026-11-12"
   },
-  "agorist-market": {
-    "name": "Agorist Market",
-    "slug": "agorist-market",
-    "profileUrl": "https://monerica.com/site/agorist-market",
-    "website": "https://agorist.market/",
-    "category": "Other Directories",
-    "subcategory": "Business Directories",
-    "categoryUrl": "https://monerica.com/other-directories/business-directories",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "founded": "2020-02-23",
-    "description": "Free directory of businesses and sellers that accept Bitcoin, Monero (XMR), silver, gold and barter, searchable by category and location, with trust-scored listings.",
-    "added": "2026-02-04",
-    "updated": "2026-11-12"
-  },
   "airvpn": {
     "name": "AirVPN",
     "slug": "airvpn",
@@ -1266,6 +1225,23 @@
     "added": "2026-07-13",
     "updated": "2026-11-12"
   },
+  "anonmarket": {
+    "name": "AnonMarket",
+    "slug": "anonmarket",
+    "profileUrl": "https://monerica.com/site/anonmarket",
+    "website": "https://anonkyc.com/anonmarket",
+    "category": "Businesses",
+    "subcategory": "Marketplaces",
+    "categoryUrl": "https://monerica.com/businesses/marketplaces",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "country": "CH",
+    "founded": "2026-02-21",
+    "description": "Peer-to-peer marketplace for digital goods: games, gift cards, software, subscriptions and in-game items, with escrow holding funds until the buyer confirms delivery.",
+    "added": "2026-11-29",
+    "updated": "2026-11-29"
+  },
   "anonmp4": {
     "name": "Anonmp4",
     "slug": "anonmp4",
@@ -1433,46 +1409,6 @@
     "founded": "2026-01-09",
     "description": "RosShtraf project collecting donations to pay fines for people in Russia prosecuted over anti-war and politically motivated cases.",
     "added": "2026-02-17",
-    "updated": "2026-11-12"
-  },
-  "antikyc": {
-    "name": "Antikyc",
-    "slug": "antikyc",
-    "profileUrl": "https://monerica.com/site/antikyc",
-    "website": "https://antikyc.io/",
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2026-01-25",
-    "description": "Directory of crypto exchanges, casinos, hosting providers, VPNs, mixers and P2P exchanges, with listings comparing fees and deposit guarantees.",
-    "added": "2026-02-19",
-    "updated": "2026-11-12"
-  },
-  "antiswap": {
-    "name": "Antiswap",
-    "slug": "antiswap",
-    "profileUrl": "https://monerica.com/site/antiswap",
-    "website": "http://en.antiswap.io",
-    "category": "Other Directories",
-    "subcategory": "Exchange Monitors",
-    "categoryUrl": "https://monerica.com/other-directories/exchange-monitors",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required"
-    ],
-    "country": "RU",
-    "founded": "2024-10-01",
-    "description": "Cryptocurrency exchanger monitoring site that compares exchange rates from listed exchangers, with user reviews, ratings and deposit-guarantee info, in Russian and English.",
-    "added": "2026-01-27",
     "updated": "2026-11-12"
   },
   "antiwar-com": {
@@ -2046,22 +1982,6 @@
     },
     "added": "2025-12-09",
     "updated": "2026-11-18"
-  },
-  "bank-exit": {
-    "name": "Bank Exit",
-    "slug": "bank-exit",
-    "profileUrl": "https://monerica.com/site/bank-exit",
-    "website": "https://bank-exit.org/en",
-    "category": "Other Directories",
-    "subcategory": "Business Directories",
-    "categoryUrl": "https://monerica.com/other-directories/business-directories",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "country": "FR",
-    "founded": "2024-04-03",
-    "description": "French collective's online directory and map of merchants accepting Monero (XMR), Bitcoin, June, silver and gold, with guides on leaving the banking system.",
-    "added": "2025-04-08",
-    "updated": "2026-11-12"
   },
   "barossa-network": {
     "name": "Barossa network",
@@ -2649,21 +2569,6 @@
     "added": "2022-06-22",
     "updated": "2026-11-12"
   },
-  "bitcoin-vps": {
-    "name": "Bitcoin VPS",
-    "slug": "bitcoin-vps",
-    "profileUrl": "https://monerica.com/site/bitcoin-vps",
-    "website": "https://bitcoin-vps.com/",
-    "category": "Other Directories",
-    "subcategory": "Business Directories",
-    "categoryUrl": "https://monerica.com/other-directories/business-directories",
-    "status": "Admitted",
-    "javascript": "None",
-    "founded": "2019-08-09",
-    "description": "Regularly updated list of crypto-friendly VPS, dedicated server, VDS, VPN, email and domain hosting providers, noting which accept Monero (XMR) and other coins.",
-    "added": "2026-01-22",
-    "updated": "2026-11-12"
-  },
   "bitcoin-com-checkout": {
     "name": "Bitcoin.com Checkout",
     "slug": "bitcoin-com-checkout",
@@ -2886,30 +2791,6 @@
     "description": "Historical Monero charts, including daily transactions and the average transaction fee in USD.",
     "added": "2024-11-18",
     "updated": "2026-11-11"
-  },
-  "bitlist": {
-    "name": "BitList",
-    "slug": "bitlist",
-    "profileUrl": "https://monerica.com/site/bitlist",
-    "website": "https://bitlist.co",
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2024-01-29",
-    "description": "Directory of Bitcoin and privacy services, including mixers, exchanges, wallets, VPNs, VPS, eSIM and email, with user reviews, karma scores and Monero filters.",
-    "rating": {
-      "average": 4.7,
-      "reviews": 13
-    },
-    "added": "2026-02-10",
-    "updated": "2026-11-12"
   },
   "bitmixlist-aml": {
     "name": "BitMixList AML",
@@ -3843,38 +3724,6 @@
     "added": "2026-10-26",
     "updated": "2026-11-13"
   },
-  "buy-uk-esim": {
-    "name": "Buy UK eSIM",
-    "slug": "buy-uk-esim",
-    "profileUrl": "https://monerica.com/site/buy-uk-esim",
-    "website": "https://buyukesim.com/en/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://l4wvrny7rzf7ec2cmp7w4frl6okcvxmq662zrbhe7v3pvxplcuzf2gyd.onion/"
-      }
-    ],
-    "category": "Phone & SMS",
-    "subcategory": "eSIMs & SIM Cards",
-    "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "API Available",
-      "Email Not Required"
-    ],
-    "founded": "2025-12-20",
-    "description": "UK +44 eSIM provider Get a UK number or Global Data eSIMs in seconds. No App. No Account. No KYC. 100% Private.",
-    "rating": {
-      "average": 5,
-      "reviews": 1
-    },
-    "added": "2026-07-10",
-    "updated": "2026-11-12"
-  },
   "buynumber": {
     "name": "BuyNumber",
     "slug": "buynumber",
@@ -3899,6 +3748,43 @@
     },
     "added": "2025-07-11",
     "updated": "2026-11-12"
+  },
+  "buyukesim": {
+    "name": "BuyUKeSIM",
+    "slug": "buyukesim",
+    "profileUrl": "https://monerica.com/site/buyukesim",
+    "website": "https://buyukesim.com/en/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://l4wvrny7rzf7ec2cmp7w4frl6okcvxmq662zrbhe7v3pvxplcuzf2gyd.onion/"
+      }
+    ],
+    "category": "Phone & SMS",
+    "subcategory": "eSIMs & SIM Cards",
+    "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
+    "status": "Verified",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
+    ],
+    "country": "GB",
+    "founded": "2025-12-20",
+    "description": "Real carrier UK +44 eSIM number for SMS and calls, not VoIP or rented, plus travel data eSIMs for 190+ countries and a private VPN. Tor mirror available.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
+    "added": "2026-07-10",
+    "updated": "2026-11-29"
   },
   "bybit": {
     "name": "ByBit",
@@ -6291,22 +6177,6 @@
     "added": "2025-05-29",
     "updated": "2026-11-18"
   },
-  "cryptwerk": {
-    "name": "Cryptwerk",
-    "slug": "cryptwerk",
-    "profileUrl": "https://monerica.com/site/cryptwerk",
-    "website": "https://cryptwerk.com/",
-    "category": "Other Directories",
-    "subcategory": "Business Directories",
-    "categoryUrl": "https://monerica.com/other-directories/business-directories",
-    "status": "Verified",
-    "javascript": "Optional",
-    "country": "RU",
-    "founded": "2018-06-09",
-    "description": "The biggest online catalog with places accepting Bitcoin and Altcoins as a payment for their services and goods.",
-    "added": "2023-09-12",
-    "updated": "2026-11-12"
-  },
   "crystal-trade": {
     "name": "Crystal Trade",
     "slug": "crystal-trade",
@@ -7161,27 +7031,6 @@
     "description": "Telegram Mini App for peer-to-peer trades with custodial escrow, offer listings, and release or refund.",
     "added": "2026-07-18",
     "updated": "2026-07-18"
-  },
-  "donate-monero": {
-    "name": "Donate Monero",
-    "slug": "donate-monero",
-    "profileUrl": "https://monerica.com/site/donate-monero",
-    "website": "https://donatemonero.org/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://donatexmr6wxb3d4etujqgrm2kfhh7teb76i6g6dvzcrujypnjiw7qyd.onion/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "Miscellaneous",
-    "categoryUrl": "https://monerica.com/other-directories/miscellaneous",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "founded": "2026-01-16",
-    "description": "Directory of nonprofits, organizations and individuals that accept Monero (XMR) donations, searchable by category such as activism, with listing requests.",
-    "added": "2026-02-27",
-    "updated": "2026-11-12"
   },
   "dope-gallery": {
     "name": "Dope! Gallery",
@@ -10161,22 +10010,6 @@
     "added": "2025-04-20",
     "updated": "2026-11-12"
   },
-  "heroes-of-hyperinflation": {
-    "name": "Heroes of Hyperinflation",
-    "slug": "heroes-of-hyperinflation",
-    "profileUrl": "https://monerica.com/site/heroes-of-hyperinflation",
-    "website": "https://www.heroes-of-hyperinflation.net",
-    "category": "Other Directories",
-    "subcategory": "Business Directories",
-    "categoryUrl": "https://monerica.com/other-directories/business-directories",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "country": "DE",
-    "founded": "2023-06-12",
-    "description": "German open-source web crawler and marketplace listing classified and secondhand offers priced in Bitcoin, Monero, silver and other alternatives to fiat money.",
-    "added": "2025-05-02",
-    "updated": "2026-11-12"
-  },
   "hestia-control-panel": {
     "name": "Hestia Control Panel",
     "slug": "hestia-control-panel",
@@ -11318,21 +11151,6 @@
     "added": "2025-09-07",
     "updated": "2026-11-12"
   },
-  "isitkyc": {
-    "name": "IsItKYC",
-    "slug": "isitkyc",
-    "profileUrl": "https://monerica.com/site/isitkyc",
-    "website": "https://isitkyc.com/",
-    "category": "Other Directories",
-    "subcategory": "Exchange Monitors",
-    "categoryUrl": "https://monerica.com/other-directories/exchange-monitors",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "founded": "2026-04-14",
-    "description": "Crypto exchange KYC checker and directory that shows whether exchanges and swap services require ID verification, with profiles and comparisons of 40+ platforms.",
-    "added": "2026-04-15",
-    "updated": "2026-11-12"
-  },
   "iskra-foundation": {
     "name": "Iskra Foundation",
     "slug": "iskra-foundation",
@@ -12202,29 +12020,6 @@
     "added": "2026-04-02",
     "updated": "2026-11-09"
   },
-  "kycnone": {
-    "name": "KYCnone",
-    "slug": "kycnone",
-    "profileUrl": "https://monerica.com/site/kycnone",
-    "website": "https://kycnone.com",
-    "category": "Other Directories",
-    "subcategory": "Exchange Monitors",
-    "categoryUrl": "https://monerica.com/other-directories/exchange-monitors",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Own",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required",
-      "Letter of Guarantee",
-      "Sells Sponsorship"
-    ],
-    "founded": "2026-06-01",
-    "description": "Manually audited, independently graded reviews of no\u2011KYC crypto-to-crypto services. I categorize platforms by their operational model and audit each against strict privacy.",
-    "added": "2026-06-10",
-    "updated": "2026-11-09"
-  },
   "kycnot-cc": {
     "name": "Kycnot.cc",
     "slug": "kycnot-cc",
@@ -12252,65 +12047,6 @@
     "founded": "2026-02-26",
     "description": "Instant crypto exchange for swapping Bitcoin (BTC) to Monero (XMR) and other coins at floating or fixed rates, with no registration required and a Tor onion mirror.",
     "added": "2026-07-24",
-    "updated": "2026-11-12"
-  },
-  "kycnot-me": {
-    "name": "KYCnot.me",
-    "slug": "kycnot-me",
-    "profileUrl": "https://monerica.com/site/kycnot-me",
-    "website": "https://kycnot.me",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://kycnotmezdiftahfmc34pqbpicxlnx3jbf5p7jypge7gdvduu7i6qjqd.onion"
-      },
-      {
-        "label": "I2P",
-        "url": "http://kycnot3724gujekedbe6pwoejfbnggdv26losox25iaokev5ctaq.b32.i2p"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Verified",
-    "javascript": "Optional",
-    "tags": [
-      "API Available",
-      "Email Not Required"
-    ],
-    "founded": "2020-06-11",
-    "description": "Directory of crypto and privacy services such as exchanges, VPNs, VPS hosts, eSIMs and cards, with 0-10 scores, KYC levels and filters for Monero (XMR), Tor and I2P.",
-    "added": "2022-09-22",
-    "updated": "2026-11-13"
-  },
-  "kycnotlist": {
-    "name": "KycNotList",
-    "slug": "kycnotlist",
-    "profileUrl": "https://monerica.com/site/kycnotlist",
-    "website": "https://kycnotlist.com",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://i5by3lcjqlbw7nbyqnxtprnhasbhkdt6nonwofa5f7hrvq2g3gkbsfqd.onion"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "Exchange Monitors",
-    "categoryUrl": "https://monerica.com/other-directories/exchange-monitors",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2026-03-28",
-    "description": "A No KYC crypto exchanger monitor for users who value privacy, transparency, and safer swaps.",
-    "rating": {
-      "average": 5,
-      "reviews": 1
-    },
-    "added": "2026-05-19",
     "updated": "2026-11-12"
   },
   "kyun": {
@@ -14184,27 +13920,6 @@
     "added": "2025-09-05",
     "updated": "2026-11-12"
   },
-  "monereo": {
-    "name": "Monereo",
-    "slug": "monereo",
-    "profileUrl": "https://monerica.com/site/monereo",
-    "website": "https://monereo.com",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Admitted",
-    "kycPolicy": "Varies By Provider",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "country": "SE",
-    "founded": "2026-09-28",
-    "description": "Hand-picked exchanges and privacy services that work without ID. Find an exchange, a wallet, a VPN, email and more.",
-    "added": "2026-09-29",
-    "updated": "2026-10-01"
-  },
   "monero": {
     "name": "Monero",
     "slug": "monero",
@@ -14409,21 +14124,6 @@
     "added": "2026-04-23",
     "updated": "2026-11-12"
   },
-  "monero-community-index": {
-    "name": "Monero Community Index",
-    "slug": "monero-community-index",
-    "profileUrl": "https://monerica.com/site/monero-community-index",
-    "website": "https://monerocommunityindex.neocities.org",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Admitted",
-    "javascript": "None",
-    "founded": "2022-01-01",
-    "description": "Video channels, Monero-specific sites, software & services, sites accepting Monero donations, Monero-related sites.",
-    "added": "2022-06-22",
-    "updated": "2026-11-09"
-  },
   "monero-community-workgroup": {
     "name": "Monero Community Workgroup",
     "slug": "monero-community-workgroup",
@@ -14484,21 +14184,6 @@
     "added": "2022-06-22",
     "updated": "2026-11-12"
   },
-  "monero-directory": {
-    "name": "Monero Directory",
-    "slug": "monero-directory",
-    "profileUrl": "https://monerica.com/site/monero-directory",
-    "website": "https://monerodirectory.com",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Admitted",
-    "javascript": "Required",
-    "founded": "2021-02-25",
-    "description": "A curated, no-KYC guide to businesses, merchants, exchanges and services that accept Monero (XMR) \u2014 discover where to spend XMR privately.",
-    "added": "2022-06-22",
-    "updated": "2026-11-09"
-  },
   "monero-discourse-subscriptions-plugin": {
     "name": "Monero Discourse Subscriptions Plugin",
     "slug": "monero-discourse-subscriptions-plugin",
@@ -14513,21 +14198,6 @@
     "description": "This plugin enables you to give your users access to private Discourse groups and categories for Monero payments.",
     "added": "2022-06-22",
     "updated": "2026-11-13"
-  },
-  "monero-eco-system": {
-    "name": "Monero Eco system",
-    "slug": "monero-eco-system",
-    "profileUrl": "https://monerica.com/site/monero-eco-system",
-    "website": "https://monero.eco",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Admitted",
-    "javascript": "None",
-    "founded": "2023-07-07",
-    "description": "Monero ecosystem map showing projects by category: wallets, exchanges, DEXs, atomic swaps, nodes, mining, payment processors, hardware wallets, directories and more.",
-    "added": "2025-04-07",
-    "updated": "2026-11-12"
   },
   "monero-ecosystem-github": {
     "name": "Monero Ecosystem - GitHub",
@@ -14601,21 +14271,6 @@
     "description": "Nostr follow pack listing Monero (XMR) community accounts, hosted on Following._, so Nostr users can discover and follow them in one click.",
     "added": "2025-12-17",
     "updated": "2026-10-30"
-  },
-  "monero-friendly": {
-    "name": "Monero Friendly",
-    "slug": "monero-friendly",
-    "profileUrl": "https://monerica.com/site/monero-friendly",
-    "website": "http://monerofriendly.com/",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Questionable",
-    "javascript": "Optional",
-    "founded": "2026-10-18",
-    "description": "A guide to businesses that take Monero, kept up to date by the people who shop there.",
-    "added": "2026-10-27",
-    "updated": "2026-11-12"
   },
   "monero-garden": {
     "name": "Monero Garden",
@@ -15618,21 +15273,6 @@
     "added": "2025-09-29",
     "updated": "2026-11-12"
   },
-  "monero-tier-list": {
-    "name": "Monero Tier List",
-    "slug": "monero-tier-list",
-    "profileUrl": "https://monerica.com/site/monero-tier-list",
-    "website": "http://monerotierlist.com/",
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "founded": "2026-08-27",
-    "description": "The KYC-free Monero services from OrangeFren.com, ranked S to F. Tap a card to visit \u2014 drag it to make the list yours.",
-    "added": "2026-08-31",
-    "updated": "2026-11-12"
-  },
   "monero-timeline": {
     "name": "Monero Timeline",
     "slug": "monero-timeline",
@@ -16100,24 +15740,6 @@
     "added": "2023-09-13",
     "updated": "2026-11-13"
   },
-  "monerodir": {
-    "name": "MoneroDir",
-    "slug": "monerodir",
-    "profileUrl": "https://monerica.com/site/monerodir",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
-    "javascript": "Optional",
-    "tags": [
-      "Sells Sponsorship"
-    ],
-    "founded": "2026-10-18",
-    "description": "A hand-checked catalog of 11,648 websites that use, accept or build on Monero, from exchanges and wallets to shops, hosts and the people running nodes.",
-    "added": "2026-10-26",
-    "updated": "2026-11-12"
-  },
   "monerodroid": {
     "name": "MoneroDroid",
     "slug": "monerodroid",
@@ -16142,10 +15764,14 @@
     "subcategory": "Gambling",
     "categoryUrl": "https://monerica.com/businesses/gambling",
     "status": "Admitted",
+    "javascript": "Required",
+    "tags": [
+      "Email Not Required"
+    ],
     "founded": "2026-11-23",
-    "description": "PVP coinflip game using Monero, with custodial balances and verifiable game results.",
+    "description": "Player-vs-player coinflip game with equal stakes, a 5% house fee, custodial balances and in-browser verification of each result against a committed secret.",
     "added": "2026-11-24",
-    "updated": "2026-11-24"
+    "updated": "2026-11-29"
   },
   "moneroflow": {
     "name": "MoneroFlow",
@@ -16187,45 +15813,6 @@
     "added": "2025-12-15",
     "updated": "2026-11-12"
   },
-  "moneroindex-com": {
-    "name": "MoneroIndex.com",
-    "slug": "moneroindex-com",
-    "profileUrl": "https://monerica.com/site/moneroindex-com",
-    "website": "https://moneroindex.com/",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Questionable",
-    "javascript": "Optional",
-    "founded": "2026-04-12",
-    "description": "Monero ecosystem directory listing businesses, exchanges, wallets, VPS, VPN, eSIM, gift card and hosting services that accept XMR, organized into categories.",
-    "added": "2026-04-12",
-    "updated": "2026-11-12"
-  },
-  "moneroist": {
-    "name": "Moneroist",
-    "slug": "moneroist",
-    "profileUrl": "https://monerica.com/site/moneroist",
-    "website": "https://moneroist.com/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://dvmgmn4nngkx2qe6lhpidlcm7746k5jrbgon2yts5n3mnwvtrvwz3fad.onion/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "tags": [
-      "Sells Sponsorship"
-    ],
-    "founded": "2026-01-20",
-    "description": "A community-driven directory dedicated to strengthening the Monero ecosystem through privacy, freedom, and decentralization, and a community forum.",
-    "added": "2026-07-28",
-    "updated": "2026-11-12"
-  },
   "monerokon": {
     "name": "MoneroKon",
     "slug": "monerokon",
@@ -16260,24 +15847,6 @@
     "founded": "2019-11-24",
     "description": "Searchable logs of Monero IRC chat channels on Libera.Chat, including #monero, #monero-dev, #monero-community and #monero-research-lab, with Freenode archives.",
     "added": "2025-08-26",
-    "updated": "2026-11-12"
-  },
-  "moneromaps": {
-    "name": "MoneroMaps",
-    "slug": "moneromaps",
-    "profileUrl": "https://monerica.com/site/moneromaps",
-    "website": "https://moneromaps.com",
-    "category": "Other Directories",
-    "subcategory": "Business Directories",
-    "categoryUrl": "https://monerica.com/other-directories/business-directories",
-    "status": "Verified",
-    "javascript": "Required",
-    "tags": [
-      "Sells Sponsorship"
-    ],
-    "founded": "2026-07-11",
-    "description": "Interactive map of real-world shops, restaurants and other businesses you can visit that accept Monero (XMR) payments, with a link to add new places.",
-    "added": "2026-07-11",
     "updated": "2026-11-12"
   },
   "moneromarketcap": {
@@ -16435,28 +16004,6 @@
     "founded": "2026-01-30",
     "description": "Real-time Monero price across multiple instant swap exchanges. Sorted by spread. Privacy scores.",
     "added": "2026-03-04",
-    "updated": "2026-11-09"
-  },
-  "moneroshamelist-com": {
-    "name": "MoneroShameList.com",
-    "slug": "moneroshamelist-com",
-    "profileUrl": "https://monerica.com/site/moneroshamelist-com",
-    "website": "https://moneroshamelist.com/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://2uizuh2kuojpnxh3vy63m5zvxnyx4q5extc7hmom3bjlznwsxwo5ewad.onion/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "Miscellaneous",
-    "categoryUrl": "https://monerica.com/other-directories/miscellaneous",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "None",
-    "founded": "2026-04-16",
-    "description": "Companies that market themselves as privacy-focused but refuse to accept Monero \u2014 the only truly private money.",
-    "added": "2026-04-16",
     "updated": "2026-11-09"
   },
   "monerosim": {
@@ -17588,6 +17135,29 @@
     "added": "2026-10-20",
     "updated": "2026-11-12"
   },
+  "nodecode": {
+    "name": "Nodecode",
+    "slug": "nodecode",
+    "profileUrl": "https://monerica.com/site/nodecode",
+    "website": "https://nodecode.ai",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
+    "tags": [
+      "API Available"
+    ],
+    "country": "NL",
+    "founded": "2025-08-17",
+    "description": "AI model API and open source coding agent serving an abliterated DeepSeek model with zero data retention, hosted in Europe, billed pay-as-you-go from a prepaid balance.",
+    "added": "2026-11-29",
+    "updated": "2026-11-29"
+  },
   "nodo-austral": {
     "name": "nodo austral",
     "slug": "nodo-austral",
@@ -18011,33 +17581,6 @@
       "reviews": 1
     },
     "added": "2026-06-09",
-    "updated": "2026-11-09"
-  },
-  "null-route-privacy-directory": {
-    "name": "NULL_ROUTE Privacy Directory",
-    "slug": "null-route-privacy-directory",
-    "profileUrl": "https://monerica.com/site/null-route-privacy-directory",
-    "website": "https://cetoc.org/routen.html",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://zero7nto6qrbyz62a3ysehge77jeswfqhxzlkxzizh3hkggcgtyizfyd.onion/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "API Available",
-      "Email Not Required"
-    ],
-    "founded": "2025-06-18",
-    "description": "Privacy toolkit for the no-KYC community. Curated directory(swaps,wallets,hosting, VPN tools) reviewed and scored. XMR bridge swap, encrypted portfolio, freeze monitor, cards",
-    "added": "2026-07-24",
     "updated": "2026-11-09"
   },
   "nutaku": {
@@ -18749,38 +18292,6 @@
     "description": "Opt Out is a podcast with interviews on personal privacy, data sovereignty, security tools and techniques, featuring guests from privacy, VPN and Bitcoin projects.",
     "added": "2026-05-12",
     "updated": "2026-11-12"
-  },
-  "orangefren": {
-    "name": "OrangeFren",
-    "slug": "orangefren",
-    "profileUrl": "https://monerica.com/site/orangefren",
-    "website": "https://orangefren.com",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://rnwis2whetqcj4oknksnc5l24jbh33nflunifff3xtjjonnoxu3ld6id.onion"
-      },
-      {
-        "label": "I2P",
-        "url": "http://h74rtjzibohtgaehqyvy3cquqrsgn3pyxxqzwiw3u7mxal6n66ra.b32.i2p/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Verified",
-    "kycPolicy": "Varies By Provider",
-    "liquidity": "Varies By Provider",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "Email Not Required"
-    ],
-    "founded": "2022-01-08",
-    "description": "Crypto rate comparison site for buying and swapping Bitcoin and Monero (XMR): compares instant exchanges, atomic swaps, P2P exchanges, prepaid cards and OTC brokers.",
-    "added": "2022-06-22",
-    "updated": "2026-10-30"
   },
   "orangewebsite": {
     "name": "OrangeWebsite",
@@ -20258,21 +19769,6 @@
     "founded": "2026-05-04",
     "description": "Exchange crypto across 50+ providers. Sort by KYC, rate, speed, or fee, and pick what matters to you.",
     "added": "2026-05-06",
-    "updated": "2026-11-12"
-  },
-  "private-coffee": {
-    "name": "Private Coffee",
-    "slug": "private-coffee",
-    "profileUrl": "https://monerica.com/site/private-coffee",
-    "website": "https://private.coffee/index.html",
-    "category": "Other Directories",
-    "subcategory": "Miscellaneous",
-    "categoryUrl": "https://monerica.com/other-directories/miscellaneous",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "founded": "2023-03-08",
-    "description": "Austrian non-profit association hosting privacy-respecting, open-source alternatives to common services, including Matrix, CryptPad, PeerTube, Forgejo and BigBlueButton.",
-    "added": "2026-02-04",
     "updated": "2026-11-12"
   },
   "private-phone-shop": {
@@ -24736,37 +24232,6 @@
     "added": "2024-09-13",
     "updated": "2026-11-13"
   },
-  "swapraven": {
-    "name": "SwapRaven",
-    "slug": "swapraven",
-    "profileUrl": "https://monerica.com/site/swapraven",
-    "website": "https://swapraven.com/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://zx4remowkqhlta2gjuo4yhh6hivnumvh4odb7jzed3a3hjzdomruywad.onion/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "Exchange Monitors",
-    "categoryUrl": "https://monerica.com/other-directories/exchange-monitors",
-    "status": "Verified",
-    "kycPolicy": "Varies By Provider",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Sells Sponsorship"
-    ],
-    "country": "US",
-    "founded": "2026-06-24",
-    "description": "A vetted directory of crypto swap exchanges and aggregators \u2014 fees, grades, KYC & AML posture, and whether they run without JavaScript.",
-    "rating": {
-      "average": 3.2,
-      "reviews": 5
-    },
-    "added": "2026-06-25",
-    "updated": "2026-08-05"
-  },
   "swaprocket": {
     "name": "SwapRocket",
     "slug": "swaprocket",
@@ -25291,6 +24756,28 @@
     "description": "Non-custodial cross-chain swap and bridge protocol linking Bitcoin, Monero (XMR), Solana, Tron, Zcash and 50+ EVM networks, with smart routing across liquidity sources.",
     "added": "2026-04-09",
     "updated": "2026-11-09"
+  },
+  "syntheticswap": {
+    "name": "SyntheticSwap",
+    "slug": "syntheticswap",
+    "profileUrl": "https://monerica.com/site/syntheticswap",
+    "website": "https://syntheticswap.io",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "founded": "2026-04-01",
+    "description": "Instant swap form: no account, no KYC, no wallet connection. XMR both ways with BTC, ETH and USDT on TRON and Ethereum; payout to your own wallet, status page per swap.",
+    "added": "2026-11-29",
+    "updated": "2026-11-29"
   },
   "tallhatdoug-mining-pool": {
     "name": "TallHatDoug Mining Pool",
@@ -27037,21 +26524,6 @@
     "added": "2026-07-27",
     "updated": "2026-11-12"
   },
-  "vps-price-tracker": {
-    "name": "VPS Price Tracker",
-    "slug": "vps-price-tracker",
-    "profileUrl": "https://monerica.com/site/vps-price-tracker",
-    "website": "https://vpspricetracker.com/search?monero_payment=true",
-    "category": "Other Directories",
-    "subcategory": "Miscellaneous",
-    "categoryUrl": "https://monerica.com/other-directories/miscellaneous",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "founded": "2024-09-06",
-    "description": "An independent search engine for thousands of VPSs: search for CPU, RAM, disk size & type and sort by price",
-    "added": "2024-09-07",
-    "updated": "2026-11-12"
-  },
   "vpsgod": {
     "name": "VPSGod",
     "slug": "vpsgod",
@@ -27916,39 +27388,6 @@
     "added": "2026-07-19",
     "updated": "2026-11-21"
   },
-  "xmr-land": {
-    "name": "XMR Land",
-    "slug": "xmr-land",
-    "profileUrl": "https://monerica.com/site/xmr-land",
-    "website": "https://xmrland.com/directory",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Admitted",
-    "founded": "2026-03-12",
-    "description": "Discover wallets, exchanges, mining tools, and services powering the Monero ecosystem.",
-    "added": "2026-04-15",
-    "updated": "2026-06-28"
-  },
-  "xmr-list": {
-    "name": "XMR List",
-    "slug": "xmr-list",
-    "profileUrl": "https://monerica.com/site/xmr-list",
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Sells Sponsorship"
-    ],
-    "founded": "2026-06-02",
-    "description": "A privacy-first directory of merchants, exchanges, wallets, VPNs and tools that accept and support Monero (XMR). No account required \u2014 browse freely and find places to spend.",
-    "added": "2026-09-30",
-    "updated": "2026-11-12"
-  },
   "xmr-meet": {
     "name": "XMR Meet",
     "slug": "xmr-meet",
@@ -28196,24 +27635,6 @@
     },
     "added": "2025-09-03",
     "updated": "2026-11-18"
-  },
-  "xmr-club": {
-    "name": "xmr.club",
-    "slug": "xmr-club",
-    "profileUrl": "https://monerica.com/site/xmr-club",
-    "website": "https://xmr.club/",
-    "category": "Other Directories",
-    "subcategory": "No KYC Services",
-    "categoryUrl": "https://monerica.com/other-directories/no-kyc-services",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "tags": [
-      "Sells Sponsorship"
-    ],
-    "founded": "2026-05-12",
-    "description": "Directory of Monero (XMR) services, from exchanges and swaps to VPNs, VPS and prepaid cards, each tested with real deposits and withdrawals and graded on a rubric.",
-    "added": "2026-05-22",
-    "updated": "2026-11-12"
   },
   "xmr-company": {
     "name": "XMR.Company",
@@ -28620,32 +28041,6 @@
     "description": "A professional, zero-knowledge Monero Point of Sale system built with a Cypherpunk Industrial aesthetic. Your browser is your bank.",
     "added": "2025-12-21",
     "updated": "2026-11-13"
-  },
-  "xmrhub": {
-    "name": "XMRHub",
-    "slug": "xmrhub",
-    "profileUrl": "https://monerica.com/site/xmrhub",
-    "website": "https://xmrhub.io/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://xmrhubg7wywz67whi2wquaijdgj3txrpzqvm7b5vpnhudxqkbj4vkcqd.onion/"
-      }
-    ],
-    "category": "Other Directories",
-    "subcategory": "Monero Directories",
-    "categoryUrl": "https://monerica.com/other-directories/monero-directories",
-    "status": "Questionable",
-    "javascript": "Optional",
-    "country": "US",
-    "founded": "2025-06-19",
-    "description": "The independent hub for Monero: buy XMR with a card or bank transfer, swap 30+ coins to Monero with no account and no KYC, find services that accept XMR.",
-    "rating": {
-      "average": 2,
-      "reviews": 1
-    },
-    "added": "2026-02-19",
-    "updated": "2026-11-25"
   },
   "xmrig": {
     "name": "Xmrig",

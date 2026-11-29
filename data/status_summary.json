@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-29T07:27:12Z",
-  "total": 1460,
-  "verified": 293,
-  "admitted": 1013,
-  "questionable": 94,
-  "scam": 60,
-  "no_kyc": 380,
-  "tor_enabled": 154,
+  "generated": "2026-11-29T18:15:36Z",
+  "total": 1429,
+  "verified": 285,
+  "admitted": 995,
+  "questionable": 91,
+  "scam": 58,
+  "no_kyc": 375,
+  "tor_enabled": 145,
   "active_warnings": [
     {
       "name": "NeironVPS",
@@ -37,16 +37,6 @@
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-11-27"
-    },
-    {
-      "name": "XMRHub",
-      "slug": "xmrhub",
-      "profileUrl": "https://monerica.com/site/xmrhub",
-      "category": "Other Directories \u203a Monero Directories",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-11-25"
     },
     {
       "name": "AnonRefill.com",
@@ -505,6 +495,16 @@
       "category": "Businesses \u203a Precious Metals",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-11-12"
+    },
+    {
+      "name": "Bull Miners",
+      "slug": "bull-miners",
+      "profileUrl": "https://monerica.com/site/bull-miners",
+      "category": "Businesses \u203a Electronics/ Computer Hardware",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-11-12"
     }
