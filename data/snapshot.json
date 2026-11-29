@@ -234,7 +234,7 @@
     "description": "High-privacy prepaid crypto cards you fund with Monero, Bitcoin or USDT. Order and pay from most jurisdictions; Apple Pay and Google Pay on eligible cards.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2025-10-02",
     "updated": "2026-11-18"
@@ -24843,6 +24843,28 @@
     "description": "Cross-chain atomic swap exchange and wallet for Windows, macOS and Linux to trade BTC, ETH, Monero (XMR), USDT, USDC and ERC-20 tokens peer to peer, no signup required.",
     "added": "2026-01-28",
     "updated": "2026-11-12"
+  },
+  "swapscout": {
+    "name": "SwapScout",
+    "slug": "swapscout",
+    "profileUrl": "https://monerica.com/site/swapscout",
+    "website": "https://swapscout.io/en",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Varies By Provider",
+    "rates": "Fixed & Float",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "country": "PT",
+    "founded": "2026-06-29",
+    "description": "Crypto exchange aggregator comparing live rates from several instant-swap providers across 3,000+ coins. Non-custodial, with rate type and KYC level shown per offer.",
+    "added": "2026-11-28",
+    "updated": "2026-11-28"
   },
   "swapspace": {
     "name": "SwapSpace",

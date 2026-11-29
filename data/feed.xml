@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 28 Nov 2026 18:34:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:41:33 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] SwapScout — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/swapscout</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">swapscout-NEW_LISTING-2026-11-29T00:41:33Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] CryptoSwap — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
       <link>https://monerica.com/site/cryptoswap</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/kapkap</link>
       <description>Category: Finance › Charts, Prices &amp; Market Data | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">kapkap-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Kastelo Traducciones — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/kastelo-traducciones</link>
-      <description>Category: Businesses › Local &amp; Professional Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">kastelo-traducciones-REMOVED_LISTING-2026-11-24T18:47:18Z</guid>
     </item>
   </channel>
 </rss>
