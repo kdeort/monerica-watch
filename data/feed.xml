@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sun, 29 Nov 2026 18:38:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:47:34 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] 0x01 — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/0x01</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">0x01-NEW_LISTING-2026-11-30T00:47:34Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Hup — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/hup</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">hup-NEW_LISTING-2026-11-30T00:47:34Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonMarket — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/anonmarket</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/xmr-club</link>
       <description>Category: Other Directories › No KYC Services | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">xmr-club-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] XMRHub — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/xmrhub</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">xmrhub-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] SwapScout — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
-      <link>https://monerica.com/site/swapscout</link>
-      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
-      <guid isPermaLink="false">swapscout-NEW_LISTING-2026-11-29T00:41:33Z</guid>
     </item>
   </channel>
 </rss>

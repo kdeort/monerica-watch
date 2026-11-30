@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-11-30T00:47:34Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "0x01",
+    "slug": "0x01",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/0x01",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-11-30T00:47:34Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Hup",
+    "slug": "hup",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/hup",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
     "timestamp": "2026-11-29T18:38:11Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1978,25 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/bitcoin2monero",
     "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-09T00:38:17Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "OBLAKO",
-    "slug": "oblako",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/oblako",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-08T18:27:46Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "0trace",
-    "slug": "0trace",
-    "category": "Exchanges \u203a Instant Swaps",
-    "profileUrl": "https://monerica.com/site/0trace",
-    "detail": "Status changed: Questionable \u2192 Scam"
   }
 ]

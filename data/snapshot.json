@@ -33,6 +33,39 @@
     "added": "2026-09-23",
     "updated": "2026-10-30"
   },
+  "0x01": {
+    "name": "0x01",
+    "slug": "0x01",
+    "profileUrl": "https://monerica.com/site/0x01",
+    "website": "https://0x01.co/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://ooooxxxxlxxx2w22x3id5wblceajsynrufk3oz5luhqziu6ngir32uyd.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Float",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "DMCA Ignored",
+      "Email Not Required",
+      "Letter of Guarantee"
+    ],
+    "founded": "2026-11-27",
+    "description": "Instant crypto swaps with full privacy and clean coins.",
+    "added": "2026-11-29",
+    "updated": "2026-11-29"
+  },
   "0xesim": {
     "name": "0xEsim",
     "slug": "0xesim",
@@ -10575,6 +10608,27 @@
     "added": "2025-08-06",
     "updated": "2026-11-13"
   },
+  "hup": {
+    "name": "Hup",
+    "slug": "hup",
+    "profileUrl": "https://monerica.com/site/hup",
+    "website": "https://hup.exchange",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "rates": "Fixed & Float",
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "Email Not Required"
+    ],
+    "founded": "2026-10-24",
+    "description": "Crypto swap service with no account needed. Send a deposit to the address shown and the exchanged coins go to your own wallet.",
+    "added": "2026-11-29",
+    "updated": "2026-11-29"
+  },
   "husher": {
     "name": "Husher",
     "slug": "husher",
@@ -17769,7 +17823,7 @@
       "reviews": 11
     },
     "added": "2026-09-15",
-    "updated": "2026-11-25"
+    "updated": "2026-11-29"
   },
   "okspot": {
     "name": "OKSPOT",
@@ -27647,9 +27701,9 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-03-12",
-    "description": "No-KYC travel eSIMs for 200+ countries, LBMA .9999 gold and silver bullion with insured delivery, and a sandboxed privacy AI assistant with pay-per-session access.",
+    "description": "No-KYC travel eSIMs for 200+ countries, insured LBMA .9999 gold and silver bullion, non-custodial swap routing and a sandboxed pay-per-session privacy AI assistant.",
     "added": "2026-11-23",
-    "updated": "2026-11-23"
+    "updated": "2026-11-29"
   },
   "xmr-fan": {
     "name": "xmr.fan",

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-29T18:15:36Z",
-  "total": 1429,
+  "generated": "2026-11-29T23:22:46Z",
+  "total": 1431,
   "verified": 285,
-  "admitted": 995,
+  "admitted": 997,
   "questionable": 91,
   "scam": 58,
-  "no_kyc": 375,
-  "tor_enabled": 145,
+  "no_kyc": 376,
+  "tor_enabled": 146,
   "active_warnings": [
     {
       "name": "NeironVPS",
