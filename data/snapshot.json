@@ -10608,10 +10608,10 @@
     "added": "2025-08-06",
     "updated": "2026-11-13"
   },
-  "hup": {
-    "name": "Hup",
-    "slug": "hup",
-    "profileUrl": "https://monerica.com/site/hup",
+  "hupexchange": {
+    "name": "HupExchange",
+    "slug": "hupexchange",
+    "profileUrl": "https://monerica.com/site/hupexchange",
     "website": "https://hup.exchange",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
@@ -10627,7 +10627,7 @@
     "founded": "2026-10-24",
     "description": "Crypto swap service with no account needed. Send a deposit to the address shown and the exchanged coins go to your own wallet.",
     "added": "2026-11-29",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "husher": {
     "name": "Husher",
@@ -20864,12 +20864,12 @@
     "category": "Businesses",
     "subcategory": "Clothing, Apparel & Accessories",
     "categoryUrl": "https://monerica.com/businesses/clothing-apparel-and-accessories",
-    "status": "Verified",
+    "status": "Questionable",
     "country": "US",
     "founded": "2015-01-11",
     "description": "Infrared blocking lenses and reflective frames to fool facial recognition systems.",
     "added": "2023-01-10",
-    "updated": "2026-06-23"
+    "updated": "2026-11-30"
   },
   "gallery": {
     "name": "ReFra",

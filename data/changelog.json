@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-11-30T07:13:05Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "HupExchange",
+    "slug": "hupexchange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/hupexchange",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-11-30T07:13:05Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Reflectacles",
+    "slug": "reflectacles",
+    "category": "Businesses \u203a Clothing, Apparel & Accessories",
+    "profileUrl": "https://monerica.com/site/reflectacles",
+    "detail": "Status changed: Verified \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-11-30T07:13:05Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Hup",
+    "slug": "hup",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/hup",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-11-30T00:47:34Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/sablebolt",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-09T07:05:03Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "GhostVPS",
-    "slug": "ghostvps",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/ghostvps",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-09T07:05:03Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Cointree",
-    "slug": "cointree",
-    "category": "Businesses \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/cointree",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-09T00:38:17Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Bitcoin2Monero",
-    "slug": "bitcoin2monero",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/bitcoin2monero",
-    "detail": "Status changed: Admitted \u2192 Verified"
   }
 ]
