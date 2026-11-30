@@ -4,7 +4,31 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Mon, 30 Nov 2026 12:57:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:55:15 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] AethelBlock — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/aethelblock</link>
+      <description>Category: Mining › Pools | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">aethelblock-NEW_LISTING-2026-11-30T18:55:15Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] ImeiStar — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/imeistar</link>
+      <description>Category: Businesses › Digital Goods/ Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">imeistar-NEW_LISTING-2026-11-30T18:55:15Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] NoveraSwap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/noveraswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">noveraswap-NEW_LISTING-2026-11-30T18:55:15Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] xmrhop — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/xmrhop</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">xmrhop-NEW_LISTING-2026-11-30T18:55:15Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] HupExchange — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
       <link>https://monerica.com/site/hupexchange</link>
@@ -220,30 +244,6 @@
       <link>https://monerica.com/site/null-route-privacy-directory</link>
       <description>Category: Other Directories › No KYC Services | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">null-route-privacy-directory-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] OrangeFren — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/orangefren</link>
-      <description>Category: Other Directories › No KYC Services | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">orangefren-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Private Coffee — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/private-coffee</link>
-      <description>Category: Other Directories › Miscellaneous | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">private-coffee-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] SwapRaven — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/swapraven</link>
-      <description>Category: Other Directories › Exchange Monitors | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">swapraven-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] VPS Price Tracker — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/vps-price-tracker</link>
-      <description>Category: Other Directories › Miscellaneous | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">vps-price-tracker-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
     </item>
   </channel>
 </rss>

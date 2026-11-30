@@ -652,6 +652,21 @@
     "added": "2025-09-28",
     "updated": "2026-11-12"
   },
+  "aethelblock": {
+    "name": "AethelBlock",
+    "slug": "aethelblock",
+    "profileUrl": "https://monerica.com/site/aethelblock",
+    "website": "https://aethelblock.com/?lang=en",
+    "category": "Mining",
+    "subcategory": "Pools",
+    "categoryUrl": "https://monerica.com/mining/pools",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2026-10-07",
+    "description": "RandomX mining pool for Monero with PPLNS and SOLO modes, 1% fee, 0.01 XMR minimum payout, setup guide, pool statistics, blocks and payment history.",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
   "agenta-monero": {
     "name": "Agenta-Monero",
     "slug": "agenta-monero",
@@ -10804,6 +10819,21 @@
     "added": "2025-09-04",
     "updated": "2026-11-12"
   },
+  "imeistar": {
+    "name": "ImeiStar",
+    "slug": "imeistar",
+    "profileUrl": "https://monerica.com/site/imeistar",
+    "website": "https://imeistar.com",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2023-06-15",
+    "description": "GSM tool activations, carrier and iCloud unlocks, IMEI checks and repair, and reseller credits for phone technicians and resellers.",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
   "impreza-host": {
     "name": "Impreza Host",
     "slug": "impreza-host",
@@ -17473,6 +17503,40 @@
     },
     "added": "2023-12-27",
     "updated": "2026-11-18"
+  },
+  "noveraswap": {
+    "name": "NoveraSwap",
+    "slug": "noveraswap",
+    "profileUrl": "https://monerica.com/site/noveraswap",
+    "website": "https://noveraswap.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://gjitvelupmqsvgvs2pqnngzjgcvpy2ahkpmq3cxgrvf3c7j3z3suhoid.onion"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2026-10-19",
+    "description": "Swap service without an account. The destination is locked when the order is made, with a signed receipt you can check offline. No IP logs, no cookies, no analytics.",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
   },
   "novonode": {
     "name": "Novonode",
@@ -28095,6 +28159,32 @@
     "description": "A professional, zero-knowledge Monero Point of Sale system built with a Cypherpunk Industrial aesthetic. Your browser is your bank.",
     "added": "2025-12-21",
     "updated": "2026-11-13"
+  },
+  "xmrhop": {
+    "name": "xmrhop",
+    "slug": "xmrhop",
+    "profileUrl": "https://monerica.com/site/xmrhop",
+    "website": "https://xmrhop.com",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-11-29",
+    "description": "Instant swaps from XMR to USDC, USDT, SOL, ETH or BTC on the chain you pick, and back. No account or email, wallet to wallet, fees shown before you send.",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
   },
   "xmrig": {
     "name": "Xmrig",
