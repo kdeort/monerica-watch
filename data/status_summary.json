@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-01T13:29:22Z",
-  "total": 1432,
+  "generated": "2026-12-01T19:31:33Z",
+  "total": 1433,
   "verified": 282,
-  "admitted": 1001,
-  "questionable": 90,
-  "scam": 59,
+  "admitted": 1002,
+  "questionable": 91,
+  "scam": 58,
   "no_kyc": 372,
-  "tor_enabled": 141,
+  "tor_enabled": 142,
   "active_warnings": [
     {
       "name": "Pryvero.net",
       "slug": "pryvero-net",
       "profileUrl": "https://monerica.com/site/pryvero-net",
       "category": "Cards \u203a Reloadable Cards",
-      "status": "Scam",
+      "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
+      "warning": "Marked as Questionable",
       "updated": "2026-12-01"
     },
     {

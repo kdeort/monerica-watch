@@ -3802,6 +3802,25 @@
     "added": "2026-07-10",
     "updated": "2026-11-29"
   },
+  "buyvm": {
+    "name": "BuyVM",
+    "slug": "buyvm",
+    "profileUrl": "https://monerica.com/site/buyvm",
+    "website": "https://buyvm.net/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Mandatory KYC",
+    "tags": [
+      "Owns Physical Servers"
+    ],
+    "country": "US",
+    "founded": "2010-04-27",
+    "description": "KVM slice VPS, block storage slabs and DDoS protection from Las Vegas, New York, Luxembourg and Miami. Free DirectAdmin license and a wide choice of operating systems.",
+    "added": "2023-10-01",
+    "updated": "2026-12-01"
+  },
   "bybit": {
     "name": "ByBit",
     "slug": "bybit",
@@ -15750,6 +15769,7 @@
     "subcategory": "Gambling",
     "categoryUrl": "https://monerica.com/businesses/gambling",
     "status": "Admitted",
+    "kycPolicy": "Not Stated",
     "javascript": "Required",
     "tags": [
       "Email Not Required"
@@ -15757,7 +15777,7 @@
     "founded": "2026-11-23",
     "description": "Player-vs-player coinflip game with equal stakes, a 5% house fee, custodial balances and in-browser verification of each result against a committed secret.",
     "added": "2026-11-24",
-    "updated": "2026-11-29"
+    "updated": "2026-12-01"
   },
   "moneroflow": {
     "name": "MoneroFlow",
@@ -17800,7 +17820,7 @@
     "description": "Create a Visa card with Apple Pay and Google Pay support, ATM withdrawals, and the ability to send funds directly to your ACH bank account \u2014 all without KYC.",
     "rating": {
       "average": 4.2,
-      "reviews": 11
+      "reviews": 12
     },
     "added": "2026-09-15",
     "updated": "2026-11-29"
@@ -18984,6 +19004,12 @@
     "slug": "pegasusswap",
     "profileUrl": "https://monerica.com/site/pegasusswap",
     "website": "https://pegasusswap.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://zzouisjdnsh2m3baklcxdi25b5by53cjvb77sziyewyivyj7ubt6gead.onion"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -19000,7 +19026,7 @@
     ],
     "country": "PA",
     "founded": "2024-02-23",
-    "description": "A modern platform for instant and anonymous cryptocurrency exchange. Supports more than 1000 different coins.",
+    "description": "Instant crypto swap service supporting 1000+ coins, with fixed and floating rates, own liquidity and an optional-JavaScript site, plus a Tor onion mirror.",
     "rating": {
       "average": 5,
       "reviews": 7
@@ -20150,11 +20176,11 @@
     "name": "Pryvero.net",
     "slug": "pryvero-net",
     "profileUrl": "https://monerica.com/site/pryvero-net",
+    "website": "https://pryvero.net/",
     "category": "Cards",
     "subcategory": "Reloadable Cards",
     "categoryUrl": "https://monerica.com/cards/reloadable-cards",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "restrictions": {
@@ -20183,10 +20209,10 @@
       ]
     },
     "founded": "2026-01-01",
-    "description": "Spend Your Crypto. Privately. Fund your account with 100+ cryptocurrencies. Get a virtual card instantly. Pay anywhere\u2014online or in-store (Google Pay or Apple Pay).",
+    "description": "Virtual Visa cards funded with cryptocurrency, reloadable, usable online and in-store through Google Pay or Apple Pay.",
     "rating": {
-      "average": 3,
-      "reviews": 2
+      "average": 3.7,
+      "reviews": 3
     },
     "added": "2026-05-30",
     "updated": "2026-12-01"

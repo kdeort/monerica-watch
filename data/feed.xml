@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:46:10 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] BuyVM — Added to directory (Status: Admitted, KYC: Mandatory KYC)</title>
+      <link>https://monerica.com/site/buyvm</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Mandatory KYC)</description>
+      <guid isPermaLink="false">buyvm-NEW_LISTING-2026-12-01T19:46:10Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Pryvero.net — Status changed: Scam → Questionable</title>
+      <link>https://monerica.com/site/pryvero-net</link>
+      <description>Category: Cards › Reloadable Cards | Status changed: Scam → Questionable</description>
+      <guid isPermaLink="false">pryvero-net-STATUS_CHANGE-2026-12-01T19:46:10Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] SealedIn — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/sealedin</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/kycnotlist</link>
       <description>Category: Other Directories › Exchange Monitors | Removed from directory (was Verified)</description>
       <guid isPermaLink="false">kycnotlist-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monereo — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monereo</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monereo-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Community Index — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-community-index</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-community-index-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
     </item>
   </channel>
 </rss>
