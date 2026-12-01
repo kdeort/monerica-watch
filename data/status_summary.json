@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-01T08:07:06Z",
-  "total": 1436,
-  "verified": 283,
-  "admitted": 1003,
-  "questionable": 91,
+  "generated": "2026-12-01T13:29:22Z",
+  "total": 1432,
+  "verified": 282,
+  "admitted": 1001,
+  "questionable": 90,
   "scam": 59,
-  "no_kyc": 376,
-  "tor_enabled": 147,
+  "no_kyc": 372,
+  "tor_enabled": 141,
   "active_warnings": [
     {
       "name": "Pryvero.net",

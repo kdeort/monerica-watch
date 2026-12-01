@@ -305,12 +305,6 @@
     "slug": "3xpl",
     "profileUrl": "https://monerica.com/site/3xpl",
     "website": "https://3xpl.com/monero",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://3xplor3rzajysy4j5fi3g3k27vivfcw75zjxdb2tg2wpz3i4cdiyhxyd.onion/monero"
-      }
-    ],
     "category": "Utilities",
     "subcategory": "Blockchain Explorers",
     "categoryUrl": "https://monerica.com/utilities/blockchain-explorers",
@@ -319,7 +313,7 @@
     "founded": "2022-01-25",
     "description": "Universal blockchain explorer covering dozens of public blockchains, including a Monero (XMR) explorer for looking up blocks, transactions and addresses.",
     "added": "2023-09-19",
-    "updated": "2026-11-12"
+    "updated": "2026-12-01"
   },
   "404-cash": {
     "name": "404.cash",
@@ -1224,32 +1218,6 @@
     "founded": "2022-12-25",
     "description": "Proxy shopping service for Amazon, eBay and similar sites: place an order and the item is bought on your behalf and shipped to you.",
     "added": "2023-01-08",
-    "updated": "2026-11-12"
-  },
-  "anonchange": {
-    "name": "AnonChange",
-    "slug": "anonchange",
-    "profileUrl": "https://monerica.com/site/anonchange",
-    "website": "https://anonchange.com",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Own",
-    "rates": "Fixed & Float",
-    "javascript": "Required",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2021-11-25",
-    "description": "The only transparent exchange site, we display our reserves / liquidity on site, have instant swaps without any 3rd party services whatsoever cloudflare-free aswell.",
-    "rating": {
-      "average": 4.2,
-      "reviews": 6
-    },
-    "added": "2026-10-17",
     "updated": "2026-11-12"
   },
   "anonkyc": {
@@ -5108,12 +5076,6 @@
     "slug": "coincards",
     "profileUrl": "https://monerica.com/site/coincards",
     "website": "https://coincards.com/us/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://6v6ffrjiqp7rywcbtgx5mq4hrc3x5ejeoxgnoq5ejrx464cbqdrfkkyd.onion/"
-      }
-    ],
     "category": "Cards",
     "subcategory": "Gift Cards",
     "categoryUrl": "https://monerica.com/cards/gift-cards",
@@ -5132,7 +5094,7 @@
       "reviews": 3
     },
     "added": "2022-06-22",
-    "updated": "2026-11-18"
+    "updated": "2026-12-01"
   },
   "coincart-store": {
     "name": "Coincart.store",
@@ -8431,26 +8393,6 @@
     "added": "2026-07-29",
     "updated": "2026-11-10"
   },
-  "fortunaswap": {
-    "name": "FortunaSwap",
-    "slug": "fortunaswap",
-    "profileUrl": "https://monerica.com/site/fortunaswap",
-    "website": "https://fortunaswap.net/",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2026-07-08",
-    "description": "Anonymous by design. No identity checks, no transaction monitoring, no blocked funds.",
-    "added": "2026-08-04",
-    "updated": "2026-08-04"
-  },
   "fosshub": {
     "name": "Fosshub",
     "slug": "fosshub",
@@ -10286,34 +10228,6 @@
     "added": "2022-06-22",
     "updated": "2026-11-13"
   },
-  "hollymolly": {
-    "name": "Hollymolly",
-    "slug": "hollymolly",
-    "profileUrl": "https://monerica.com/site/hollymolly",
-    "website": "https://hollymolly.io/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://hllymlyl73oqlawq7rcstrc545uxrdy3n4z6spvm7ffgszlvpukagqyd.onion/"
-      }
-    ],
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "rates": "Fixed & Float",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "API Available",
-      "Email Not Required"
-    ],
-    "founded": "2026-02-05",
-    "description": "Private no-KYC crypto swap site with a pure HTML and CSS interface that works without JavaScript, a Tor mirror, automatic refunds to your refund address and an API.",
-    "added": "2026-11-18",
-    "updated": "2026-11-18"
-  },
   "honest-people": {
     "name": "Honest People",
     "slug": "honest-people",
@@ -12004,12 +11918,6 @@
     "slug": "kuroswap",
     "profileUrl": "https://monerica.com/site/kuroswap",
     "website": "https://brewpage.app/public/8CBq2bnUG6",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://kuro3vrgpd26aiibzplwucmhrfox4qqytvawrxl3mreon6rb7ggdclad.onion/"
-      }
-    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -12024,7 +11932,7 @@
     "founded": "2026-10-16",
     "description": "Non-custodial, Tor-native cryptocurrency exchange. Fully functional without JavaScript or registration. Prioritizes user privacy and control.",
     "added": "2026-10-26",
-    "updated": "2026-11-09"
+    "updated": "2026-12-01"
   },
   "kvantis": {
     "name": "Kvantis",
@@ -14009,12 +13917,6 @@
     "slug": "monero",
     "profileUrl": "https://monerica.com/site/monero",
     "website": "https://www.getmonero.org",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://monerotoruzizulg5ttgat2emf4d6fbmiea25detrmmy7erypseyteyd.onion/index.html"
-      }
-    ],
     "category": "Non-Profits",
     "subcategory": "Technologies",
     "categoryUrl": "https://monerica.com/non-profits/technologies",
@@ -14023,7 +13925,7 @@
     "founded": "2014-06-12",
     "description": "Official website for Monero. Guides, resources, the official GUI and CLI wallet downloads and more.",
     "added": "2022-06-22",
-    "updated": "2026-11-12"
+    "updated": "2026-12-01"
   },
   "monero-and-privacycoin": {
     "name": "Monero & PrivacyCoin",
@@ -16986,8 +16888,8 @@
     "founded": "2025-08-18",
     "description": "Temporary email address for 60 min. No registration, no tracking, no KYC. Perfect for downloads, newsletters etc.",
     "rating": {
-      "average": 5,
-      "reviews": 1
+      "average": 4.5,
+      "reviews": 2
     },
     "added": "2025-08-23",
     "updated": "2026-11-18"
@@ -19082,12 +18984,6 @@
     "slug": "pegasusswap",
     "profileUrl": "https://monerica.com/site/pegasusswap",
     "website": "https://pegasusswap.com",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "https://zzouisjdnsh2m3baklcxdi25b5by53cjvb77sziyewyivyj7ubt6gead.onion/"
-      }
-    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -19110,7 +19006,7 @@
       "reviews": 7
     },
     "added": "2025-01-22",
-    "updated": "2026-11-22"
+    "updated": "2026-12-01"
   },
   "peptimal-com": {
     "name": "Peptimal.com",
@@ -19556,26 +19452,6 @@
     "description": "A privacy-first payment processor for Monero, Zcash, Bitcoin, Litecoin, Ethereum and Solana. One script tag, 0.25% fees, every payment forwarded straight to your wallet.",
     "added": "2026-07-28",
     "updated": "2026-11-09"
-  },
-  "plinko-xmr": {
-    "name": "Plinko XMR",
-    "slug": "plinko-xmr",
-    "profileUrl": "https://monerica.com/site/plinko-xmr",
-    "website": "https://dropxmr.com/",
-    "category": "Businesses",
-    "subcategory": "Gambling",
-    "categoryUrl": "https://monerica.com/businesses/gambling",
-    "status": "Admitted",
-    "restrictions": {
-      "countriesNotServed": [
-        "IR"
-      ],
-      "other": "Minimum age 18"
-    },
-    "founded": "2026-11-15",
-    "description": "Non-custodial crypto swaps, sports betting on football, basketball and MMA, casino games including Plinko, prediction markets and gift cards. Place sports bets.",
-    "added": "2026-11-15",
-    "updated": "2026-11-16"
   },
   "poloniex": {
     "name": "Poloniex",
@@ -21573,6 +21449,21 @@
     "description": "German online clothing shop with apparel for Swabians, printed with sayings in the Swabian dialect.",
     "added": "2025-03-26",
     "updated": "2026-10-30"
+  },
+  "sealedin": {
+    "name": "SealedIn",
+    "slug": "sealedin",
+    "profileUrl": "https://monerica.com/site/sealedin",
+    "website": "https://sealedin.ai/",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2026-11-04",
+    "description": "Private LLM API on attested GPUs with OpenAI and Anthropic compatible endpoints. Serves GLM, Kimi, DeepSeek and Qwen models for Claude Code, Cursor and other clients. In beta.",
+    "added": "2026-12-01",
+    "updated": "2026-12-01"
   },
   "sebastian-perez": {
     "name": "Sebastian Perez",
@@ -26670,22 +26561,6 @@
     "founded": "2009-08-20",
     "description": "Web hosting company offering shared and DMCA-free hosting, KVM and OpenVZ VPS, RDP and dedicated servers in the USA, France, Germany and the Netherlands.",
     "added": "2025-09-07",
-    "updated": "2026-11-12"
-  },
-  "vpster": {
-    "name": "Vpster",
-    "slug": "vpster",
-    "profileUrl": "https://monerica.com/site/vpster",
-    "website": "https://vpster.net",
-    "category": "Web Hosting",
-    "subcategory": "VPS Hosting",
-    "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "founded": "2026-09-07",
-    "description": "Linux and Windows VPS with a dedicated IPv4 and a 1 Gbps DDoS-protected port. Monthly from 512 MB RAM. Email signup, no ID upload. Instant SSH or RDP after the wallet debit.",
-    "added": "2026-09-09",
     "updated": "2026-11-12"
   },
   "w3bs3c": {

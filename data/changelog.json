@@ -1,5 +1,65 @@
 [
   {
+    "timestamp": "2026-12-01T13:52:00Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SealedIn",
+    "slug": "sealedin",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/sealedin",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-01T13:52:00Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "AnonChange",
+    "slug": "anonchange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/anonchange",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-12-01T13:52:00Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "FortunaSwap",
+    "slug": "fortunaswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/fortunaswap",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-01T13:52:00Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Hollymolly",
+    "slug": "hollymolly",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/hollymolly",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-01T13:52:00Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Plinko XMR",
+    "slug": "plinko-xmr",
+    "category": "Businesses \u203a Gambling",
+    "profileUrl": "https://monerica.com/site/plinko-xmr",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-01T13:52:00Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Vpster",
+    "slug": "vpster",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/vpster",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
     "timestamp": "2026-12-01T01:11:04Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1937,66 +1997,6 @@
     "slug": "ir-eyewear",
     "category": "Businesses \u203a Clothing, Apparel & Accessories",
     "profileUrl": "https://monerica.com/site/ir-eyewear",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-10T18:36:12Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Mobit",
-    "slug": "mobit",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/mobit",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-10T18:36:12Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Nadeko Monero Node",
-    "slug": "nadeko-monero-node",
-    "category": "Nodes \u203a Public Remote Nodes & Operators",
-    "profileUrl": "https://monerica.com/site/nadeko-monero-node",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-10T18:36:12Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "OffshoreRacks",
-    "slug": "offshoreracks",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/offshoreracks",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-10T18:36:12Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Plisio",
-    "slug": "plisio",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/plisio",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-10T18:36:12Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Xmr.university",
-    "slug": "xmr-university",
-    "category": "Education \u203a Guides",
-    "profileUrl": "https://monerica.com/site/xmr-university",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-10T06:50:15Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Hostealo",
-    "slug": "hostealo",
-    "category": "Web Hosting \u203a VPS & Dedicated Server Providers",
-    "profileUrl": "https://monerica.com/site/hostealo",
     "detail": "Removed from directory (was Admitted)"
   }
 ]

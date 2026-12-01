@@ -4,7 +4,43 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Tue, 01 Dec 2026 08:08:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:52:00 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] SealedIn — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/sealedin</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">sealedin-NEW_LISTING-2026-12-01T13:52:00Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] AnonChange — Removed from directory (was Verified)</title>
+      <link>https://monerica.com/site/anonchange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Verified)</description>
+      <guid isPermaLink="false">anonchange-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] FortunaSwap — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/fortunaswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">fortunaswap-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Hollymolly — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/hollymolly</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">hollymolly-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Plinko XMR — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/plinko-xmr</link>
+      <description>Category: Businesses › Gambling | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">plinko-xmr-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Vpster — Removed from directory (was Questionable)</title>
+      <link>https://monerica.com/site/vpster</link>
+      <description>Category: Web Hosting › VPS Hosting | Removed from directory (was Questionable)</description>
+      <guid isPermaLink="false">vpster-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] Beluga — Status changed: Questionable → Admitted</title>
       <link>https://monerica.com/site/beluga</link>
@@ -208,42 +244,6 @@
       <link>https://monerica.com/site/monero-community-index</link>
       <description>Category: Other Directories › Monero Directories | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">monero-community-index-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Directory — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-directory</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-directory-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Eco system — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-eco-system</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-eco-system-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Friendly — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/monero-friendly</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">monero-friendly-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Tier List — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-tier-list</link>
-      <description>Category: Other Directories › No KYC Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-tier-list-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] MoneroDir — Removed from directory (was Scam)</title>
-      <link>https://monerica.com/site/monerodir</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Scam)</description>
-      <guid isPermaLink="false">monerodir-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] MoneroIndex.com — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/moneroindex-com</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">moneroindex-com-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
     </item>
   </channel>
 </rss>
