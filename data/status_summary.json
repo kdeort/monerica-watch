@@ -1,13 +1,23 @@
 {
-  "generated": "2026-11-30T18:42:13Z",
-  "total": 1435,
-  "verified": 284,
-  "admitted": 1001,
-  "questionable": 92,
-  "scam": 58,
+  "generated": "2026-12-01T00:08:54Z",
+  "total": 1436,
+  "verified": 283,
+  "admitted": 1003,
+  "questionable": 91,
+  "scam": 59,
   "no_kyc": 376,
   "tor_enabled": 147,
   "active_warnings": [
+    {
+      "name": "Pryvero.net",
+      "slug": "pryvero-net",
+      "profileUrl": "https://monerica.com/site/pryvero-net",
+      "category": "Cards \u203a Reloadable Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-01"
+    },
     {
       "name": "Reflectacles",
       "slug": "reflectacles",
@@ -77,16 +87,6 @@
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-11-22"
-    },
-    {
-      "name": "Beluga",
-      "slug": "beluga",
-      "profileUrl": "https://monerica.com/site/beluga",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-11-21"
     },
     {
       "name": "SnapSwap.io",

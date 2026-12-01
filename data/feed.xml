@@ -4,7 +4,31 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:55:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:11:04 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] Beluga — Status changed: Questionable → Admitted</title>
+      <link>https://monerica.com/site/beluga</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Questionable → Admitted</description>
+      <guid isPermaLink="false">beluga-STATUS_CHANGE-2026-12-01T01:11:04Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] NorthHost — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/northhost</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">northhost-NEW_LISTING-2026-12-01T01:11:04Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Pryvero.net — Status changed: Verified → Scam</title>
+      <link>https://monerica.com/site/pryvero-net</link>
+      <description>Category: Cards › Reloadable Cards | Status changed: Verified → Scam</description>
+      <guid isPermaLink="false">pryvero-net-STATUS_CHANGE-2026-12-01T01:11:04Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] Pryvero.net — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/pryvero-net</link>
+      <description>Category: Cards › Reloadable Cards | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">pryvero-net-WARNING_ADDED-2026-12-01T01:11:04Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AethelBlock — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/aethelblock</link>
@@ -220,30 +244,6 @@
       <link>https://monerica.com/site/moneroindex-com</link>
       <description>Category: Other Directories › Monero Directories | Removed from directory (was Questionable)</description>
       <guid isPermaLink="false">moneroindex-com-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Moneroist — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/moneroist</link>
-      <description>Category: Other Directories › Monero Directories | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">moneroist-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] MoneroMaps — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/moneromaps</link>
-      <description>Category: Other Directories › Business Directories | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">moneromaps-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] MoneroShameList.com — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/moneroshamelist-com</link>
-      <description>Category: Other Directories › Miscellaneous | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">moneroshamelist-com-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] NULL_ROUTE Privacy Directory — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/null-route-privacy-directory</link>
-      <description>Category: Other Directories › No KYC Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">null-route-privacy-directory-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
     </item>
   </channel>
 </rss>

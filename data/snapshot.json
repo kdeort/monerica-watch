@@ -2221,7 +2221,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Questionable",
+    "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Float",
@@ -2233,7 +2233,7 @@
     "founded": "2026-11-05",
     "description": "No-account swaps between Monero, Bitcoin, Ethereum and Solana, plus a 1:1 XMR to XMR2 bridge on Hyperliquid with a standing USDC bid and live reserve proofs.",
     "added": "2026-11-15",
-    "updated": "2026-11-21"
+    "updated": "2026-11-30"
   },
   "berggold": {
     "name": "Berggold",
@@ -17441,6 +17441,20 @@
     "added": "2026-11-26",
     "updated": "2026-11-26"
   },
+  "northhost": {
+    "name": "NorthHost",
+    "slug": "northhost",
+    "profileUrl": "https://monerica.com/site/northhost",
+    "website": "https://northhost.eu",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "javascript": "Required",
+    "description": "Linux and Windows VPS on AMD Ryzen 9 or Intel Xeon Gold with NVMe storage and DDoS protection, hosted in France and Canada. Game server and web hosting also available.",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
   "nosint": {
     "name": "NoSINT",
     "slug": "nosint",
@@ -20260,11 +20274,11 @@
     "name": "Pryvero.net",
     "slug": "pryvero-net",
     "profileUrl": "https://monerica.com/site/pryvero-net",
-    "website": "https://pryvero.net/",
     "category": "Cards",
     "subcategory": "Reloadable Cards",
     "categoryUrl": "https://monerica.com/cards/reloadable-cards",
-    "status": "Verified",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "restrictions": {
@@ -20295,11 +20309,11 @@
     "founded": "2026-01-01",
     "description": "Spend Your Crypto. Privately. Fund your account with 100+ cryptocurrencies. Get a virtual card instantly. Pay anywhere\u2014online or in-store (Google Pay or Apple Pay).",
     "rating": {
-      "average": 5,
-      "reviews": 1
+      "average": 3,
+      "reviews": 2
     },
     "added": "2026-05-30",
-    "updated": "2026-11-13"
+    "updated": "2026-12-01"
   },
   "psb-hosting": {
     "name": "Psb Hosting",
