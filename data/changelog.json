@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-02T13:49:16Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "OnionGPT",
+    "slug": "oniongpt",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/oniongpt",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-02T01:36:21Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1988,15 +1998,5 @@
     "category": "Phone & SMS \u203a eSIMs & SIM Cards",
     "profileUrl": "https://monerica.com/site/goafk",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-11T00:37:31Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "PhantomVPS",
-    "slug": "phantomvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/phantomvps",
-    "detail": "Status changed: Admitted \u2192 Verified"
   }
 ]

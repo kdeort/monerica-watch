@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Wed, 02 Dec 2026 08:04:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:49:16 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] OnionGPT — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/oniongpt</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">oniongpt-NEW_LISTING-2026-12-02T13:49:16Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonChange — Added to directory (Status: Verified, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/anonchange</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/buy-uk-esim</link>
       <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Removed from directory (was Verified)</description>
       <guid isPermaLink="false">buy-uk-esim-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Cryptwerk — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/cryptwerk</link>
-      <description>Category: Other Directories › Business Directories | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">cryptwerk-REMOVED_LISTING-2026-11-29T18:38:11Z</guid>
     </item>
   </channel>
 </rss>

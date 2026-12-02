@@ -17973,6 +17973,28 @@
     "added": "2025-09-08",
     "updated": "2026-11-13"
   },
+  "oniongpt": {
+    "name": "OnionGPT",
+    "slug": "oniongpt",
+    "profileUrl": "https://monerica.com/site/oniongpt",
+    "website": "https://oniongpt.xyz",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://nhck7iihxkawbpmm3jjnreglv2goaibbfcytr4tfh5aeohz46qri3xid.onion"
+      }
+    ],
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "javascript": "Required",
+    "country": "RU",
+    "founded": "2026-11-30",
+    "description": "Private AI chat with uncensored open models including Qwen, DeepSeek, Kimi and GLM, a Tor .onion address and a desktop client with built-in Tor.",
+    "added": "2026-12-02",
+    "updated": "2026-12-02"
+  },
   "onionswap": {
     "name": "OnionSwap",
     "slug": "onionswap",
@@ -18848,9 +18870,9 @@
       "Letter of Guarantee"
     ],
     "founded": "2026-10-16",
-    "description": "Operator-run exchange desk with fixed, pre-locked rates. Pay by bank transfer or wire in EUR, USD, GBP, CNY, HKD, SGD or AED. No account needed.",
+    "description": "Operator-run exchange desk with fixed, pre-locked quotes. Crypto-to-crypto swaps and fiat-to-crypto buys by bank transfer or wire in EUR, USD, GBP, CNY, HKD, SGD or AED.",
     "added": "2026-11-23",
-    "updated": "2026-11-23"
+    "updated": "2026-12-02"
   },
   "paykassa": {
     "name": "PayKassa",
@@ -21749,8 +21771,8 @@
     "founded": "2021-07-18",
     "description": "Anonymous VPS, cloud and dedicated servers plus web hosting in the Netherlands, Germany, Finland, the USA, Canada and Singapore.",
     "rating": {
-      "average": 4.1,
-      "reviews": 7
+      "average": 4.2,
+      "reviews": 8
     },
     "added": "2023-09-12",
     "updated": "2026-11-12"
@@ -24083,6 +24105,12 @@
     "slug": "swapdusk",
     "profileUrl": "https://monerica.com/site/swapdusk",
     "website": "https://swapdusk.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://duskvjsvrpcpznjpjuaxgpnitb42i5no5vc2oib7esui3m66qeaik4qd.onion/"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -24096,9 +24124,9 @@
       "API Available"
     ],
     "founded": "2026-11-06",
-    "description": "Instant crypto swaps across 21 coins and networks including BTC, XMR, LTC, USDT and PIVX. Floating rates, itemized fees shown before you send, and swap tracking by ID.",
+    "description": "Private crypto swaps at live order-book rates with no account and no KYC. Pick any pair, get a guaranteed minimum or refund, and track swaps by ID. Tor mirror available.",
     "added": "2026-11-10",
-    "updated": "2026-11-17"
+    "updated": "2026-12-02"
   },
   "swapgate": {
     "name": "Swapgate",
@@ -24198,6 +24226,12 @@
     "slug": "swapped",
     "profileUrl": "https://monerica.com/site/swapped",
     "website": "https://swapped.gg",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://5ffukyni665oi3ogmsh46eat4bj455omn4qhzdiyg6e7f465lctbjqqd.onion/"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -24212,13 +24246,13 @@
     ],
     "country": "UA",
     "founded": "2026-04-11",
-    "description": "A privacy-focused crypto platform offering crypto swaps, virtual cards, and crypto-to-cash services with local cash handovers or home delivery in supported locations.",
+    "description": "Crypto swap service with live quotes, encrypted order tracking and refund addresses, plus virtual cards and local cash handovers in supported locations.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2026-10-26",
-    "updated": "2026-11-12"
+    "updated": "2026-12-02"
   },
   "swapper": {
     "name": "Swapper",
@@ -27955,8 +27989,8 @@
     "founded": "2026-01-16",
     "description": "Fastest XMR \u2192 clean CEX liquidity offramp. No KYC, no JavaScript, available on clearnet and Onion.",
     "rating": {
-      "average": 4.5,
-      "reviews": 2
+      "average": 3.3,
+      "reviews": 3
     },
     "added": "2026-01-30",
     "updated": "2026-11-21"
