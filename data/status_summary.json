@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-01T19:31:33Z",
-  "total": 1433,
-  "verified": 282,
-  "admitted": 1002,
+  "generated": "2026-12-02T00:49:37Z",
+  "total": 1434,
+  "verified": 284,
+  "admitted": 1001,
   "questionable": 91,
   "scam": 58,
-  "no_kyc": 372,
+  "no_kyc": 373,
   "tor_enabled": 142,
   "active_warnings": [
+    {
+      "name": "AnonRefill.com",
+      "slug": "anonrefill-com",
+      "profileUrl": "https://monerica.com/site/anonrefill-com",
+      "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-02"
+    },
     {
       "name": "Pryvero.net",
       "slug": "pryvero-net",
@@ -57,16 +67,6 @@
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-11-27"
-    },
-    {
-      "name": "AnonRefill.com",
-      "slug": "anonrefill-com",
-      "profileUrl": "https://monerica.com/site/anonrefill-com",
-      "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-11-24"
     },
     {
       "name": "Wagyu.xyz",

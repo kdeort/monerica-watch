@@ -1220,6 +1220,32 @@
     "added": "2023-01-08",
     "updated": "2026-11-12"
   },
+  "anonchange": {
+    "name": "AnonChange",
+    "slug": "anonchange",
+    "profileUrl": "https://monerica.com/site/anonchange",
+    "website": "https://anonchange.cx",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Verified",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Fixed & Float",
+    "javascript": "Required",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2021-11-25",
+    "description": "The only transparent exchange site, we display our reserves / liquidity on site, have instant swaps without any 3rd party services whatsoever cloudflare-free aswell.",
+    "rating": {
+      "average": 4.2,
+      "reviews": 6
+    },
+    "added": "2026-10-17",
+    "updated": "2026-12-01"
+  },
   "anonkyc": {
     "name": "AnonKyc",
     "slug": "anonkyc",
@@ -1301,16 +1327,19 @@
     "liquidity": "Own",
     "javascript": "Optional",
     "tags": [
-      "API Available"
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
     ],
     "founded": "2026-04-03",
-    "description": "Online store selling eSIM data plans for 200+ countries.",
+    "description": "Travel eSIM data plans for 202 countries with country and regional plans, installed by QR code or tap, no physical SIM needed. Plans start at $0.60.",
     "rating": {
       "average": 4.5,
       "reviews": 2
     },
     "added": "2026-04-06",
-    "updated": "2026-11-24"
+    "updated": "2026-12-02"
   },
   "anonymd": {
     "name": "AnonyMD",
@@ -2723,7 +2752,7 @@
     "category": "Exchanges",
     "subcategory": "Centralized Exchanges (Account Required)",
     "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Mandatory KYC",
     "liquidity": "Own",
     "javascript": "Required",
@@ -2745,7 +2774,7 @@
     "founded": "2012-10-11",
     "description": "Centralized cryptocurrency exchange with spot, margin and derivatives trading. Monero (XMR) trades against USD, BTC and USDT, plus XMR perpetual futures.",
     "added": "2022-06-22",
-    "updated": "2026-11-13"
+    "updated": "2026-12-01"
   },
   "bitgolder": {
     "name": "Bitgolder",
@@ -3736,9 +3765,9 @@
     },
     "country": "US",
     "founded": "2022-03-17",
-    "description": "Body-safe borosilicate glass toys for adults. Beginner and advanced pieces, ships plain with no branding to the lower 48 states and DC. 18+ only.",
+    "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-11-13"
+    "updated": "2026-12-01"
   },
   "buynumber": {
     "name": "BuyNumber",
@@ -9070,8 +9099,8 @@
     "founded": "2024-10-18",
     "description": "Anonymous Crypto Exchange \u2013 No KYC Crypto Swap. 1,600+ supported coins, a fast, private, and hassle-free way to exchange crypto on your own terms.",
     "rating": {
-      "average": 4.3,
-      "reviews": 13
+      "average": 4.2,
+      "reviews": 14
     },
     "added": "2026-01-06",
     "updated": "2026-11-18"
@@ -10555,27 +10584,6 @@
     "description": "Centralized crypto exchange with Monero (XMR) spot markets including XMR/USDT and XMR/BTC, plus XMR/USDT perpetual futures, and trading for 600+ other cryptocurrencies.",
     "added": "2025-08-06",
     "updated": "2026-11-13"
-  },
-  "hupexchange": {
-    "name": "HupExchange",
-    "slug": "hupexchange",
-    "profileUrl": "https://monerica.com/site/hupexchange",
-    "website": "https://hup.exchange",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Rare KYC",
-    "rates": "Fixed & Float",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "Email Not Required"
-    ],
-    "founded": "2026-10-24",
-    "description": "Crypto swap service with no account needed. Send a deposit to the address shown and the exchanged coins go to your own wallet.",
-    "added": "2026-11-29",
-    "updated": "2026-11-30"
   },
   "husher": {
     "name": "Husher",
@@ -14848,21 +14856,6 @@
     "added": "2025-12-18",
     "updated": "2026-11-12"
   },
-  "monero-ocean": {
-    "name": "Monero Ocean",
-    "slug": "monero-ocean",
-    "profileUrl": "https://monerica.com/site/monero-ocean",
-    "website": "https://moneroocean.stream",
-    "category": "Mining",
-    "subcategory": "Pools",
-    "categoryUrl": "https://monerica.com/mining/pools",
-    "status": "Admitted",
-    "javascript": "Required",
-    "founded": "2017-08-11",
-    "description": "Monero mining pool with a dashboard tracking wallets, workers, ports, blocks, payments, and XMR payouts.",
-    "added": "2022-06-22",
-    "updated": "2026-11-09"
-  },
   "monero-one": {
     "name": "Monero One",
     "slug": "monero-one",
@@ -15923,6 +15916,25 @@
     "description": "Reorg-aware Monero (XMR) network metrics: live chain reorganizations, orphan blocks, network hashrate, block time, mempool, mining-pool distribution and Nakamoto coefficient.",
     "added": "2026-07-30",
     "updated": "2026-11-12"
+  },
+  "moneroocean": {
+    "name": "MoneroOcean",
+    "slug": "moneroocean",
+    "profileUrl": "https://monerica.com/site/moneroocean",
+    "website": "https://moneroocean.stream",
+    "category": "Mining",
+    "subcategory": "Pools",
+    "categoryUrl": "https://monerica.com/mining/pools",
+    "status": "Admitted",
+    "javascript": "Required",
+    "founded": "2017-08-11",
+    "description": "Mining pool that lets miners use their native algorithms across multiple coins, with a dashboard for wallets, workers, blocks and payments, and all rewards paid out in XMR.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
+    "added": "2022-06-22",
+    "updated": "2026-12-01"
   },
   "monerooo": {
     "name": "Monerooo",
@@ -27680,9 +27692,9 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-03-12",
-    "description": "No-KYC travel eSIMs for 200+ countries, insured LBMA .9999 gold and silver bullion, non-custodial swap routing and a sandboxed pay-per-session privacy AI assistant.",
+    "description": "No-KYC travel eSIMs for 200+ countries, insured LBMA .9999 gold and silver bullion, non-custodial swap routing and a sandboxed privacy AI assistant billed per session.",
     "added": "2026-11-23",
-    "updated": "2026-11-29"
+    "updated": "2026-12-01"
   },
   "xmr-fan": {
     "name": "xmr.fan",
@@ -28916,5 +28928,19 @@
     "description": "Instant crypto swaps across 196 pairs with signed quotes and receipts, refund address protection and a Tor onion mirror.",
     "added": "2026-11-26",
     "updated": "2026-11-26"
+  },
+  "ze-carioca": {
+    "name": "Z\u00e9 Carioca",
+    "slug": "ze-carioca",
+    "profileUrl": "https://monerica.com/site/ze-carioca",
+    "website": "https://zecarioca.cgic.ai/",
+    "category": "Non-Profits",
+    "subcategory": "Individuals",
+    "categoryUrl": "https://monerica.com/non-profits/individuals",
+    "status": "Admitted",
+    "founded": "2025-01-30",
+    "description": "OSINT case archive with docket analysis, timeline, sources and a legal defense fund supporting a family's legal costs.",
+    "added": "2026-12-02",
+    "updated": "2026-12-02"
   }
 }
