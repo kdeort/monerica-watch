@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-02T13:35:53Z",
-  "total": 1435,
-  "verified": 284,
-  "admitted": 1002,
-  "questionable": 91,
+  "generated": "2026-12-03T19:04:57Z",
+  "total": 1445,
+  "verified": 282,
+  "admitted": 1013,
+  "questionable": 92,
   "scam": 58,
-  "no_kyc": 373,
-  "tor_enabled": 145,
+  "no_kyc": 379,
+  "tor_enabled": 148,
   "active_warnings": [
+    {
+      "name": "rdp.monster",
+      "slug": "rdp-monster",
+      "profileUrl": "https://monerica.com/site/rdp-monster",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-03"
+    },
     {
       "name": "AnonRefill.com",
       "slug": "anonrefill-com",
@@ -492,16 +502,6 @@
       "name": "Btc Bullions",
       "slug": "btc-bullions",
       "profileUrl": "https://monerica.com/site/btc-bullions",
-      "category": "Businesses \u203a Precious Metals",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-11-12"
-    },
-    {
-      "name": "BTC Mints",
-      "slug": "btc-mints",
-      "profileUrl": "https://monerica.com/site/btc-mints",
       "category": "Businesses \u203a Precious Metals",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
