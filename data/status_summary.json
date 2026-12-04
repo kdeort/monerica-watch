@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-03T19:04:57Z",
-  "total": 1445,
-  "verified": 282,
-  "admitted": 1013,
+  "generated": "2026-12-04T11:32:12Z",
+  "total": 1447,
+  "verified": 281,
+  "admitted": 1015,
   "questionable": 92,
-  "scam": 58,
+  "scam": 59,
   "no_kyc": 379,
   "tor_enabled": 148,
   "active_warnings": [
+    {
+      "name": "PlataSwap",
+      "slug": "plataswap",
+      "profileUrl": "https://monerica.com/site/plataswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-04"
+    },
     {
       "name": "rdp.monster",
       "slug": "rdp-monster",
@@ -496,16 +506,6 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-11-12"
-    },
-    {
-      "name": "Btc Bullions",
-      "slug": "btc-bullions",
-      "profileUrl": "https://monerica.com/site/btc-bullions",
-      "category": "Businesses \u203a Precious Metals",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-11-12"
     }
   ]

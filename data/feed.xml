@@ -4,7 +4,31 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:39:00 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Infrawire — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/infrawire</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">infrawire-NEW_LISTING-2026-12-04T12:39:00Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] PlataSwap — Status changed: Verified → Scam</title>
+      <link>https://monerica.com/site/plataswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Verified → Scam</description>
+      <guid isPermaLink="false">plataswap-STATUS_CHANGE-2026-12-04T12:39:00Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] PlataSwap — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/plataswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">plataswap-WARNING_ADDED-2026-12-04T12:39:00Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Ulvium — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/ulvium</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">ulvium-NEW_LISTING-2026-12-04T12:39:00Z</guid>
+    </item>
     <item>
       <title>[KYC_CHANGE] Beeswax — KYC policy changed: Not Stated → Guaranteed No KYC</title>
       <link>https://monerica.com/site/beeswax</link>
@@ -220,30 +244,6 @@
       <link>https://monerica.com/site/noveraswap</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
       <guid isPermaLink="false">noveraswap-NEW_LISTING-2026-11-30T18:55:15Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] xmrhop — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/xmrhop</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">xmrhop-NEW_LISTING-2026-11-30T18:55:15Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] HupExchange — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/hupexchange</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">hupexchange-NEW_LISTING-2026-11-30T07:13:05Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Reflectacles — Status changed: Verified → Questionable</title>
-      <link>https://monerica.com/site/reflectacles</link>
-      <description>Category: Businesses › Clothing, Apparel &amp; Accessories | Status changed: Verified → Questionable</description>
-      <guid isPermaLink="false">reflectacles-STATUS_CHANGE-2026-11-30T07:13:05Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Hup — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/hup</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">hup-REMOVED_LISTING-2026-11-30T07:13:05Z</guid>
     </item>
   </channel>
 </rss>

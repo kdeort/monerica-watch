@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-04T12:39:00Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Infrawire",
+    "slug": "infrawire",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/infrawire",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-04T12:39:00Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "PlataSwap",
+    "slug": "plataswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/plataswap",
+    "detail": "Status changed: Verified \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-04T12:39:00Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "PlataSwap",
+    "slug": "plataswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/plataswap",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-04T12:39:00Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Ulvium",
+    "slug": "ulvium",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/ulvium",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-03T19:15:36Z",
     "type": "KYC_CHANGE",
     "severity": "medium",
@@ -1958,45 +1998,5 @@
     "category": "Media \u203a Music & Radio",
     "profileUrl": "https://monerica.com/site/beam-up-music",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-13T18:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "HTTProxy",
-    "slug": "httproxy",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/httproxy",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-13T18:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Swaplume",
-    "slug": "swaplume",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/swaplume",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-13T18:39:09Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "BitMart",
-    "slug": "bitmart",
-    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-    "profileUrl": "https://monerica.com/site/bitmart",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-13T06:54:45Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Getatext",
-    "slug": "getatext",
-    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-    "profileUrl": "https://monerica.com/site/getatext",
-    "detail": "Status changed: Verified \u2192 Questionable"
   }
 ]

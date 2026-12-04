@@ -2535,7 +2535,7 @@
     "description": "Swap BTC, XMR, ETH, LTC, ZEC, SOL, AVAX, TRX and USDT with no account and no KYC. Floating or fixed rate, non-custodial, paid straight to your wallet.",
     "rating": {
       "average": 5,
-      "reviews": 2
+      "reviews": 3
     },
     "added": "2025-03-09",
     "updated": "2026-11-13"
@@ -4182,10 +4182,9 @@
     "profileUrl": "https://monerica.com/site/capsul",
     "website": "https://capsul.org/",
     "category": "Web Hosting",
-    "subcategory": "Shared & Cloud Hosting",
-    "categoryUrl": "https://monerica.com/web-hosting/shared-hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
     "status": "Admitted",
-    "kycPolicy": "Not Stated",
     "tags": [
       "Owns Physical Servers"
     ],
@@ -4193,7 +4192,7 @@
     "founded": "2020-03-09",
     "description": "Small cloud VPS service with daily root disk backups, fast local storage, hourly billing and a choice of Linux, BSD, Guix and NixOS images.",
     "added": "2026-11-15",
-    "updated": "2026-11-15"
+    "updated": "2026-12-03"
   },
   "car-battery-lb": {
     "name": "Car Battery LB",
@@ -10937,6 +10936,22 @@
     "description": "Crypto self-custody courses & individual coaching in regards to crypto privacy and security.",
     "added": "2024-03-19",
     "updated": "2026-11-12"
+  },
+  "infrawire": {
+    "name": "Infrawire",
+    "slug": "infrawire",
+    "profileUrl": "https://monerica.com/site/infrawire",
+    "website": "https://infrawire.net/vps/monero",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "CA",
+    "founded": "2026-05-20",
+    "description": "NVMe KVM VPS, Windows RDP and dedicated servers in 8 locations across Europe, North America and Asia. Root access, dedicated IPv4, ports up to 10 Gbit/s and 24/7 support.",
+    "added": "2026-12-03",
+    "updated": "2026-12-03"
   },
   "initech": {
     "name": "Initech",
@@ -19542,11 +19557,11 @@
     "name": "PlataSwap",
     "slug": "plataswap",
     "profileUrl": "https://monerica.com/site/plataswap",
-    "website": "https://plataswap.com/",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
@@ -19561,7 +19576,7 @@
     "founded": "2025-07-28",
     "description": "Non-custodial instant crypto exchange for swapping a range of coins with fixed or floating rates and no account required, with 24/7 live chat, Telegram and email support.",
     "added": "2026-07-08",
-    "updated": "2026-11-18"
+    "updated": "2026-12-04"
   },
   "platov": {
     "name": "Platov",
@@ -25938,6 +25953,20 @@
     "added": "2025-11-27",
     "updated": "2026-11-09"
   },
+  "ulvium": {
+    "name": "Ulvium",
+    "slug": "ulvium",
+    "profileUrl": "https://monerica.com/site/ulvium",
+    "website": "https://ulvium.com",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "founded": "2026-12-03",
+    "description": "AI coding agent for the terminal and desktop with no content filters, a 1M-token context, prepaid day plans with no auto-renewal, and no prompt or code storage.",
+    "added": "2026-12-03",
+    "updated": "2026-12-03"
+  },
   "uly-xyz": {
     "name": "Uly.XYZ",
     "slug": "uly-xyz",
@@ -26397,6 +26426,7 @@
     "categoryUrl": "https://monerica.com/web-hosting/vps",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
+    "country": "SC",
     "founded": "2026-11-12",
     "description": "VPS, RDP and dedicated servers across 8 jurisdictions with DMCA-resilient options, 10 Gbps DDoS protection and a 99.99% uptime SLA. No logs and no KYC.",
     "added": "2026-12-03",
