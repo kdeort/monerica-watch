@@ -1003,9 +1003,9 @@
       "Email Not Required"
     ],
     "founded": "2026-03-11",
-    "description": "Non-custodial swap aggregator comparing live quotes from 20+ providers side by side, with no account and no funds held.",
+    "description": "Non-custodial swap aggregator comparing live quotes from 20+ providers side by side across 1,500+ assets, with no funds held.",
     "added": "2026-11-05",
-    "updated": "2026-11-09"
+    "updated": "2026-12-05"
   },
   "altquick": {
     "name": "AltQuick",
@@ -1241,7 +1241,7 @@
     "description": "The only transparent exchange site, we display our reserves / liquidity on site, have instant swaps without any 3rd party services whatsoever cloudflare-free aswell.",
     "rating": {
       "average": 4.2,
-      "reviews": 6
+      "reviews": 5
     },
     "added": "2026-10-17",
     "updated": "2026-12-03"
@@ -2023,7 +2023,7 @@
     "description": "Private Cross Chain Swaps. Buy and exchange \u2014 fast, secure, no limits or default KYC. Low fees, instant swaps, and free AML verification.",
     "rating": {
       "average": 4.9,
-      "reviews": 13
+      "reviews": 14
     },
     "added": "2025-12-09",
     "updated": "2026-11-18"
@@ -4848,6 +4848,32 @@
     "description": "Offshore VPS, web hosting and private domain registration in multiple locations since 2016.",
     "added": "2025-07-30",
     "updated": "2026-11-12"
+  },
+  "clippsly": {
+    "name": "Clippsly",
+    "slug": "clippsly",
+    "profileUrl": "https://monerica.com/site/clippsly",
+    "website": "https://clippsly.com/",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "May trigger verification",
+      "tor": "May trigger verification"
+    },
+    "tags": [
+      "Account Not Required",
+      "API Available",
+      "Email Not Required"
+    ],
+    "country": "GB",
+    "founded": "2023-03-25",
+    "description": "Provides one-time paid music distribution to Roblox and cloud audio hosting with Subsonic streaming across six global regions. Accepts Fiat, Bitcoin and Monero.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
   },
   "cloaked-wireless": {
     "name": "Cloaked Wireless",
@@ -7908,6 +7934,22 @@
     "added": "2025-12-23",
     "updated": "2026-11-10"
   },
+  "exodushost": {
+    "name": "ExodusHost",
+    "slug": "exodushost",
+    "profileUrl": "https://monerica.com/site/exodushost",
+    "website": "https://exodushost.com",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "BD",
+    "founded": "2026-10-15",
+    "description": "KVM VPS on NVMe RAID-10 with outbound port 25 open on every plan for mail servers. Full root, DDoS protection, fast deployment and many global locations.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
+  },
   "exolix": {
     "name": "Exolix",
     "slug": "exolix",
@@ -9966,6 +10008,37 @@
     "description": "Price, liquidity, and trade statistics for Haveno/RetoSwap",
     "added": "2024-10-22",
     "updated": "2026-11-12"
+  },
+  "havenracks": {
+    "name": "HavenRacks",
+    "slug": "havenracks",
+    "profileUrl": "https://monerica.com/site/havenracks",
+    "website": "https://havenracks.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://qatnz6yk7pyi57m6e3rovdreabgh4yv6gwhblqid3crirxc7324fgrad.onion/"
+      }
+    ],
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "DMCA Ignored",
+      "Owns Physical Servers"
+    ],
+    "country": "US",
+    "founded": "2025-10-08",
+    "description": "Privacy-focused VPS and dedicated servers in Amsterdam with root access, bare-metal options and a no-ID signup. Colocation and IP transit are planned.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
   },
   "heleket": {
     "name": "Heleket",
@@ -19761,6 +19834,22 @@
     "added": "2025-07-29",
     "updated": "2026-11-12"
   },
+  "premiumpostcode": {
+    "name": "PremiumPostcode",
+    "slug": "premiumpostcode",
+    "profileUrl": "https://monerica.com/site/premiumpostcode",
+    "website": "https://premiumpostcode.com/",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "javascript": "Required",
+    "country": "GB",
+    "founded": "2026-10-03",
+    "description": "GIS heat map tool for visualizing price paid per square meter across England and Wales property markets, with free historical data and premium access to the latest sales.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
+  },
   "premsocks": {
     "name": "premSocks",
     "slug": "premsocks",
@@ -20384,8 +20473,8 @@
     "founded": "2026-01-01",
     "description": "Virtual Visa cards funded with cryptocurrency, reloadable, usable online and in-store through Google Pay or Apple Pay.",
     "rating": {
-      "average": 3.7,
-      "reviews": 3
+      "average": 4,
+      "reviews": 4
     },
     "added": "2026-05-30",
     "updated": "2026-12-01"
@@ -22481,7 +22570,7 @@
     "otherLinks": [
       {
         "label": "Tor",
-        "url": "http://silentxt5ugppd3viuf7qryhfgiuzyzku7d3bwnovjm7hzyizfy6wzid.onion/"
+        "url": "http://silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion/"
       }
     ],
     "category": "Exchanges",
@@ -22527,7 +22616,7 @@
       "reviews": 3
     },
     "added": "2023-10-01",
-    "updated": "2026-11-26"
+    "updated": "2026-12-04"
   },
   "silent-link": {
     "name": "Silent Link",
@@ -24761,6 +24850,22 @@
     "added": "2023-11-16",
     "updated": "2026-11-12"
   },
+  "swaptitan": {
+    "name": "SwapTitan",
+    "slug": "swaptitan",
+    "profileUrl": "https://monerica.com/site/swaptitan",
+    "website": "https://swaptitan.net/buy-monero",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "founded": "2026-04-11",
+    "description": "Swap aggregator comparing live rates across 9 instant exchange partners for USDC, USDT, BTC, ETH, SOL and Paysafecard to XMR swaps. Non-custodial with no account needed.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
+  },
   "swaptrade": {
     "name": "SwapTrade",
     "slug": "swaptrade",
@@ -24850,6 +24955,20 @@
     },
     "added": "2024-09-16",
     "updated": "2026-11-13"
+  },
+  "swapview": {
+    "name": "SwapView",
+    "slug": "swapview",
+    "profileUrl": "https://monerica.com/site/swapview",
+    "website": "https://swapview.net/",
+    "category": "Finance",
+    "subcategory": "Charts, Prices & Market Data",
+    "categoryUrl": "https://monerica.com/finance/charts-and-portfolios",
+    "status": "Admitted",
+    "founded": "2026-11-25",
+    "description": "Instant-swap exchange rate charts showing the best available rate per pair, how far typical quotes trail it, and how many exchanges are quoting, with XMR pairs.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
   },
   "swapzilla": {
     "name": "Swapzilla",
@@ -25614,7 +25733,7 @@
     "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps, and 0% TokensFund fee.",
     "rating": {
       "average": 4.8,
-      "reviews": 14
+      "reviews": 15
     },
     "added": "2026-06-11",
     "updated": "2026-11-23"
@@ -28891,6 +29010,21 @@
     "description": "Privacy-first creator platform. Sell memberships, put posts behind a paywall, and take tips with 0% platform fees. Payments settle directly to the creator's Monero wallet.",
     "added": "2026-10-25",
     "updated": "2026-11-12"
+  },
+  "zarzaashop": {
+    "name": "ZarzaaShop",
+    "slug": "zarzaashop",
+    "profileUrl": "https://monerica.com/site/zarzaashop",
+    "website": "https://zarzaashop.com/",
+    "category": "Businesses",
+    "subcategory": "Pornography & Adult Products",
+    "categoryUrl": "https://monerica.com/businesses/pornography-and-adult-products",
+    "status": "Admitted",
+    "country": "US",
+    "founded": "2026-08-15",
+    "description": "Online adult wellness, lingerie and intimate accessories store shipping across Europe in discreet, neutral packaging.",
+    "added": "2026-12-04",
+    "updated": "2026-12-04"
   },
   "zelcore": {
     "name": "Zelcore",

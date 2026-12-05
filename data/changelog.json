@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Clippsly",
+    "slug": "clippsly",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/clippsly",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "ExodusHost",
+    "slug": "exodushost",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/exodushost",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "HavenRacks",
+    "slug": "havenracks",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/havenracks",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "PremiumPostcode",
+    "slug": "premiumpostcode",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/premiumpostcode",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapTitan",
+    "slug": "swaptitan",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/swaptitan",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapView",
+    "slug": "swapview",
+    "category": "Finance \u203a Charts, Prices & Market Data",
+    "profileUrl": "https://monerica.com/site/swapview",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-05T00:33:23Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "ZarzaaShop",
+    "slug": "zarzaashop",
+    "category": "Businesses \u203a Pornography & Adult Products",
+    "profileUrl": "https://monerica.com/site/zarzaashop",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-04T12:39:00Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1927,76 +1997,6 @@
     "slug": "plinko-xmr",
     "category": "Businesses \u203a Gambling",
     "profileUrl": "https://monerica.com/site/plinko-xmr",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-15T18:29:21Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "xmr.gifts",
-    "slug": "xmr-gifts",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/xmr-gifts",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-15T06:47:59Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "HTTProxy",
-    "slug": "httproxy",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/httproxy",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-14T18:28:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "BitVPS",
-    "slug": "bitvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/bitvps",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-14T18:28:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "HideTap",
-    "slug": "hidetap",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/hidetap",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-14T00:37:23Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "SMMKings",
-    "slug": "smmkings",
-    "category": "Businesses \u203a Marketing",
-    "profileUrl": "https://monerica.com/site/smmkings",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-14T00:37:23Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "UncensoredLabs",
-    "slug": "uncensoredlabs",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/uncensoredlabs",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-13T18:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Beam Up Music",
-    "slug": "beam-up-music",
-    "category": "Media \u203a Music & Radio",
-    "profileUrl": "https://monerica.com/site/beam-up-music",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]
