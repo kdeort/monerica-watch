@@ -429,8 +429,8 @@
     "founded": "2026-08-28",
     "description": "Instant Monero exchange without an account. No email, no identity documents at any stage, including refunds. Payouts come from our own XMR reserve.",
     "rating": {
-      "average": 3,
-      "reviews": 2
+      "average": 3.7,
+      "reviews": 3
     },
     "added": "2026-09-07",
     "updated": "2026-11-27"
@@ -1248,7 +1248,7 @@
       "reviews": 5
     },
     "added": "2026-10-17",
-    "updated": "2026-12-03"
+    "updated": "2026-12-05"
   },
   "anonkyc": {
     "name": "AnonKyc",
@@ -1318,15 +1318,15 @@
     "added": "2025-03-03",
     "updated": "2026-10-30"
   },
-  "anonrefill-com": {
-    "name": "AnonRefill.com",
-    "slug": "anonrefill-com",
-    "profileUrl": "https://monerica.com/site/anonrefill-com",
+  "anonrefill": {
+    "name": "AnonRefill",
+    "slug": "anonrefill",
+    "profileUrl": "https://monerica.com/site/anonrefill",
     "website": "https://anonrefill.com",
     "category": "Phone & SMS",
     "subcategory": "eSIMs & SIM Cards",
     "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
-    "status": "Questionable",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "javascript": "Optional",
@@ -1337,13 +1337,13 @@
       "Email Not Required"
     ],
     "founded": "2026-04-03",
-    "description": "Travel eSIM data plans for 202 countries with country and regional plans, installed by QR code or tap, no physical SIM needed. Plans start at $0.60.",
+    "description": "Prepaid travel eSIM data plans for 200+ countries with country and regional options, installed by QR code or tap. No physical SIM needed, with 5% cashback on every plan.",
     "rating": {
       "average": 4.5,
       "reviews": 2
     },
     "added": "2026-04-06",
-    "updated": "2026-12-02"
+    "updated": "2026-12-05"
   },
   "anonymd": {
     "name": "AnonyMD",
@@ -20160,6 +20160,32 @@
     "added": "2026-08-05",
     "updated": "2026-11-12"
   },
+  "privesim": {
+    "name": "priveSIM",
+    "slug": "privesim",
+    "profileUrl": "https://monerica.com/site/privesim",
+    "website": "https://privesim.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://azgazloktsfxvtfrqzu3uyfzm2alyerijjbbsfjb5pcvylseskqk7zid.onion/"
+      }
+    ],
+    "category": "Phone & SMS",
+    "subcategory": "eSIMs & SIM Cards",
+    "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "restrictions": {
+      "tor": "Allowed"
+    },
+    "country": "MH",
+    "founded": "2026-06-25",
+    "description": "Prepaid data-only travel eSIMs for 177 countries plus regional plans, delivered as a QR code on screen. Works with Tor and without JavaScript.",
+    "added": "2026-12-05",
+    "updated": "2026-12-05"
+  },
   "privex": {
     "name": "Privex",
     "slug": "privex",
@@ -28338,7 +28364,6 @@
       "Account Not Required",
       "Affiliate Program",
       "API Available",
-      "DMCA Ignored",
       "Email Not Required",
       "Owns Physical Servers"
     ],

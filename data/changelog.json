@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-05T23:45:08Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AnonRefill",
+    "slug": "anonrefill",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/anonrefill",
+    "detail": "Added to directory (Status: Verified, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-05T23:45:08Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "priveSIM",
+    "slug": "privesim",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/privesim",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-05T23:45:08Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "AnonRefill.com",
+    "slug": "anonrefill-com",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/anonrefill-com",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
     "timestamp": "2026-12-05T15:05:50Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Cards \u203a Gift Cards",
     "profileUrl": "https://monerica.com/site/xmr-gifts",
     "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-11-16T00:51:40Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "xmr.gifts",
-    "slug": "xmr-gifts",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/xmr-gifts",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-11-15T18:29:21Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Capsul",
-    "slug": "capsul",
-    "category": "Web Hosting \u203a Shared & Cloud Hosting",
-    "profileUrl": "https://monerica.com/site/capsul",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-15T18:29:21Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Pirate Face",
-    "slug": "pirate-face",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/pirate-face",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]

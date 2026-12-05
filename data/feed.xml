@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:05:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:45:08 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] AnonRefill — Added to directory (Status: Verified, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/anonrefill</link>
+      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Verified, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">anonrefill-NEW_LISTING-2026-12-05T23:45:08Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] priveSIM — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/privesim</link>
+      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">privesim-NEW_LISTING-2026-12-05T23:45:08Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] AnonRefill.com — Removed from directory (was Questionable)</title>
+      <link>https://monerica.com/site/anonrefill-com</link>
+      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Removed from directory (was Questionable)</description>
+      <guid isPermaLink="false">anonrefill-com-REMOVED_LISTING-2026-12-05T23:45:08Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Unaligned — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/unaligned</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/anonchange</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Verified)</description>
       <guid isPermaLink="false">anonchange-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] FortunaSwap — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/fortunaswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">fortunaswap-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Hollymolly — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/hollymolly</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">hollymolly-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Plinko XMR — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/plinko-xmr</link>
-      <description>Category: Businesses › Gambling | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">plinko-xmr-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
     </item>
   </channel>
 </rss>
