@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-05T00:26:57Z",
-  "total": 1454,
+  "generated": "2026-12-05T13:22:57Z",
+  "total": 1455,
   "verified": 281,
-  "admitted": 1022,
+  "admitted": 1023,
   "questionable": 92,
   "scam": 59,
-  "no_kyc": 382,
-  "tor_enabled": 149,
+  "no_kyc": 383,
+  "tor_enabled": 150,
   "active_warnings": [
     {
       "name": "PlataSwap",

@@ -801,6 +801,10 @@
     ],
     "founded": "2026-10-24",
     "description": "Swap Bitcoin, Monero, Ethereum, Zcash, Solana, USDT and USDC with no account and no email. The rate is fixed when you start; a batch number is all you keep.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-10-31",
     "updated": "2026-11-06"
   },
@@ -6748,6 +6752,10 @@
     "country": "DE",
     "founded": "2026-04-17",
     "description": "Cheap VPS hosting in Germany with hourly billing. Transparent pricing, no hidden fees. Deploy your server in minutes and pay only for the hours it runs.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2026-11-06",
     "updated": "2026-11-12"
   },
@@ -26105,6 +26113,37 @@
     "added": "2025-12-27",
     "updated": "2026-11-12"
   },
+  "unaligned": {
+    "name": "Unaligned",
+    "slug": "unaligned",
+    "profileUrl": "https://monerica.com/site/unaligned",
+    "website": "https://unaligned.pw/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://fsu6t4bjixkyn265bjtxpexsozql5invv4xetcffpgdympdzhjwe5gqd.onion"
+      }
+    ],
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "restrictions": {
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
+    ],
+    "country": "CH",
+    "founded": "2026-10-18",
+    "description": "Uncensored and open-weight AI models for chat, image and video generation, with an OpenAI-compatible API. Pay-per-token usage with no subscription and no logs.",
+    "added": "2026-12-05",
+    "updated": "2026-12-05"
+  },
   "uncard": {
     "name": "UnCard",
     "slug": "uncard",
@@ -26539,7 +26578,7 @@
     "name": "VeilRack",
     "slug": "veilrack",
     "profileUrl": "https://monerica.com/site/veilrack",
-    "website": "https://veilrack.com/",
+    "website": "https://veilrack.com/ma",
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
@@ -26549,7 +26588,7 @@
     "founded": "2026-11-12",
     "description": "VPS, RDP and dedicated servers across 8 jurisdictions with DMCA-resilient options, 10 Gbps DDoS protection and a 99.99% uptime SLA. No logs and no KYC.",
     "added": "2026-12-03",
-    "updated": "2026-12-03"
+    "updated": "2026-12-05"
   },
   "veilswap": {
     "name": "VeilSwap",
@@ -28304,13 +28343,13 @@
       "Owns Physical Servers"
     ],
     "founded": "2026-01-16",
-    "description": "Fastest XMR \u2192 clean CEX liquidity offramp. No KYC, no JavaScript, available on clearnet and Onion.",
+    "description": "XMR offramp that pays out only clean, low-AML-score coins sourced from centralized exchanges. No KYC, JavaScript-free, with an onion service.",
     "rating": {
       "average": 3.3,
       "reviews": 3
     },
     "added": "2026-01-30",
-    "updated": "2026-11-21"
+    "updated": "2026-12-05"
   },
   "xmr402": {
     "name": "XMR402",
