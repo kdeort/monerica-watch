@@ -28405,8 +28405,8 @@
     "founded": "2026-01-16",
     "description": "XMR offramp that pays out only clean, low-AML-score coins sourced from centralized exchanges. No KYC, JavaScript-free, with an onion service.",
     "rating": {
-      "average": 3.3,
-      "reviews": 3
+      "average": 3.8,
+      "reviews": 4
     },
     "added": "2026-01-30",
     "updated": "2026-12-06"
