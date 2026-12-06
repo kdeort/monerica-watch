@@ -1,5 +1,105 @@
 [
   {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Allswaps",
+    "slug": "allswaps",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/allswaps",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "ClearSwap",
+    "slug": "clearswap",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/clearswap",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Dualcoin",
+    "slug": "dualcoin",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/dualcoin",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "omenswap",
+    "slug": "omenswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/omenswap",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Poloniex",
+    "slug": "poloniex",
+    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+    "profileUrl": "https://monerica.com/site/poloniex",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Protagonist Exchange",
+    "slug": "protagonist-exchange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/protagonist-exchange",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "rawroute",
+    "slug": "rawroute",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/rawroute",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapoMonero Bot",
+    "slug": "swapomonero-bot",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/swapomonero-bot",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "XMRS",
+    "slug": "xmrs",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/xmrs",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T23:51:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "YiFi",
+    "slug": "yifi",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/yifi",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
     "timestamp": "2026-12-06T05:29:40Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1898,105 +1998,5 @@
     "category": "Non-Profits \u203a Technologies",
     "profileUrl": "https://monerica.com/site/decentraleyes",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "di Monero - Digital Asset Manager",
-    "slug": "di-monero-digital-asset-manager",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/di-monero-digital-asset-manager",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Secrex",
-    "slug": "secrex",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/secrex",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "TidoEx",
-    "slug": "tidoex",
-    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-    "profileUrl": "https://monerica.com/site/tidoex",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Xedo",
-    "slug": "xedo",
-    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-    "profileUrl": "https://monerica.com/site/xedo",
-    "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-11-17T00:42:40Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "SporeStack",
-    "slug": "sporestack",
-    "category": "Web Hosting \u203a Cloud Resellers",
-    "profileUrl": "https://monerica.com/site/sporestack",
-    "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-17T00:42:40Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Crypto Luxury Store",
-    "slug": "crypto-luxury-store",
-    "category": "Businesses \u203a Luxury Goods",
-    "profileUrl": "https://monerica.com/site/crypto-luxury-store",
-    "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-11-16T18:44:01Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Husher",
-    "slug": "husher",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/husher",
-    "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-16T18:44:01Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "infinitepass",
-    "slug": "infinitepass",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/infinitepass",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-16T08:08:05Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Beluga",
-    "slug": "beluga",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/beluga",
-    "detail": "Status changed: Scam \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-16T08:08:05Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Buckets Ninja",
-    "slug": "buckets-ninja",
-    "category": "Web Hosting \u203a Storage & Seedboxes",
-    "profileUrl": "https://monerica.com/site/buckets-ninja",
-    "detail": "Status changed: Admitted \u2192 Verified"
   }
 ]

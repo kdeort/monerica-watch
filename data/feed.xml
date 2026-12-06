@@ -4,7 +4,67 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sun, 06 Dec 2026 15:05:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:51:02 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] Allswaps — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/allswaps</link>
+      <description>Category: Exchanges › Aggregators | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">allswaps-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] ClearSwap — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/clearswap</link>
+      <description>Category: Exchanges › Aggregators | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">clearswap-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Dualcoin — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/dualcoin</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">dualcoin-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] omenswap — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/omenswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">omenswap-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Poloniex — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/poloniex</link>
+      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">poloniex-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Protagonist Exchange — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/protagonist-exchange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">protagonist-exchange-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] rawroute — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/rawroute</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">rawroute-NEW_LISTING-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] SwapoMonero Bot — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/swapomonero-bot</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">swapomonero-bot-NEW_LISTING-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] XMRS — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/xmrs</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">xmrs-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] YiFi — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/yifi</link>
+      <description>Category: Exchanges › Aggregators | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">yifi-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] ByFiswap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
       <link>https://monerica.com/site/byfiswap</link>
@@ -184,66 +244,6 @@
       <link>https://monerica.com/site/zenkoral</link>
       <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">zenkoral-NEW_LISTING-2026-12-03T19:15:36Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] ZeroTrace — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/zerotrace</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">zerotrace-NEW_LISTING-2026-12-03T19:15:36Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Swapgate — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/swapgate</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">swapgate-REMOVED_LISTING-2026-12-03T19:15:36Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] OnionGPT — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/oniongpt</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">oniongpt-NEW_LISTING-2026-12-02T13:49:16Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] AnonChange — Added to directory (Status: Verified, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/anonchange</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Verified, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">anonchange-NEW_LISTING-2026-12-02T01:36:21Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] BitFinex — Status changed: Admitted → Verified</title>
-      <link>https://monerica.com/site/bitfinex</link>
-      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Admitted → Verified</description>
-      <guid isPermaLink="false">bitfinex-STATUS_CHANGE-2026-12-02T01:36:21Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MoneroOcean — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/moneroocean</link>
-      <description>Category: Mining › Pools | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">moneroocean-NEW_LISTING-2026-12-02T01:36:21Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Zé Carioca — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/ze-carioca</link>
-      <description>Category: Non-Profits › Individuals | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">ze-carioca-NEW_LISTING-2026-12-02T01:36:21Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] HupExchange — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/hupexchange</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">hupexchange-REMOVED_LISTING-2026-12-02T01:36:21Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Ocean — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-ocean</link>
-      <description>Category: Mining › Pools | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-ocean-REMOVED_LISTING-2026-12-02T01:36:21Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] BuyVM — Added to directory (Status: Admitted, KYC: Mandatory KYC)</title>
-      <link>https://monerica.com/site/buyvm</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Mandatory KYC)</description>
-      <guid isPermaLink="false">buyvm-NEW_LISTING-2026-12-01T19:46:10Z</guid>
     </item>
   </channel>
 </rss>

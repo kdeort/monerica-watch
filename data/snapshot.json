@@ -930,7 +930,7 @@
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Varies By Provider",
     "liquidity": "Varies By Provider",
     "javascript": "Required",
@@ -2027,7 +2027,7 @@
     "description": "Private Cross Chain Swaps. Buy and exchange \u2014 fast, secure, no limits or default KYC. Low fees, instant swaps, and free AML verification.",
     "rating": {
       "average": 4.9,
-      "reviews": 14
+      "reviews": 15
     },
     "added": "2025-12-09",
     "updated": "2026-12-06"
@@ -4835,7 +4835,7 @@
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Varies By Provider",
     "liquidity": "Varies By Provider",
     "javascript": "Required",
@@ -7318,7 +7318,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Rare KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
@@ -8535,8 +8535,8 @@
     "founded": "2026-08-25",
     "description": "A non-custodial exchange for people who keep their own keys. Monero is a first-class citizen. No account, no deposit held.",
     "rating": {
-      "average": 4.7,
-      "reviews": 3
+      "average": 4.8,
+      "reviews": 4
     },
     "added": "2026-09-01",
     "updated": "2026-12-06"
@@ -18067,8 +18067,8 @@
     "founded": "2026-04-17",
     "description": "Create a Visa card with Apple Pay and Google Pay support, ATM withdrawals, and the ability to send funds directly to your ACH bank account \u2014 all without KYC.",
     "rating": {
-      "average": 4.3,
-      "reviews": 13
+      "average": 4.4,
+      "reviews": 14
     },
     "added": "2026-09-15",
     "updated": "2026-12-06"
@@ -18176,7 +18176,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "liquidity": "Own",
     "rates": "Fixed & Float",
     "javascript": "Optional",
@@ -19757,7 +19757,7 @@
     "category": "Exchanges",
     "subcategory": "Centralized Exchanges (Account Required)",
     "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Mandatory KYC",
     "liquidity": "Own",
     "javascript": "Required",
@@ -20329,7 +20329,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own & Third-Party",
     "rates": "Fixed & Float",
@@ -20960,6 +20960,24 @@
     "founded": "2025-03-15",
     "description": "We secure your internal environments and external perimeter, and help you reach compliance goals.",
     "added": "2026-08-02",
+    "updated": "2026-12-06"
+  },
+  "rawroute": {
+    "name": "rawroute",
+    "slug": "rawroute",
+    "profileUrl": "https://monerica.com/site/rawroute",
+    "website": "https://rawroute.dev",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
+    "founded": "2026-11-25",
+    "description": "Multi-provider AI API gateway with 39 chat, image, video and speech models on one API key, with automatic failover across providers and a local MCP server.",
+    "added": "2026-12-06",
     "updated": "2026-12-06"
   },
   "rdctd-covert-operative-guide": {
@@ -21726,7 +21744,7 @@
     ],
     "country": "MS",
     "founded": "2025-08-21",
-    "description": "Swap crypto privately without KYC or an account. Every trade is held in escrow, fees are built into the quoted rate and no data is kept.",
+    "description": "Private crypto swaps. No KYC, no accounts, no data stored. Every trade secured by escrow, with fees built into the rate.",
     "rating": {
       "average": 4.8,
       "reviews": 25
@@ -24524,6 +24542,23 @@
     "founded": "2026-10-03",
     "description": "Account-free instant swaps between XMR, BTC (incl. Lightning), ETH, USDT and 25+ coins with fixed or floating rates, routed to whichever liquidity pays out the most.",
     "added": "2026-11-03",
+    "updated": "2026-12-06"
+  },
+  "swapomonero-bot": {
+    "name": "SwapoMonero Bot",
+    "slug": "swapomonero-bot",
+    "profileUrl": "https://monerica.com/site/swapomonero-bot",
+    "website": "https://klikworks.app",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "founded": "2026-12-06",
+    "description": "Non-custodial Telegram bot comparing live swap routes from Trocador and ChangeNOW for XMR, BTC, ETH, LTC, SOL, ZEC, USDT and USDC. Shows provider KYC ratings.",
+    "added": "2026-12-06",
     "updated": "2026-12-06"
   },
   "swapped": {
@@ -28392,7 +28427,7 @@
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Own",
+    "liquidity": "Third Party",
     "rates": "Float",
     "javascript": "None",
     "tags": [
@@ -28732,7 +28767,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Rare KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
@@ -28991,7 +29026,7 @@
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Varies By Provider",
     "liquidity": "Varies By Provider",
     "javascript": "Required",
