@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:29:40 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] ByFiswap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/byfiswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">byfiswap-NEW_LISTING-2026-12-06T05:29:40Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Comcash — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/comcash</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">comcash-STATUS_CHANGE-2026-12-06T05:29:40Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] StackGift — Added to directory (Status: Scam, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/stackgift</link>
+      <description>Category: Cards › Gift Cards | Added to directory (Status: Scam, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">stackgift-NEW_LISTING-2026-12-06T05:29:40Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonRefill — Added to directory (Status: Verified, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/anonrefill</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/buyvm</link>
       <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Mandatory KYC)</description>
       <guid isPermaLink="false">buyvm-NEW_LISTING-2026-12-01T19:46:10Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Pryvero.net — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/pryvero-net</link>
-      <description>Category: Cards › Reloadable Cards | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">pryvero-net-STATUS_CHANGE-2026-12-01T19:46:10Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] SealedIn — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/sealedin</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">sealedin-NEW_LISTING-2026-12-01T13:52:00Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] AnonChange — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/anonchange</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">anonchange-REMOVED_LISTING-2026-12-01T13:52:00Z</guid>
     </item>
   </channel>
 </rss>

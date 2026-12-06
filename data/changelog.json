@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-06T05:29:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "ByFiswap",
+    "slug": "byfiswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/byfiswap",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-06T05:29:40Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Comcash",
+    "slug": "comcash",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/comcash",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-06T05:29:40Z",
+    "type": "NEW_LISTING",
+    "severity": "high",
+    "name": "StackGift",
+    "slug": "stackgift",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/stackgift",
+    "detail": "Added to directory (Status: Scam, KYC: Rare KYC)"
+  },
+  {
     "timestamp": "2026-12-05T23:45:08Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Web Hosting \u203a Storage & Seedboxes",
     "profileUrl": "https://monerica.com/site/buckets-ninja",
     "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-16T00:51:40Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Advin Servers",
-    "slug": "advin-servers",
-    "category": "Web Hosting \u203a Shared & Cloud Hosting",
-    "profileUrl": "https://monerica.com/site/advin-servers",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-16T00:51:40Z",
-    "type": "NEW_LISTING",
-    "severity": "high",
-    "name": "Beluga",
-    "slug": "beluga",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/beluga",
-    "detail": "Added to directory (Status: Scam, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-16T00:51:40Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "xmr.gifts",
-    "slug": "xmr-gifts",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/xmr-gifts",
-    "detail": "Status changed: Admitted \u2192 Scam"
   }
 ]
