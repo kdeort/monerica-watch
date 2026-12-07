@@ -1232,7 +1232,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Fixed & Float",
@@ -1248,7 +1248,7 @@
       "reviews": 5
     },
     "added": "2026-10-17",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "anonkyc": {
     "name": "AnonKyc",
@@ -18741,6 +18741,26 @@
     "added": "2025-08-06",
     "updated": "2026-12-06"
   },
+  "outpost": {
+    "name": "Outpost",
+    "slug": "outpost",
+    "profileUrl": "https://monerica.com/site/outpost",
+    "website": "https://github.com/outpost-swaps/outpost",
+    "category": "Exchanges",
+    "subcategory": "Atomic Swaps",
+    "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "rates": "Fixed & Float",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-11-15",
+    "description": "Open source, non-custodial P2P desktop app for Bitcoin-to-Monero atomic swaps over Tor, with a built-in seller (ASB). Runs on Linux, macOS and Windows.",
+    "added": "2026-12-07",
+    "updated": "2026-12-07"
+  },
   "ovd-info": {
     "name": "OVD.info",
     "slug": "ovd-info",
@@ -18760,6 +18780,21 @@
     },
     "added": "2025-02-07",
     "updated": "2026-12-06"
+  },
+  "ownbit": {
+    "name": "Ownbit",
+    "slug": "ownbit",
+    "profileUrl": "https://monerica.com/site/ownbit",
+    "website": "https://ownbit.io/en/monero-wallet/",
+    "category": "Wallets",
+    "subcategory": "Mobile Wallets",
+    "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
+    "status": "Admitted",
+    "country": "SG",
+    "founded": "2018-12-21",
+    "description": "Self-custody mobile wallet for iOS and Android with a Monero watch wallet and QR-based offline signing on an air-gapped phone. Keys stay encrypted on your device.",
+    "added": "2026-12-07",
+    "updated": "2026-12-07"
   },
   "ownblock": {
     "name": "OwnBlock",
@@ -20978,7 +21013,7 @@
     "founded": "2026-11-25",
     "description": "Multi-provider AI API gateway with 39 chat, image, video and speech models on one API key, with automatic failover across providers and a local MCP server.",
     "added": "2026-12-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "rdctd-covert-operative-guide": {
     "name": "RDCTD: Covert Operative Guide",
@@ -25837,7 +25872,7 @@
     "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps, and 0% TokensFund fee.",
     "rating": {
       "average": 4.8,
-      "reviews": 15
+      "reviews": 16
     },
     "added": "2026-06-11",
     "updated": "2026-12-06"

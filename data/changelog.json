@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-07T05:52:33Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "AnonChange",
+    "slug": "anonchange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/anonchange",
+    "detail": "Status changed: Verified \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-07T05:52:33Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Outpost",
+    "slug": "outpost",
+    "category": "Exchanges \u203a Atomic Swaps",
+    "profileUrl": "https://monerica.com/site/outpost",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-07T05:52:33Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Ownbit",
+    "slug": "ownbit",
+    "category": "Wallets \u203a Mobile Wallets",
+    "profileUrl": "https://monerica.com/site/ownbit",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-06T23:51:02Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/0trace",
     "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "BarbadosExchange",
-    "slug": "barbadosexchange",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/barbadosexchange",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Cipher Cards",
-    "slug": "cipher-cards",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/cipher-cards",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Decentraleyes",
-    "slug": "decentraleyes",
-    "category": "Non-Profits \u203a Technologies",
-    "profileUrl": "https://monerica.com/site/decentraleyes",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]
