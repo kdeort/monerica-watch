@@ -1116,9 +1116,9 @@
     },
     "country": "TH",
     "founded": "2026-07-14",
-    "description": "Online shop in Bangkok selling research peptides and bacteriostatic water for laboratory research use only. Same-day dispatch, free delivery across Thailand.",
+    "description": "Online shop for research peptides and lab supplies, based in Bangkok. Free delivery across Thailand. For laboratory research use only.",
     "added": "2026-10-27",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "amsterdam-marijuana-seeds": {
     "name": "Amsterdam Marijuana Seeds",
@@ -9210,18 +9210,39 @@
     "javascript": "Required",
     "restrictions": {
       "countriesNotServed": [
+        "AF",
+        "AS",
+        "AT",
+        "BD",
         "CU",
+        "DE",
+        "GB",
+        "GU",
+        "HK",
+        "IN",
+        "IQ",
         "IR",
+        "JP",
         "KP",
-        "SY"
-      ]
+        "MP",
+        "NL",
+        "PR",
+        "RU",
+        "SY",
+        "TR",
+        "UA",
+        "US",
+        "VE",
+        "VI",
+        "YE"
+      ],
+      "other": "Also the Crimea, Donetsk and Luhansk regions."
     },
     "tags": [
       "Account Not Required",
       "API Available",
       "Email Not Required"
     ],
-    "country": "US",
     "founded": "2024-10-18",
     "description": "Anonymous Crypto Exchange \u2013 No KYC Crypto Swap. 1,600+ supported coins, a fast, private, and hassle-free way to exchange crypto on your own terms.",
     "rating": {
@@ -9229,7 +9250,7 @@
       "reviews": 14
     },
     "added": "2026-01-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "ghostswap-app": {
     "name": "GhostSwap.app",
@@ -9871,13 +9892,13 @@
     "status": "Verified",
     "javascript": "Optional",
     "founded": "2022-11-14",
-    "description": "Free desktop GUI for Monero (XMR) mining that combines P2Pool and XMRig for decentralized mining, with options to run a Monero node, a proxy and the XvB raffle.",
+    "description": "Free desktop GUI for mining on a decentralized pool, combining P2Pool and XMRig, with options to run a local node, a proxy and the XvB raffle.",
     "rating": {
       "average": 5,
       "reviews": 2
     },
     "added": "2023-04-17",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "hack-forums": {
     "name": "Hack Forums",
@@ -10539,18 +10560,28 @@
     "name": "Hostiko",
     "slug": "hostiko",
     "profileUrl": "https://monerica.com/site/hostiko",
-    "website": "https://hostiko.com.ua/en/",
+    "website": "https://hostiko.net",
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed",
+      "other": "Multi-accounting is strictly prohibited"
+    },
+    "tags": [
+      "Affiliate Program",
+      "API Available",
+      "Owns Physical Servers"
+    ],
     "country": "UA",
     "founded": "1995-11-04",
-    "description": "Reliable VPS & dedicated servers, GPU passthrough VPS for AI/ML, Storage VPS with SAS(HDD)/NVMe in Warsaw & Stockholm. 10 Gbps network. No KYC.",
+    "description": "Ryzen and EPYC VPS and dedicated servers, plus NVMe storage VPS in Warsaw and Stockholm. 10 Gbps network, hourly billing, modern control panel and API.",
     "added": "2024-09-26",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "hostry": {
     "name": "Hostry",
@@ -28475,8 +28506,8 @@
     "founded": "2026-01-16",
     "description": "XMR offramp that pays out only clean, low-AML-score coins sourced from centralized exchanges. No KYC, JavaScript-free, with an onion service.",
     "rating": {
-      "average": 3.8,
-      "reviews": 4
+      "average": 4,
+      "reviews": 5
     },
     "added": "2026-01-30",
     "updated": "2026-12-06"
