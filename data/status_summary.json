@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-08T09:27:12Z",
-  "total": 1462,
-  "verified": 290,
-  "admitted": 1020,
-  "questionable": 92,
-  "scam": 60,
-  "no_kyc": 384,
-  "tor_enabled": 151,
+  "generated": "2026-12-08T21:42:41Z",
+  "total": 1455,
+  "verified": 291,
+  "admitted": 1016,
+  "questionable": 89,
+  "scam": 59,
+  "no_kyc": 380,
+  "tor_enabled": 148,
   "active_warnings": [
+    {
+      "name": "LowCostServ",
+      "slug": "lowcostserv",
+      "profileUrl": "https://monerica.com/site/lowcostserv",
+      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-08"
+    },
+    {
+      "name": "OpenGateway",
+      "slug": "opengateway",
+      "profileUrl": "https://monerica.com/site/opengateway",
+      "category": "Businesses \u203a AI Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-08"
+    },
     {
       "name": "AnonChange",
       "slug": "anonchange",
@@ -483,26 +503,6 @@
       "slug": "fmfw-io",
       "profileUrl": "https://monerica.com/site/fmfw-io",
       "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "Fujn Swap",
-      "slug": "fujn-swap",
-      "profileUrl": "https://monerica.com/site/fujn-swap",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "Gamegram.com",
-      "slug": "gamegram-com",
-      "profileUrl": "https://monerica.com/site/gamegram-com",
-      "category": "Businesses \u203a Gambling",
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",

@@ -1,5 +1,175 @@
 [
   {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "LowCostServ",
+    "slug": "lowcostserv",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/lowcostserv",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "LowCostServ",
+    "slug": "lowcostserv",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/lowcostserv",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Neko Swap",
+    "slug": "neko-swap",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/neko-swap",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "NoKYCsim",
+    "slug": "nokycsim",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/nokycsim",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "OpenGateway",
+    "slug": "opengateway",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/opengateway",
+    "detail": "Added to directory (Status: Questionable, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "PinHeat",
+    "slug": "pinheat",
+    "category": "Businesses \u203a Marketing",
+    "profileUrl": "https://monerica.com/site/pinheat",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Skytelecom.io",
+    "slug": "skytelecom-io",
+    "category": "Phone & SMS \u203a VoIP, Calling & Messaging",
+    "profileUrl": "https://monerica.com/site/skytelecom-io",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Andreas M. Antonopoulos - Shop",
+    "slug": "andreas-m-antonopoulos-shop",
+    "category": "Businesses \u203a Monero Merchandise & Hardware",
+    "profileUrl": "https://monerica.com/site/andreas-m-antonopoulos-shop",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Best Wallet",
+    "slug": "best-wallet",
+    "category": "Wallets \u203a Desktop Wallets",
+    "profileUrl": "https://monerica.com/site/best-wallet",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "haveno.markets",
+    "slug": "haveno-markets",
+    "category": "Finance \u203a Charts, Prices & Market Data",
+    "profileUrl": "https://monerica.com/site/haveno-markets",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Bounties",
+    "slug": "monero-bounties",
+    "category": "Jobs & Freelancers \u203a Funding, Grants & Bounties",
+    "profileUrl": "https://monerica.com/site/monero-bounties",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Web",
+    "slug": "monero-web",
+    "category": "Wallets \u203a Web & Browser Wallets",
+    "profileUrl": "https://monerica.com/site/monero-web",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Nitro Eggs",
+    "slug": "nitro-eggs",
+    "category": "Businesses \u203a Miscellaneous",
+    "profileUrl": "https://monerica.com/site/nitro-eggs",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "NordBastion",
+    "slug": "nordbastion",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/nordbastion",
+    "detail": "Removed from directory (was Scam)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "OpenMonero",
+    "slug": "openmonero",
+    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
+    "profileUrl": "https://monerica.com/site/openmonero",
+    "detail": "Removed from directory (was Scam)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Peptimal.com",
+    "slug": "peptimal-com",
+    "category": "Businesses \u203a Medical/ Natural Treatments",
+    "profileUrl": "https://monerica.com/site/peptimal-com",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-08T22:58:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "WebMonero",
+    "slug": "webmonero",
+    "category": "Wallets \u203a Web & Browser Wallets",
+    "profileUrl": "https://monerica.com/site/webmonero",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
     "timestamp": "2026-12-07T05:52:33Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1828,175 +1998,5 @@
     "category": "Businesses \u203a Email Providers/ Forwarders",
     "profileUrl": "https://monerica.com/site/foldoy",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-21T00:47:14Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "XMR Tickets",
-    "slug": "xmr-tickets",
-    "category": "Businesses \u203a Travel & Accommodation",
-    "profileUrl": "https://monerica.com/site/xmr-tickets",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-20T18:49:11Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Beluga",
-    "slug": "beluga",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/beluga",
-    "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-20T18:49:11Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Wagyu.xyz",
-    "slug": "wagyu-xyz",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/wagyu-xyz",
-    "detail": "Status changed: Questionable \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-11-20T18:49:11Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "Wagyu.xyz",
-    "slug": "wagyu-xyz",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/wagyu-xyz",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-11-19T18:48:30Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "anyIP",
-    "slug": "anyip",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/anyip",
-    "detail": "Added to directory (Status: Admitted, KYC: Shotgun KYC)"
-  },
-  {
-    "timestamp": "2026-11-19T18:48:30Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Initech",
-    "slug": "initech",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/initech",
-    "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-19T06:57:12Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "mintit",
-    "slug": "mintit",
-    "category": "Merchant Services \u203a Open Source Projects",
-    "profileUrl": "https://monerica.com/site/mintit",
-    "detail": "KYC policy changed: Not Stated \u2192 Guaranteed No KYC"
-  },
-  {
-    "timestamp": "2026-11-19T00:51:24Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "Clover bot",
-    "slug": "clover-bot",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/clover-bot",
-    "detail": "KYC policy changed: Not Stated \u2192 Rare KYC"
-  },
-  {
-    "timestamp": "2026-11-18T18:42:33Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "mintit",
-    "slug": "mintit",
-    "category": "Merchant Services \u203a Open Source Projects",
-    "profileUrl": "https://monerica.com/site/mintit",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-18T18:42:33Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "tf2cart",
-    "slug": "tf2cart",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/tf2cart",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-18T18:42:33Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "XMRVCC",
-    "slug": "xmrvcc",
-    "category": "Cards \u203a Prepaid Cards",
-    "profileUrl": "https://monerica.com/site/xmrvcc",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-18T06:57:28Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Hollymolly",
-    "slug": "hollymolly",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/hollymolly",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-18T06:57:28Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Urban eSIM",
-    "slug": "urban-esim",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/urban-esim",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-18T00:50:37Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "NoIDeSim",
-    "slug": "noidesim",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/noidesim",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-18T00:50:37Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Workstation Rent",
-    "slug": "workstation-rent",
-    "category": "Web Hosting \u203a GPU Servers",
-    "profileUrl": "https://monerica.com/site/workstation-rent",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ONIX",
-    "slug": "onix",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/onix",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-17T12:49:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "0trace",
-    "slug": "0trace",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/0trace",
-    "detail": "Removed from directory (was Scam)"
   }
 ]

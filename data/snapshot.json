@@ -1135,22 +1135,6 @@
     "added": "2022-11-08",
     "updated": "2026-12-06"
   },
-  "andreas-m-antonopoulos-shop": {
-    "name": "Andreas M. Antonopoulos - Shop",
-    "slug": "andreas-m-antonopoulos-shop",
-    "profileUrl": "https://monerica.com/site/andreas-m-antonopoulos-shop",
-    "website": "https://aantonop.com/product-tag/monero",
-    "category": "Businesses",
-    "subcategory": "Monero Merchandise & Hardware",
-    "categoryUrl": "https://monerica.com/businesses/monero-merchandise-and-hardware",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "country": "US",
-    "founded": "2017-10-04",
-    "description": "Online shop of Bitcoin author and educator Andreas M. Antonopoulos selling ebooks such as The Internet of Money and Mastering Bitcoin, plus online workshops.",
-    "added": "2022-06-22",
-    "updated": "2026-12-06"
-  },
   "ankap-store": {
     "name": "AnKap Store",
     "slug": "ankap-store",
@@ -2273,22 +2257,6 @@
     "description": "No-logs doubleVPN, de-Googled secure smartphone, bootable encrypted privacy-OS SSD, personals messengers and private email. No account required to order.",
     "added": "2026-06-01",
     "updated": "2026-12-06"
-  },
-  "best-wallet": {
-    "name": "Best Wallet",
-    "slug": "best-wallet",
-    "profileUrl": "https://monerica.com/site/best-wallet",
-    "website": "https://bestmonerowallet.app/",
-    "category": "Wallets",
-    "subcategory": "Desktop Wallets",
-    "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
-    "status": "Questionable",
-    "javascript": "Optional",
-    "country": "US",
-    "founded": "2026-08-19",
-    "description": "Open-source desktop Monero wallet with built-in swaps, portfolio tracking, and advanced transaction tools.",
-    "added": "2026-09-24",
-    "updated": "2026-11-12"
   },
   "betkarma": {
     "name": "BetKarma",
@@ -10029,34 +9997,6 @@
     "added": "2025-07-18",
     "updated": "2026-12-06"
   },
-  "haveno-markets": {
-    "name": "haveno.markets",
-    "slug": "haveno-markets",
-    "profileUrl": "https://monerica.com/site/haveno-markets",
-    "website": "https://haveno.markets",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://lsj5o4i7iiogz6q4rstiv75nk7kots2f2nhuga75y7s23leskz2uh6id.onion"
-      },
-      {
-        "label": "I2P",
-        "url": "http://haveno-markets.i2p"
-      }
-    ],
-    "category": "Finance",
-    "subcategory": "Charts, Prices & Market Data",
-    "categoryUrl": "https://monerica.com/finance/charts-and-portfolios",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "tags": [
-      "API Available"
-    ],
-    "founded": "2024-07-13",
-    "description": "Price, liquidity, and trade statistics for Haveno/RetoSwap",
-    "added": "2024-10-22",
-    "updated": "2026-12-06"
-  },
   "havenracks": {
     "name": "HavenRacks",
     "slug": "havenracks",
@@ -12476,15 +12416,18 @@
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed",
       "other": "18+"
     },
     "tags": [
+      "Affiliate Program",
       "Email Not Required"
     ],
     "founded": "2026-11-04",
     "description": "Private AI companion chat for adults with characters that remember you, plus photos and voice messages. Account number signup, no email or phone needed.",
     "added": "2026-11-08",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "lbr-designs": {
     "name": "LBR designs",
@@ -13060,11 +13003,11 @@
     "name": "LowCostServ",
     "slug": "lowcostserv",
     "profileUrl": "https://monerica.com/site/lowcostserv",
-    "website": "https://lowcostserv.com",
     "category": "Web Hosting",
     "subcategory": "Offshore & Privacy Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/offshore",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "restrictions": {
       "vpn": "Allowed",
@@ -13076,8 +13019,12 @@
     ],
     "founded": "2026-11-10",
     "description": "Offshore VPS, dedicated, GPU and Windows RDP servers with unmetered bandwidth, plus domain names. Access-key login with no email, password or ID.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2026-11-25",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "lucida": {
     "name": "Lucida",
@@ -14268,21 +14215,6 @@
     "founded": "2021-09-18",
     "description": "Displays the current highest-work chain on Monero, and other alternate blocks at recent heights.",
     "added": "2025-10-09",
-    "updated": "2026-12-06"
-  },
-  "monero-bounties": {
-    "name": "Monero Bounties",
-    "slug": "monero-bounties",
-    "profileUrl": "https://monerica.com/site/monero-bounties",
-    "website": "https://bounties.monero.social",
-    "category": "Jobs & Freelancers",
-    "subcategory": "Funding, Grants & Bounties",
-    "categoryUrl": "https://monerica.com/jobs/funding-grants-and-bounties",
-    "status": "Verified",
-    "javascript": "Required",
-    "founded": "2019-07-11",
-    "description": "Community bounty board for the Monero (XMR) ecosystem. Propose ideas for protocol or ecosystem projects, pledge XMR to fund them, and track open and completed bounties.",
-    "added": "2022-06-30",
     "updated": "2026-12-06"
   },
   "monero-br": {
@@ -15645,27 +15577,6 @@
     "added": "2022-06-22",
     "updated": "2026-12-06"
   },
-  "monero-web": {
-    "name": "Monero Web",
-    "slug": "monero-web",
-    "profileUrl": "https://monerica.com/site/monero-web",
-    "website": "https://monero-web.com/",
-    "category": "Wallets",
-    "subcategory": "Web & Browser Wallets",
-    "categoryUrl": "https://monerica.com/wallets/web-wallets",
-    "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Required",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "country": "US",
-    "founded": "2026-04-07",
-    "description": "Explore a secure and convenient monero web wallet for managing Monero online. Access your funds easily while enjoying privacy-focused digital asset features.",
-    "added": "2026-04-15",
-    "updated": "2026-12-06"
-  },
   "monero-woocommerce-extension": {
     "name": "Monero WooCommerce Extension",
     "slug": "monero-woocommerce-extension",
@@ -16883,12 +16794,6 @@
     "slug": "nadanada",
     "profileUrl": "https://monerica.com/site/nadanada",
     "website": "https://nadanada.me/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://wg2vbtdwfo6tacuykviwdiyeaslezxohb4or4xjcjxbtspdcxgbs2pad.onion/"
-      }
-    ],
     "category": "VPNs & Proxies",
     "subcategory": "Inside the 14 Eyes",
     "categoryUrl": "https://monerica.com/vpns/inside-14-eyes",
@@ -16907,7 +16812,7 @@
       "reviews": 1
     },
     "added": "2025-05-09",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "nano-pool": {
     "name": "nano pool",
@@ -17152,16 +17057,9 @@
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "rates": "Fixed & Float",
-    "restrictions": {
-      "countriesNotServed": [
-        "RU",
-        "US"
-      ],
-      "vpn": "Not allowed"
-    },
     "tags": [
       "Account Not Required",
       "Affiliate Program",
@@ -17171,7 +17069,7 @@
     "founded": "2026-05-29",
     "description": "Neko is a cryptocurrency swap aggregator. It finds exchange routes across providers so users can swap one cryptocurrency for another and receive it in their wallet.",
     "added": "2026-12-02",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "neromail": {
     "name": "NeroMail",
@@ -17279,23 +17177,6 @@
     "founded": "2025-12-14",
     "description": "Backend development, custom bots, automation and OpSec consulting. Go, Python and PHP. Dynamic websites, web apps, Telegram/SimpleX bots, static sites and privacy audits.",
     "added": "2026-09-28",
-    "updated": "2026-12-06"
-  },
-  "nitro-eggs": {
-    "name": "Nitro Eggs",
-    "slug": "nitro-eggs",
-    "profileUrl": "https://monerica.com/site/nitro-eggs",
-    "website": "https://nitroeggs.com/",
-    "category": "Businesses",
-    "subcategory": "Miscellaneous",
-    "categoryUrl": "https://monerica.com/businesses/miscellaneous",
-    "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "country": "RS",
-    "founded": "2026-05-05",
-    "description": "A working free-range egg farm in Serbia. Open an account, back hens with Monero (XMR), watch the flock on a live 24/7 camera, and receive your share of egg-sale revenue.",
-    "added": "2026-06-02",
     "updated": "2026-12-06"
   },
   "nixpay": {
@@ -17533,6 +17414,21 @@
     "added": "2024-11-20",
     "updated": "2026-12-06"
   },
+  "nokycsim": {
+    "name": "NoKYCsim",
+    "slug": "nokycsim",
+    "profileUrl": "https://monerica.com/site/nokycsim",
+    "website": "https://nokycsim.com/",
+    "category": "Phone & SMS",
+    "subcategory": "eSIMs & SIM Cards",
+    "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-08-07",
+    "description": "Prepaid data-only travel eSIMs for 240+ destinations with country, regional and global plans. One-off plans with no subscription, delivered by email or a private order key.",
+    "added": "2026-12-08",
+    "updated": "2026-12-08"
+  },
   "nonease": {
     "name": "Nonease",
     "slug": "nonease",
@@ -17604,22 +17500,6 @@
       "reviews": 1
     },
     "added": "2025-08-27",
-    "updated": "2026-12-06"
-  },
-  "nordbastion": {
-    "name": "NordBastion",
-    "slug": "nordbastion",
-    "profileUrl": "https://monerica.com/site/nordbastion",
-    "category": "Web Hosting",
-    "subcategory": "VPS Hosting",
-    "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "founded": "2026-05-13",
-    "description": "Privacy-first VPS and dedicated servers in Stockholm, Helsinki, Oslo and Reykjavik. No KYC, email-only signup. VPS from $3.90/mo, bare metal from $69/mo.",
-    "added": "2026-09-04",
     "updated": "2026-12-06"
   },
   "nordswap": {
@@ -18294,10 +18174,6 @@
     "website": "https://onix.exchange/",
     "otherLinks": [
       {
-        "label": "Tor",
-        "url": "http://onixgwsmpvyqpm5xzqy3gh7n2bq6frnrzj2xm5x56zh6rmd6sr6xbuqd.onion/"
-      },
-      {
         "label": "I2P",
         "url": "http://s2g4mykeukgzmpfbsz72ytc4ia5pcw3j3yywd3kehsfrpgpfntxa.b32.i2p/?lang=en"
       }
@@ -18322,7 +18198,7 @@
     "founded": "2026-10-29",
     "description": "Instant crypto exchange with floating or fixed rates, order tracking by order number and PGP-signed receipts. Available over Tor and I2P with a multilingual interface.",
     "added": "2026-11-17",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "onlinesim": {
     "name": "OnlineSim",
@@ -18488,6 +18364,20 @@
     "added": "2025-04-15",
     "updated": "2026-12-06"
   },
+  "opengateway": {
+    "name": "OpenGateway",
+    "slug": "opengateway",
+    "profileUrl": "https://monerica.com/site/opengateway",
+    "website": "https://api.open-gater.com",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Questionable",
+    "founded": "2026-11-25",
+    "description": "OpenAI-compatible and Anthropic API gateway for GPT and Claude models with one key. Pay-as-you-go usage billing, invite-only registration and no stored prompts or responses.",
+    "added": "2026-12-08",
+    "updated": "2026-12-08"
+  },
   "opennim": {
     "name": "OpenIM",
     "slug": "opennim",
@@ -18501,27 +18391,6 @@
     "founded": "2025-10-10",
     "description": "Free public XMPP chat server from the Netherlands with OMEMO end-to-end encryption and Tor support, plus managed XMPP hosting for businesses on their own domain.",
     "added": "2026-09-23",
-    "updated": "2026-12-06"
-  },
-  "openmonero": {
-    "name": "OpenMonero",
-    "slug": "openmonero",
-    "profileUrl": "https://monerica.com/site/openmonero",
-    "category": "Exchanges",
-    "subcategory": "Peer-to-Peer Exchanges",
-    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Required",
-    "country": "HK",
-    "founded": "2024-08-19",
-    "description": "Buy and sell Monero (XMR) online without ID verification - use PayPal, credit/debit card or bank transfer, gift cards, cash by mail, Venmo, BTC or any other method.",
-    "rating": {
-      "average": 1,
-      "reviews": 1
-    },
-    "added": "2024-12-12",
     "updated": "2026-12-06"
   },
   "opennic": {
@@ -19373,28 +19242,6 @@
     "added": "2025-01-22",
     "updated": "2026-12-06"
   },
-  "peptimal-com": {
-    "name": "Peptimal.com",
-    "slug": "peptimal-com",
-    "profileUrl": "https://monerica.com/site/peptimal-com",
-    "website": "https://peptimal.com",
-    "category": "Businesses",
-    "subcategory": "Medical/ Natural Treatments",
-    "categoryUrl": "https://monerica.com/businesses/medical-natural-treatments",
-    "status": "Admitted",
-    "javascript": "Required",
-    "restrictions": {
-      "other": "18+"
-    },
-    "tags": [
-      "Account Not Required"
-    ],
-    "country": "NL",
-    "founded": "1996-03-10",
-    "description": "Premium Peptides for Advanced Research Lab-tested, HPLC-verified peptides with 99%+ purity.",
-    "added": "2026-03-27",
-    "updated": "2026-12-06"
-  },
   "phantom-ai": {
     "name": "Phantom AI",
     "slug": "phantom-ai",
@@ -19562,6 +19409,28 @@
     "description": "Delivers elite red teaming, adversary emulation, and penetration testing services. Authorized offensive security for organizations that have more complex requests.",
     "added": "2026-05-20",
     "updated": "2026-12-06"
+  },
+  "pinheat": {
+    "name": "PinHeat",
+    "slug": "pinheat",
+    "profileUrl": "https://monerica.com/site/pinheat",
+    "website": "https://pinheat.com/?utm_source=monerica",
+    "category": "Businesses",
+    "subcategory": "Marketing",
+    "categoryUrl": "https://monerica.com/businesses/marketing",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
+    "tags": [
+      "API Available"
+    ],
+    "founded": "2026-12-07",
+    "description": "Geo-grid Google Maps rank tracker that shows where a business ranks from every point on a map and which competitors beat it. Prepaid points never expire, API included.",
+    "added": "2026-12-08",
+    "updated": "2026-12-08"
   },
   "pinode-xmr": {
     "name": "PiNode XMR",
@@ -23224,7 +23093,7 @@
     "category": "Phone & SMS",
     "subcategory": "VoIP, Calling & Messaging",
     "categoryUrl": "https://monerica.com/phone-and-sms/voip-calling-and-messaging",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "tags": [
@@ -23238,7 +23107,7 @@
       "reviews": 1
     },
     "added": "2026-05-19",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "slip-io-no-kyc-swap-rate-comparator": {
     "name": "Slip.io - No-KYC Swap Rate Comparator",
@@ -27345,26 +27214,6 @@
     "founded": "2018-03-19",
     "description": "Web hosting provider offering DirectAdmin shared hosting on NVMe SSDs with unlimited domains, email and MySQL, KVM SSD VPS plans, reseller hosting and domain names.",
     "added": "2025-09-07",
-    "updated": "2026-12-06"
-  },
-  "webmonero": {
-    "name": "WebMonero",
-    "slug": "webmonero",
-    "profileUrl": "https://monerica.com/site/webmonero",
-    "website": "https://webmonero.com/",
-    "category": "Wallets",
-    "subcategory": "Web & Browser Wallets",
-    "categoryUrl": "https://monerica.com/wallets/web-wallets",
-    "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "founded": "2026-02-15",
-    "description": "Online Monero (XMR) web wallet that runs in the browser for sending, receiving and tracking XMR, with server-side encrypted storage and QR code deposits.",
-    "rating": {
-      "average": 1,
-      "reviews": 1
-    },
-    "added": "2026-06-20",
     "updated": "2026-12-06"
   },
   "weex": {
