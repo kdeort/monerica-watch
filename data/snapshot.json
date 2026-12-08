@@ -8461,13 +8461,16 @@
     "categoryUrl": "https://monerica.com/businesses/miscellaneous",
     "status": "Admitted",
     "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
     "tags": [
       "Account Not Required"
     ],
     "founded": "2000-03-03",
-    "description": "International flower and gift delivery since 2000. A local florist in the recipient's city delivers each bouquet by hand, in more than 30 countries, from the next day.",
+    "description": "International flower and gift delivery since 2000, where a local florist in the recipient's city arranges and hand-delivers each bouquet, in 131 countries.",
     "added": "2026-10-20",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "fmfw-io": {
     "name": "FMFW.io",
@@ -19519,7 +19522,7 @@
     "description": "Travel eSIMs and real phone numbers in 190+ countries, with no account, email or ID. Plans name the IP exit country before purchase. Works on GrapheneOS.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-05-10",
     "updated": "2026-12-06"
