@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-08T21:42:41Z",
-  "total": 1455,
+  "generated": "2026-12-09T06:34:54Z",
+  "total": 1458,
   "verified": 291,
-  "admitted": 1016,
+  "admitted": 1019,
   "questionable": 89,
   "scam": 59,
-  "no_kyc": 380,
-  "tor_enabled": 148,
+  "no_kyc": 382,
+  "tor_enabled": 149,
   "active_warnings": [
+    {
+      "name": "Exchange XMR",
+      "slug": "exchange-xmr",
+      "profileUrl": "https://monerica.com/site/exchange-xmr",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-09"
+    },
     {
       "name": "LowCostServ",
       "slug": "lowcostserv",
@@ -466,16 +476,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "Exchange XMR",
-      "slug": "exchange-xmr",
-      "profileUrl": "https://monerica.com/site/exchange-xmr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-06"
     },
     {

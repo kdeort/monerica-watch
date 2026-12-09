@@ -1329,6 +1329,33 @@
     "added": "2026-04-06",
     "updated": "2026-12-06"
   },
+  "anonroute-private-swap": {
+    "name": "AnonRoute Private Swap",
+    "slug": "anonroute-private-swap",
+    "profileUrl": "https://monerica.com/site/anonroute-private-swap",
+    "website": "https://www.anonroute.to/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://anonrotpadwfyk6pgvratzlcl6e24imzuodgotip74hn6krj3xtx54id.onion"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Varies By Provider",
+    "tags": [
+      "Account Not Required",
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-07",
+    "description": "Swap Monero without handing over your identity. Compare routes from independent providers, choose the rate and privacy level you want, and send funds directly to the provider.",
+    "added": "2026-12-09",
+    "updated": "2026-12-09"
+  },
   "anonymd": {
     "name": "AnonyMD",
     "slug": "anonymd",
@@ -7657,6 +7684,10 @@
     "country": "PA",
     "founded": "2026-08-25",
     "description": "Non-federated Matrix chat server on Tor and clearnet with mandatory E2EE, automatic 12-hour message redaction, no persistent storage and free burner chats.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-09-09",
     "updated": "2026-12-06"
   },
@@ -7894,7 +7925,7 @@
     "founded": "2025-05-31",
     "description": "We've been working since 2019. No monitoring nor logging of your online activities",
     "added": "2026-01-20",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "exit-chat-control": {
     "name": "Exit Chat Control",
@@ -9705,7 +9736,7 @@
     "founded": "2026-09-05",
     "description": "Dedicated bare-metal GPU servers (H100, H200, B200, RTX 5090 and more) rented by the week or month from US datacenters.",
     "added": "2026-11-02",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "gpu-screen-recorder": {
     "name": "GPU Screen Recorder",
@@ -10049,7 +10080,7 @@
       "reviews": 1
     },
     "added": "2025-06-12",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "helendor": {
     "name": "Helendor",
@@ -12037,6 +12068,28 @@
     "added": "2022-06-22",
     "updated": "2026-12-06"
   },
+  "kryex": {
+    "name": "Kryex",
+    "slug": "kryex",
+    "profileUrl": "https://monerica.com/site/kryex",
+    "website": "https://kryex.xyz",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Required",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-10-05",
+    "description": "Instant crypto swap service covering 1500+ coins and trading pairs, wallet to wallet with no account. Live rate estimates and optional refund address before you confirm.",
+    "added": "2026-12-09",
+    "updated": "2026-12-09"
+  },
   "kryptex": {
     "name": "Kryptex",
     "slug": "kryptex",
@@ -12474,7 +12527,7 @@
     "founded": "2014-07-08",
     "description": "Hosting provider offering Linux and Windows KVM VPS with NVMe storage, DDoS protection and dedicated servers in the USA, Switzerland, Germany and Russia.",
     "added": "2025-09-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "letmail-in": {
     "name": "LetMail.in",
@@ -12663,7 +12716,7 @@
     "founded": "2025-11-28",
     "description": "Hosted Monero payment detection API for merchants, using a view-only wallet and per-customer subaddresses. Non-custodial, webhooks, no server to run. Free plan; Pro \u20ac8/month.",
     "added": "2026-11-21",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "libretorrent": {
     "name": "Libretorrent",
@@ -16585,7 +16638,7 @@
     "founded": "2019-06-10",
     "description": "A UK-based hosting company committed to delivering powerful, secure, and affordable hosting service.",
     "added": "2026-04-29",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "mullvad": {
     "name": "Mullvad",
@@ -17069,7 +17122,7 @@
     "founded": "2026-05-29",
     "description": "Neko is a cryptocurrency swap aggregator. It finds exchange routes across providers so users can swap one cryptocurrency for another and receive it in their wallet.",
     "added": "2026-12-02",
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "neromail": {
     "name": "NeroMail",
@@ -17132,9 +17185,9 @@
     "status": "Admitted",
     "country": "US",
     "founded": "2004-09-28",
-    "description": "Usenet newsgroup provider with unlimited plans, SSL connections and long binary retention, with a SlickVPN subscription included with every account.",
+    "description": "Usenet newsgroup provider with unlimited plans, 50 SSL connections and long binary retention across US and EU server farms, with a VPN subscription included.",
     "added": "2026-02-21",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "nicevps-net": {
     "name": "NiceVPS.net",
@@ -18566,7 +18619,7 @@
     "founded": "2026-06-12",
     "description": "Non-custodial, no-KYC instant swap service for exchanging into and out of Monero. No account or registration; funds pass straight through with no persistent balance held. Floa",
     "added": "2026-09-08",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "organic-maps": {
     "name": "Organic Maps",
@@ -21860,6 +21913,21 @@
     "added": "2024-08-11",
     "updated": "2026-12-06"
   },
+  "segmara": {
+    "name": "Segmara",
+    "slug": "segmara",
+    "profileUrl": "https://monerica.com/site/segmara",
+    "website": "https://segmara.com/pro",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-07-11",
+    "description": "Daily SEC EDGAR and US IPO data: 6 CSV datasets covering pre-IPO companies, venture fund holdings and IPO lock-up dates, plus a REST API and hosted MCP server.",
+    "added": "2026-12-09",
+    "updated": "2026-12-09"
+  },
   "selhorst-services-inc-cpa": {
     "name": "Selhorst Services Inc. - CPA",
     "slug": "selhorst-services-inc-cpa",
@@ -22263,7 +22331,7 @@
     "founded": "2026-10-04",
     "description": "Private, no-KYC instant crypto exchange. No account, no personal info. Swap BTC, XMR, ETH, LTC, SOL, TRX, USDT, USDC and DAI directly to your own wallet.",
     "added": "2026-10-05",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "shadowrelay": {
     "name": "ShadowRelay",
@@ -22317,7 +22385,7 @@
     "founded": "2026-07-10",
     "description": "Instant crypto swap service for BTC, ETH, BNB, XMR and other coins with fixed or floating rates, payouts from separate liquidity pools and a Tor mirror.",
     "added": "2026-07-24",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "shellfire": {
     "name": "shellfire",
@@ -25138,7 +25206,7 @@
     "founded": "2026-07-01",
     "description": "A custodial crypto payment gateway that lets merchants accept Monero (XMR) alongside BTC, ETH, SOL, TRX, TON, and major stablecoins.",
     "added": "2026-08-17",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "symbiosis": {
     "name": "Symbiosis",
@@ -27970,7 +28038,7 @@
     "founded": "2026-06-23",
     "description": "Cross-chain crypto swap aggregator for Monero, Bitcoin, Ethereum and hundreds of tokens, routing through THORChain, NEAR, 1inch and others. Non-custodial, no sign-up.",
     "added": "2026-06-25",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "xmr-trader": {
     "name": "XMR Trader",

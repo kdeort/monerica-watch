@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-09T09:13:57Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AnonRoute Private Swap",
+    "slug": "anonroute-private-swap",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/anonroute-private-swap",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-12-09T09:13:57Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Kryex",
+    "slug": "kryex",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/kryex",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-09T09:13:57Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Segmara",
+    "slug": "segmara",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/segmara",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-08T22:58:25Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1968,35 +1998,5 @@
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/vividvps",
     "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-11-21T18:31:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "XMR Host",
-    "slug": "xmr-host",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/xmr-host",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-21T18:31:02Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Vsys",
-    "slug": "vsys",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/vsys",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-21T00:47:14Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "foldoy",
-    "slug": "foldoy",
-    "category": "Businesses \u203a Email Providers/ Forwarders",
-    "profileUrl": "https://monerica.com/site/foldoy",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]
