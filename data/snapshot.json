@@ -1208,32 +1208,6 @@
     "added": "2023-01-08",
     "updated": "2026-12-06"
   },
-  "anonchange": {
-    "name": "AnonChange",
-    "slug": "anonchange",
-    "profileUrl": "https://monerica.com/site/anonchange",
-    "website": "https://anonchange.com",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Own",
-    "rates": "Fixed & Float",
-    "javascript": "Required",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2021-11-25",
-    "description": "The only transparent exchange site, we display our reserves / liquidity on site, have instant swaps without any 3rd party services whatsoever cloudflare-free aswell.",
-    "rating": {
-      "average": 4.2,
-      "reviews": 5
-    },
-    "added": "2026-10-17",
-    "updated": "2026-12-07"
-  },
   "anonkyc": {
     "name": "AnonKyc",
     "slug": "anonkyc",
@@ -2745,6 +2719,21 @@
     "added": "2026-04-07",
     "updated": "2026-12-06"
   },
+  "bitfares": {
+    "name": "Bitfares",
+    "slug": "bitfares",
+    "profileUrl": "https://monerica.com/site/bitfares",
+    "website": "https://bitfares.com/",
+    "category": "Businesses",
+    "subcategory": "Travel & Accommodation",
+    "categoryUrl": "https://monerica.com/businesses/travel",
+    "status": "Admitted",
+    "country": "SG",
+    "founded": "2026-07-05",
+    "description": "Book flights and hotels worldwide and pay in Monero, Bitcoin, USDT or USDC from your own wallet. USD prices with taxes included. No account needed.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
+  },
   "bitfinex": {
     "name": "BitFinex",
     "slug": "bitfinex",
@@ -3765,7 +3754,6 @@
     "subcategory": "Pornography & Adult Products",
     "categoryUrl": "https://monerica.com/businesses/pornography-and-adult-products",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "restrictions": {
       "other": "18+"
@@ -3774,7 +3762,7 @@
     "founded": "2022-03-17",
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "buynumber": {
     "name": "BuyNumber",
@@ -5683,9 +5671,9 @@
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "founded": "2026-09-29",
-    "description": "Compares quotes from several swap services and places the order with one of them. No account needed. The service running the swap may request KYC/AML checks.",
+    "description": "Compares quotes from several swap services and places the order with one of them. No account needed.",
     "added": "2026-11-22",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "counseling-practice-r-l-fellner": {
     "name": "Counseling Practice R.L.Fellner",
@@ -9123,6 +9111,28 @@
     "added": "2026-03-19",
     "updated": "2026-12-06"
   },
+  "getswap": {
+    "name": "GetSwap",
+    "slug": "getswap",
+    "profileUrl": "https://monerica.com/site/getswap",
+    "website": "https://getswap.io",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "rates": "Fixed & Float",
+    "javascript": "Required",
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "Email Not Required"
+    ],
+    "founded": "2026-08-25",
+    "description": "Instant crypto exchange covering 2000+ coins and trading pairs, with wallet-to-wallet swaps, live rate estimates, fixed and floating rates, and an API for partners.",
+    "added": "2026-12-09",
+    "updated": "2026-12-09"
+  },
   "ghostbox": {
     "name": "ghostBox",
     "slug": "ghostbox",
@@ -10710,7 +10720,7 @@
     "updated": "2026-12-06"
   },
   "htx": {
-    "name": "HTX",
+    "name": "HTX (formerly Huobi)",
     "slug": "htx",
     "profileUrl": "https://monerica.com/site/htx",
     "website": "https://www.htx.com/",
@@ -10743,9 +10753,9 @@
     ],
     "country": "SG",
     "founded": "2013-01-01",
-    "description": "Centralized crypto exchange with Monero (XMR) spot markets including XMR/USDT and XMR/BTC, plus XMR/USDT perpetual futures, and trading for 600+ other cryptocurrencies.",
+    "description": "Centralized exchange, formerly Huobi, with an XMR/USDT spot market and XMR/USDT perpetual futures. Monero deposits and withdrawals are open. Other XMR pairs are offline.",
     "added": "2025-08-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-10"
   },
   "husher": {
     "name": "Husher",
@@ -12590,11 +12600,10 @@
     "categoryUrl": "https://monerica.com/businesses/travel",
     "status": "Verified",
     "javascript": "Optional",
-    "country": "PA",
     "founded": "2019-01-15",
     "description": "Residency in Paraguay, Uruguay, Panama & Georgia\u2014includes ID, tax reg, driver\u2019s license, proof of address & access to our crypto expat community.",
     "added": "2023-05-01",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "liberdon": {
     "name": "Liberdon",
@@ -13453,6 +13462,28 @@
     "description": "CPA and Enrolled Agent firm in Roswell, Georgia offering tax preparation, bookkeeping, fractional CFO and cryptocurrency tax advisory.",
     "added": "2022-06-22",
     "updated": "2026-12-06"
+  },
+  "maxko-hosting": {
+    "name": "MAXKO Hosting",
+    "slug": "maxko-hosting",
+    "profileUrl": "https://monerica.com/site/maxko-hosting",
+    "website": "https://www.maxko-hosting.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://maxkopt5kjpjksm5ovzegfvnyimlli4kxnh7z5ygokypwn7ipy3s65id.onion/"
+      }
+    ],
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "HR",
+    "founded": "2015-08-13",
+    "description": "VPS, dedicated servers, cPanel web hosting and colocation in European and South African data centers, with unmetered bandwidth up to 10 Gbps and instant setup.",
+    "added": "2026-12-09",
+    "updated": "2026-12-09"
   },
   "mc-xyz": {
     "name": "MC.XYZ",
@@ -17491,7 +17522,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Shotgun KYC",
+    "kycPolicy": "Rare KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "javascript": "Required",
@@ -17500,11 +17531,10 @@
       "Affiliate Program",
       "Email Not Required"
     ],
-    "country": "JO",
     "founded": "2026-08-31",
-    "description": "Swap one coin, receive another. Fully automated crypto exchange. 999+ assets, no account, and nothing held on your behalf.",
+    "description": "Automated non-custodial crypto swap service covering 999+ assets with floating or fixed rates. Wallet to wallet, with a refund address option.",
     "added": "2026-11-05",
-    "updated": "2026-12-06"
+    "updated": "2026-12-09"
   },
   "nonkyc": {
     "name": "NonKYC",
@@ -17590,30 +17620,6 @@
     "javascript": "Required",
     "description": "Linux and Windows VPS on AMD Ryzen 9 or Intel Xeon Gold with NVMe storage and DDoS protection, hosted in France and Canada. Game server and web hosting also available.",
     "added": "2026-11-30",
-    "updated": "2026-12-06"
-  },
-  "nosint": {
-    "name": "NoSINT",
-    "slug": "nosint",
-    "profileUrl": "https://monerica.com/site/nosint",
-    "website": "https://www.nosint.org/",
-    "category": "Businesses",
-    "subcategory": "Digital Goods/ Services",
-    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "tags": [
-      "API Available",
-      "Owns Physical Servers"
-    ],
-    "country": "CZ",
-    "founded": "2022-03-12",
-    "description": "A powerful closed-source intelligence (CSINT) platform designed for security researchers, and investigative professionals.",
-    "rating": {
-      "average": 5,
-      "reviews": 1
-    },
-    "added": "2026-03-07",
     "updated": "2026-12-06"
   },
   "notesnook": {
@@ -18156,7 +18162,7 @@
     "description": "Self-liquidity instant exchange service available over clearnet, Tor, API, and SSH.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-07-28",
     "updated": "2026-12-06"
@@ -20794,46 +20800,6 @@
     "added": "2022-06-22",
     "updated": "2026-12-06"
   },
-  "quickex": {
-    "name": "Quickex",
-    "slug": "quickex",
-    "profileUrl": "https://monerica.com/site/quickex",
-    "website": "https://quickex.io/?utm_source=monerica",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://quickexpgxtyxalax7kfy4f3mntpjpqrfizwksogvtsgehkbkttuosid.onion/?utm_source=monerica"
-      }
-    ],
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
-    "kycPolicy": "Shotgun KYC",
-    "liquidity": "Third Party",
-    "rates": "Fixed & Float",
-    "javascript": "Required",
-    "restrictions": {
-      "countriesNotServed": [
-        "US"
-      ]
-    },
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "API Available",
-      "Email Not Required"
-    ],
-    "country": "PA",
-    "founded": "2018-02-26",
-    "description": "Best rates for XMR. Private swaps are available now. Get cashback and become VIP.",
-    "rating": {
-      "average": 5,
-      "reviews": 7
-    },
-    "added": "2024-06-14",
-    "updated": "2026-12-06"
-  },
   "quiverflow-crm": {
     "name": "Quiverflow CRM",
     "slug": "quiverflow-crm",
@@ -21781,6 +21747,22 @@
     "description": "Non-custodial instant crypto exchange for swapping Monero (XMR), BTC, ETH, USDT, LTC, DOGE, ZEC and SOL wallet to wallet, with fixed or floating rates. No account needed.",
     "added": "2026-08-13",
     "updated": "2026-12-06"
+  },
+  "satsrack": {
+    "name": "SatsRack",
+    "slug": "satsrack",
+    "profileUrl": "https://monerica.com/site/satsrack",
+    "website": "https://satsrack.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-08",
+    "description": "Linux VPS hosting in the US and Europe with six city locations, five plans, one price across cities and a 12-month term. Instant provisioning, no ID document needed.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
   },
   "sauce-nao": {
     "name": "Sauce Nao",
@@ -25764,6 +25746,22 @@
     "description": "Usenet newsgroup provider with unlimited and block plans, up to 5,800+ days retention, 50 SSL connections, US and European servers, and an optional VPN bundle.",
     "added": "2026-02-22",
     "updated": "2026-12-06"
+  },
+  "tidekvm": {
+    "name": "TideKVM",
+    "slug": "tidekvm",
+    "profileUrl": "https://monerica.com/site/tidekvm",
+    "website": "https://tidekvm.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-09",
+    "description": "Virtual private server hosting with online plan ordering, customer account and invoice management, and service information in 24 languages.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
   },
   "tiekoetter": {
     "name": "Tiekoetter",

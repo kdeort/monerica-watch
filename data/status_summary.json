@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-09T06:34:54Z",
-  "total": 1458,
-  "verified": 291,
-  "admitted": 1019,
-  "questionable": 89,
+  "generated": "2026-12-10T02:13:40Z",
+  "total": 1460,
+  "verified": 290,
+  "admitted": 1023,
+  "questionable": 88,
   "scam": 59,
   "no_kyc": 382,
   "tor_enabled": 149,
   "active_warnings": [
+    {
+      "name": "HTX (formerly Huobi)",
+      "slug": "htx",
+      "profileUrl": "https://monerica.com/site/htx",
+      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+      "status": "Questionable",
+      "kycPolicy": "Mandatory KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-10"
+    },
     {
       "name": "Exchange XMR",
       "slug": "exchange-xmr",
@@ -37,16 +47,6 @@
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
       "updated": "2026-12-08"
-    },
-    {
-      "name": "AnonChange",
-      "slug": "anonchange",
-      "profileUrl": "https://monerica.com/site/anonchange",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-07"
     },
     {
       "name": "0xnull",

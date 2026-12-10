@@ -4,7 +4,67 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Wed, 09 Dec 2026 09:13:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:13:54 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Bitfares — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/bitfares</link>
+      <description>Category: Businesses › Travel &amp; Accommodation | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">bitfares-NEW_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] Buttglass — KYC policy changed: Guaranteed No KYC → Not Stated</title>
+      <link>https://monerica.com/site/buttglass</link>
+      <description>Category: Businesses › Pornography &amp; Adult Products | KYC policy changed: Guaranteed No KYC → Not Stated</description>
+      <guid isPermaLink="false">buttglass-KYC_CHANGE-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] GetSwap — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/getswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">getswap-NEW_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] MAXKO Hosting — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/maxko-hosting</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">maxko-hosting-NEW_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] Nonease — KYC policy changed: Shotgun KYC → Rare KYC</title>
+      <link>https://monerica.com/site/nonease</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Shotgun KYC → Rare KYC</description>
+      <guid isPermaLink="false">nonease-KYC_CHANGE-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] SatsRack — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/satsrack</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">satsrack-NEW_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] TideKVM — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/tidekvm</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">tidekvm-NEW_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] AnonChange — Removed from directory (was Questionable)</title>
+      <link>https://monerica.com/site/anonchange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Questionable)</description>
+      <guid isPermaLink="false">anonchange-REMOVED_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] NoSINT — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/nosint</link>
+      <description>Category: Businesses › Digital Goods/ Services | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">nosint-REMOVED_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Quickex — Removed from directory (was Verified)</title>
+      <link>https://monerica.com/site/quickex</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Verified)</description>
+      <guid isPermaLink="false">quickex-REMOVED_LISTING-2026-12-10T02:13:54Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonRoute Private Swap — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
       <link>https://monerica.com/site/anonroute-private-swap</link>
@@ -184,66 +244,6 @@
       <link>https://monerica.com/site/rawroute</link>
       <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
       <guid isPermaLink="false">rawroute-NEW_LISTING-2026-12-06T23:51:02Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] SwapoMonero Bot — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
-      <link>https://monerica.com/site/swapomonero-bot</link>
-      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
-      <guid isPermaLink="false">swapomonero-bot-NEW_LISTING-2026-12-06T23:51:02Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] XMRS — Status changed: Admitted → Verified</title>
-      <link>https://monerica.com/site/xmrs</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
-      <guid isPermaLink="false">xmrs-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] YiFi — Status changed: Admitted → Verified</title>
-      <link>https://monerica.com/site/yifi</link>
-      <description>Category: Exchanges › Aggregators | Status changed: Admitted → Verified</description>
-      <guid isPermaLink="false">yifi-STATUS_CHANGE-2026-12-06T23:51:02Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] ByFiswap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/byfiswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">byfiswap-NEW_LISTING-2026-12-06T05:29:40Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Comcash — Status changed: Admitted → Verified</title>
-      <link>https://monerica.com/site/comcash</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Verified</description>
-      <guid isPermaLink="false">comcash-STATUS_CHANGE-2026-12-06T05:29:40Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] StackGift — Added to directory (Status: Scam, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/stackgift</link>
-      <description>Category: Cards › Gift Cards | Added to directory (Status: Scam, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">stackgift-NEW_LISTING-2026-12-06T05:29:40Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] AnonRefill — Added to directory (Status: Verified, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/anonrefill</link>
-      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Verified, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">anonrefill-NEW_LISTING-2026-12-05T23:45:08Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] priveSIM — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/privesim</link>
-      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">privesim-NEW_LISTING-2026-12-05T23:45:08Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] AnonRefill.com — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/anonrefill-com</link>
-      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">anonrefill-com-REMOVED_LISTING-2026-12-05T23:45:08Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Unaligned — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/unaligned</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">unaligned-NEW_LISTING-2026-12-05T15:05:50Z</guid>
     </item>
   </channel>
 </rss>
