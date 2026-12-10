@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-10T02:13:40Z",
-  "total": 1460,
+  "generated": "2026-12-10T21:41:51Z",
+  "total": 1468,
   "verified": 290,
-  "admitted": 1023,
+  "admitted": 1030,
   "questionable": 88,
-  "scam": 59,
-  "no_kyc": 382,
+  "scam": 60,
+  "no_kyc": 389,
   "tor_enabled": 149,
   "active_warnings": [
+    {
+      "name": "ByFiswap",
+      "slug": "byfiswap",
+      "profileUrl": "https://monerica.com/site/byfiswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Rare KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-10"
+    },
     {
       "name": "HTX (formerly Huobi)",
       "slug": "htx",
@@ -496,16 +506,6 @@
       "status": "Questionable",
       "kycPolicy": "Shotgun KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "FMFW.io",
-      "slug": "fmfw-io",
-      "profileUrl": "https://monerica.com/site/fmfw-io",
-      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-06"
     }
   ]

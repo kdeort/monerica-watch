@@ -3892,17 +3892,21 @@
     "name": "ByFiswap",
     "slug": "byfiswap",
     "profileUrl": "https://monerica.com/site/byfiswap",
-    "website": "https://byfiswap.io",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Rare KYC",
     "rates": "Fixed & Float",
     "founded": "2026-11-29",
     "description": "Instant crypto-to-crypto swaps between 582 coins on 66 networks, wallet to wallet. Shows rate, fee and limit before you send, with a public API.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2026-12-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-10"
   },
   "bypass-city": {
     "name": "Bypass City",
@@ -4899,6 +4903,21 @@
     "added": "2024-10-10",
     "updated": "2026-12-06"
   },
+  "cloakvps": {
+    "name": "CloakVPS",
+    "slug": "cloakvps",
+    "profileUrl": "https://monerica.com/site/cloakvps",
+    "website": "https://cloakvps.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-08",
+    "description": "No-KYC VPS hosting with signup by random order ID, plans for Tor relays, Monero nodes, WireGuard VPN, seedboxes and trading bots, and Iceland servers.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
+  },
   "cloud-climax": {
     "name": "Cloud Climax",
     "slug": "cloud-climax",
@@ -5174,8 +5193,8 @@
     "founded": "2014-07-01",
     "description": "Gift cards from hundreds of top brands, including Amazon, Walmart, Airbnb, Uber, DoorDash, Home Depot, and even MasterCard or Amex cards, with values up to $2,000.",
     "rating": {
-      "average": 5,
-      "reviews": 3
+      "average": 4,
+      "reviews": 4
     },
     "added": "2022-06-22",
     "updated": "2026-12-06"
@@ -7024,6 +7043,22 @@
     "description": "Non-custodial multihop swap service on Ethereum mainnet routing ETH to XMR and back to ETH to break the on-chain link between wallets, with zero fees stated.",
     "added": "2026-04-21",
     "updated": "2026-12-06"
+  },
+  "diskharbor": {
+    "name": "DiskHarbor",
+    "slug": "diskharbor",
+    "profileUrl": "https://monerica.com/site/diskharbor",
+    "website": "https://diskharbor.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
+    "category": "Web Hosting",
+    "subcategory": "Dedicated Servers",
+    "categoryUrl": "https://monerica.com/web-hosting/dedicated-servers",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-08",
+    "description": "Storage dedicated servers with 24 TB to 160 TB of hard drives in Amsterdam, Bucharest and Chisinau. Monthly plans, online order management and multilingual documentation.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
   },
   "disroot": {
     "name": "Disroot",
@@ -8965,6 +9000,29 @@
     "added": "2026-11-28",
     "updated": "2026-12-06"
   },
+  "game-room-supplier": {
+    "name": "Game Room Supplier",
+    "slug": "game-room-supplier",
+    "profileUrl": "https://monerica.com/site/game-room-supplier",
+    "website": "https://gameroomsupplier.com/",
+    "category": "Businesses",
+    "subcategory": "General Stores",
+    "categoryUrl": "https://monerica.com/businesses/general-stores",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required"
+    ],
+    "country": "US",
+    "founded": "2025-08-27",
+    "description": "Arcade machines, pinball, pool tables, air hockey, shuffleboards, golf simulators and sports game equipment, with free shipping on many products and international delivery.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
+  },
   "gamegram-com": {
     "name": "Gamegram.com",
     "slug": "gamegram-com",
@@ -9287,10 +9345,10 @@
     "added": "2026-05-20",
     "updated": "2026-12-06"
   },
-  "ghostvps": {
-    "name": "GhostVPS",
-    "slug": "ghostvps",
-    "profileUrl": "https://monerica.com/site/ghostvps",
+  "ghostvps-shop": {
+    "name": "GhostVPS.SHOP",
+    "slug": "ghostvps-shop",
+    "profileUrl": "https://monerica.com/site/ghostvps-shop",
     "website": "https://www.ghostvps.shop/?ref=monerica",
     "otherLinks": [
       {
@@ -9311,10 +9369,10 @@
     "description": "No-KYC VPS on DigitalOcean and OVHcloud across 14 countries and 18 cities. Hourly billing from a prepaid balance, full root access, token-based account, Tor onion site.",
     "rating": {
       "average": 5,
-      "reviews": 2
+      "reviews": 3
     },
     "added": "2026-06-20",
-    "updated": "2026-12-06"
+    "updated": "2026-12-10"
   },
   "ghostwire": {
     "name": "GhostWire",
@@ -10437,6 +10495,21 @@
     "description": "Non-custodial peer-to-peer Bitcoin trading platform using multisig escrow. Users set their own offers, currencies and payment methods, which can include Monero (XMR).",
     "added": "2022-06-22",
     "updated": "2026-12-06"
+  },
+  "hodlcards": {
+    "name": "HodlCards",
+    "slug": "hodlcards",
+    "profileUrl": "https://monerica.com/site/hodlcards",
+    "website": "https://hodlgiftcards.com/",
+    "category": "Cards",
+    "subcategory": "Gift Cards",
+    "categoryUrl": "https://monerica.com/cards/gift-cards",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-10",
+    "description": "Gift cards from 465+ brands including Amazon, Steam, Apple, Netflix and Uber Eats in 39 countries, with delivery on a private order page and optional email.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
   },
   "honest-people": {
     "name": "Honest People",
@@ -13646,10 +13719,10 @@
     "added": "2025-02-22",
     "updated": "2026-12-06"
   },
-  "memorial-center": {
-    "name": "Memorial Center",
-    "slug": "memorial-center",
-    "profileUrl": "https://monerica.com/site/memorial-center",
+  "memorial-pzk": {
+    "name": "Memorial PZK",
+    "slug": "memorial-pzk",
+    "profileUrl": "https://monerica.com/site/memorial-pzk",
     "website": "http://memopzk.org",
     "category": "Non-Profits",
     "subcategory": "Institutes",
@@ -13661,9 +13734,9 @@
     ],
     "country": "RU",
     "founded": "2022-07-20",
-    "description": "Institute helping political prisoners and documenting the Kremlins mistreatment of them.",
+    "description": "Human rights project supporting political prisoners in Russia, with a database of prosecuted people, case analysis, news and ways to send letters or volunteer.",
     "added": "2025-04-17",
-    "updated": "2026-12-06"
+    "updated": "2026-12-10"
   },
   "mentality-cloud-services": {
     "name": "Mentality Cloud Services",
@@ -19275,6 +19348,10 @@
       {
         "label": "Tor",
         "url": "http://zzouisjdnsh2m3baklcxdi25b5by53cjvb77sziyewyivyj7ubt6gead.onion"
+      },
+      {
+        "label": "I2P",
+        "url": "http://fvczgd7feuokxby3p5wxcczrfsygwpp2sz3gkhf4s5rgmhjvnyjq.b32.i2p/"
       }
     ],
     "category": "Exchanges",
@@ -19299,7 +19376,7 @@
       "reviews": 7
     },
     "added": "2025-01-22",
-    "updated": "2026-12-06"
+    "updated": "2026-12-10"
   },
   "phantom-ai": {
     "name": "Phantom AI",
@@ -20871,6 +20948,22 @@
     "added": "2025-04-15",
     "updated": "2026-12-06"
   },
+  "racksurge": {
+    "name": "RackSurge",
+    "slug": "racksurge",
+    "profileUrl": "https://monerica.com/site/racksurge",
+    "website": "https://racksurge.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
+    "category": "Web Hosting",
+    "subcategory": "Dedicated Servers",
+    "categoryUrl": "https://monerica.com/web-hosting/dedicated-servers",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-08",
+    "description": "Offshore dedicated servers with unmetered 1 and 10 Gbit/s ports in Reykjavik, Zurich, Bucharest and Amsterdam, with root access, a public plan catalog and online ordering.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
+  },
   "rad-web-hosting": {
     "name": "Rad Web Hosting",
     "slug": "rad-web-hosting",
@@ -21187,6 +21280,23 @@
     "description": "Abliterated AI models with no safeguards or refusals. Served on OpenAI-compatible API and operated with zero data retention.",
     "added": "2026-10-05",
     "updated": "2026-12-06"
+  },
+  "reg46-exchange": {
+    "name": "reg46 exchange",
+    "slug": "reg46-exchange",
+    "profileUrl": "https://monerica.com/site/reg46-exchange",
+    "website": "https://reg46.exchange/en",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "rates": "Fixed",
+    "country": "RU",
+    "founded": "2026-09-18",
+    "description": "Account-free crypto exchange for USDT, USDC, BTC, ETH, XMR, ZEC, SOL and TRX, with fee-inclusive quoted rates, a 30-minute locked rate and cash payout in Moscow.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
   },
   "regxa": {
     "name": "Regxa",
@@ -25814,6 +25924,22 @@
     "added": "2025-06-11",
     "updated": "2026-12-06"
   },
+  "tldcompass": {
+    "name": "TLDCompass",
+    "slug": "tldcompass",
+    "profileUrl": "https://monerica.com/site/tldcompass",
+    "website": "https://tldcompass.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
+    "category": "Web Hosting",
+    "subcategory": "Domains & DNS",
+    "categoryUrl": "https://monerica.com/web-hosting/domains",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-08",
+    "description": "No-KYC domain registrar and extension guide comparing 225 extensions with first-year and renewal prices side by side, WHOIS privacy info and 25 languages.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
+  },
   "tokensfund": {
     "name": "Tokensfund",
     "slug": "tokensfund",
@@ -26314,6 +26440,31 @@
     },
     "added": "2024-12-17",
     "updated": "2026-12-06"
+  },
+  "unmuzzled": {
+    "name": "unmuzzled",
+    "slug": "unmuzzled",
+    "profileUrl": "https://monerica.com/site/unmuzzled",
+    "website": "https://unmuzzled.ai",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "API Available"
+    ],
+    "country": "KN",
+    "founded": "2026-12-02",
+    "description": "Uncensored open-weight AI models via chat or an OpenAI-compatible API, with pay-per-token usage and no subscription.",
+    "added": "2026-12-10",
+    "updated": "2026-12-10"
   },
   "unredacted": {
     "name": "Unredacted",
