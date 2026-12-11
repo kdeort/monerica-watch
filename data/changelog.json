@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-11T13:21:40Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "ByFiswap",
+    "slug": "byfiswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/byfiswap",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
     "timestamp": "2026-12-10T21:52:55Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1987,16 +1997,6 @@
     "slug": "litepay",
     "category": "Merchant Services \u203a Integrations",
     "profileUrl": "https://monerica.com/site/litepay",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "MMGen Wallet",
-    "slug": "mmgen-wallet",
-    "category": "Wallets \u203a Desktop Wallets",
-    "profileUrl": "https://monerica.com/site/mmgen-wallet",
     "detail": "Removed from directory (was Admitted)"
   }
 ]

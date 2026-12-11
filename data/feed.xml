@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 10 Dec 2026 21:52:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:21:40 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] ByFiswap — Status changed: Scam → Questionable</title>
+      <link>https://monerica.com/site/byfiswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Scam → Questionable</description>
+      <guid isPermaLink="false">byfiswap-STATUS_CHANGE-2026-12-11T13:21:40Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] ByFiswap — Status changed: Admitted → Scam</title>
       <link>https://monerica.com/site/byfiswap</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/monero-web</link>
       <description>Category: Wallets › Web &amp; Browser Wallets | Removed from directory (was Questionable)</description>
       <guid isPermaLink="false">monero-web-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Nitro Eggs — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/nitro-eggs</link>
-      <description>Category: Businesses › Miscellaneous | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">nitro-eggs-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
     </item>
   </channel>
 </rss>

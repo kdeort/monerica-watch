@@ -3892,11 +3892,11 @@
     "name": "ByFiswap",
     "slug": "byfiswap",
     "profileUrl": "https://monerica.com/site/byfiswap",
+    "website": "https://byfiswap.io",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Rare KYC",
     "rates": "Fixed & Float",
     "founded": "2026-11-29",
@@ -3906,7 +3906,7 @@
       "reviews": 1
     },
     "added": "2026-12-06",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "bypass-city": {
     "name": "Bypass City",
@@ -7538,9 +7538,9 @@
     "javascript": "Optional",
     "country": "US",
     "founded": "2014-01-01",
-    "description": "Edge is a self-custody mobile wallet for iOS and Android supporting Monero (XMR), Bitcoin, Ethereum and more, with in-app swaps, buy/sell and username/password backup.",
+    "description": "Store Monero (XMR), Bitcoin, Ethereum and more in this self-custody mobile wallet for iOS and Android, with in-app swaps, buy/sell and username/password backup.",
     "added": "2022-06-22",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
   "editable-templates": {
     "name": "Editable Templates",
@@ -7806,9 +7806,9 @@
     ],
     "country": "GB",
     "founded": "2026-09-11",
-    "description": "Real UK +44 number with mobile data, SMS and minutes. No account or documents required. Worldwide eSIM activation with flexible plans.",
+    "description": "US +1 mobile number with data, calls and SMS in 168 countries, plus a real UK +44 line on eSIM, with a no-ID signup and delivery in about a minute.",
     "added": "2026-10-03",
-    "updated": "2026-12-06"
+    "updated": "2026-12-10"
   },
   "eth-xmr-atomic-swaps": {
     "name": "ETH-XMR Atomic Swaps",
@@ -18114,7 +18114,7 @@
     "description": "Create a Visa card with Apple Pay and Google Pay support, ATM withdrawals, and the ability to send funds directly to your ACH bank account \u2014 all without KYC.",
     "rating": {
       "average": 4.4,
-      "reviews": 14
+      "reviews": 15
     },
     "added": "2026-09-15",
     "updated": "2026-12-06"
@@ -26464,7 +26464,7 @@
     "founded": "2026-12-02",
     "description": "Uncensored open-weight AI models via chat or an OpenAI-compatible API, with pay-per-token usage and no subscription.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "unredacted": {
     "name": "Unredacted",
