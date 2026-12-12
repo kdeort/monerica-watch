@@ -1,5 +1,115 @@
 [
   {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Buttglass",
+    "slug": "buttglass",
+    "category": "Businesses \u203a Pornography & Adult Products",
+    "profileUrl": "https://monerica.com/site/buttglass",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "ChartXMR",
+    "slug": "chartxmr",
+    "category": "Finance \u203a Charts, Prices & Market Data",
+    "profileUrl": "https://monerica.com/site/chartxmr",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "CoreSwaps",
+    "slug": "coreswaps",
+    "category": "Exchanges \u203a Atomic Swaps",
+    "profileUrl": "https://monerica.com/site/coreswaps",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "HodlCards",
+    "slug": "hodlcards",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/hodlcards",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "HodlCards",
+    "slug": "hodlcards",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/hodlcards",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Kvant Swap",
+    "slug": "kvant-swap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/kvant-swap",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "NewTxID",
+    "slug": "newtxid",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/newtxid",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Veil",
+    "slug": "veil",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/veil",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Vuto",
+    "slug": "vuto",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/vuto",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "3Kita Exchange",
+    "slug": "3kita-exchange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/3kita-exchange",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-12T09:06:32Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "MyCryptoCheckout",
+    "slug": "mycryptocheckout",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/mycryptocheckout",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
     "timestamp": "2026-12-11T13:21:40Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1888,115 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/666-exchange",
     "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-25T00:51:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SwapRouter",
-    "slug": "swaprouter",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/swaprouter",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "1984 Hosting",
-    "slug": "1984-hosting",
-    "category": "Web Hosting \u203a Tor & Onion Hosting",
-    "profileUrl": "https://monerica.com/site/1984-hosting",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "BillAndKeonne",
-    "slug": "billandkeonne",
-    "category": "Non-Profits \u203a Individuals",
-    "profileUrl": "https://monerica.com/site/billandkeonne",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Biscuit Wallet",
-    "slug": "biscuit-wallet",
-    "category": "Wallets \u203a Desktop Wallets",
-    "profileUrl": "https://monerica.com/site/biscuit-wallet",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Cardtoshi.com",
-    "slug": "cardtoshi-com",
-    "category": "Cards \u203a Prepaid Cards",
-    "profileUrl": "https://monerica.com/site/cardtoshi-com",
-    "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "getprivacy.earth",
-    "slug": "getprivacy-earth",
-    "category": "Businesses \u203a IT Services",
-    "profileUrl": "https://monerica.com/site/getprivacy-earth",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Invidious",
-    "slug": "invidious",
-    "category": "Non-Profits \u203a Technologies",
-    "profileUrl": "https://monerica.com/site/invidious",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Kapkap",
-    "slug": "kapkap",
-    "category": "Finance \u203a Charts, Prices & Market Data",
-    "profileUrl": "https://monerica.com/site/kapkap",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Kastelo Traducciones",
-    "slug": "kastelo-traducciones",
-    "category": "Businesses \u203a Local & Professional Services",
-    "profileUrl": "https://monerica.com/site/kastelo-traducciones",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "KYCless",
-    "slug": "kycless",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/kycless",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-24T18:47:18Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "LitePay",
-    "slug": "litepay",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/litepay",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]

@@ -4,7 +4,73 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:21:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:06:32 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] Buttglass — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/buttglass</link>
+      <description>Category: Businesses › Pornography &amp; Adult Products | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">buttglass-STATUS_CHANGE-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] ChartXMR — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/chartxmr</link>
+      <description>Category: Finance › Charts, Prices &amp; Market Data | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">chartxmr-NEW_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] CoreSwaps — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/coreswaps</link>
+      <description>Category: Exchanges › Atomic Swaps | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">coreswaps-NEW_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] HodlCards — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/hodlcards</link>
+      <description>Category: Cards › Gift Cards | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">hodlcards-STATUS_CHANGE-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] HodlCards — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/hodlcards</link>
+      <description>Category: Cards › Gift Cards | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">hodlcards-WARNING_ADDED-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Kvant Swap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/kvant-swap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">kvant-swap-NEW_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] NewTxID — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/newtxid</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">newtxid-NEW_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Veil — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/veil</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">veil-NEW_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Vuto — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/vuto</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">vuto-NEW_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] 3Kita Exchange — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/3kita-exchange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">3kita-exchange-REMOVED_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] MyCryptoCheckout — Removed from directory (was Verified)</title>
+      <link>https://monerica.com/site/mycryptocheckout</link>
+      <description>Category: Merchant Services › Integrations | Removed from directory (was Verified)</description>
+      <guid isPermaLink="false">mycryptocheckout-REMOVED_LISTING-2026-12-12T09:06:32Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] ByFiswap — Status changed: Scam → Questionable</title>
       <link>https://monerica.com/site/byfiswap</link>
@@ -178,72 +244,6 @@
       <link>https://monerica.com/site/lowcostserv</link>
       <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Status changed: Admitted → Scam</description>
       <guid isPermaLink="false">lowcostserv-STATUS_CHANGE-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] LowCostServ — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/lowcostserv</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">lowcostserv-WARNING_ADDED-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Neko Swap — Status changed: Admitted → Verified</title>
-      <link>https://monerica.com/site/neko-swap</link>
-      <description>Category: Exchanges › Aggregators | Status changed: Admitted → Verified</description>
-      <guid isPermaLink="false">neko-swap-STATUS_CHANGE-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] NoKYCsim — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/nokycsim</link>
-      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">nokycsim-NEW_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] OpenGateway — Added to directory (Status: Questionable, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/opengateway</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Questionable, KYC: Not Stated)</description>
-      <guid isPermaLink="false">opengateway-NEW_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] PinHeat — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/pinheat</link>
-      <description>Category: Businesses › Marketing | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">pinheat-NEW_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Skytelecom.io — Status changed: Admitted → Verified</title>
-      <link>https://monerica.com/site/skytelecom-io</link>
-      <description>Category: Phone &amp; SMS › VoIP, Calling &amp; Messaging | Status changed: Admitted → Verified</description>
-      <guid isPermaLink="false">skytelecom-io-STATUS_CHANGE-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Andreas M. Antonopoulos - Shop — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/andreas-m-antonopoulos-shop</link>
-      <description>Category: Businesses › Monero Merchandise &amp; Hardware | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">andreas-m-antonopoulos-shop-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Best Wallet — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/best-wallet</link>
-      <description>Category: Wallets › Desktop Wallets | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">best-wallet-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] haveno.markets — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/haveno-markets</link>
-      <description>Category: Finance › Charts, Prices &amp; Market Data | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">haveno-markets-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Bounties — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/monero-bounties</link>
-      <description>Category: Jobs &amp; Freelancers › Funding, Grants &amp; Bounties | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">monero-bounties-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Web — Removed from directory (was Questionable)</title>
-      <link>https://monerica.com/site/monero-web</link>
-      <description>Category: Wallets › Web &amp; Browser Wallets | Removed from directory (was Questionable)</description>
-      <guid isPermaLink="false">monero-web-REMOVED_LISTING-2026-12-08T22:58:25Z</guid>
     </item>
   </channel>
 </rss>

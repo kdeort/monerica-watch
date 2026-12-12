@@ -246,29 +246,6 @@
     "added": "2025-10-02",
     "updated": "2026-12-06"
   },
-  "3kita-exchange": {
-    "name": "3Kita Exchange",
-    "slug": "3kita-exchange",
-    "profileUrl": "https://monerica.com/site/3kita-exchange",
-    "website": "https://3kita.exchange/",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
-    "rates": "Float",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "country": "RU",
-    "founded": "2026-10-02",
-    "description": "Instant swaps between XMR, BTC, USDT, ZEC, ETH, SOL and LTC with no account required. Offers fixed and floating rates and order tracking by link.",
-    "added": "2026-10-16",
-    "updated": "2026-12-06"
-  },
   "3v-hosting": {
     "name": "3v-Hosting",
     "slug": "3v-hosting",
@@ -3371,7 +3348,7 @@
     "founded": "2025-09-19",
     "description": "Boutique web design agency building custom websites, brand identity and e-commerce stores, plus website updates and maintenance at an hourly rate.",
     "added": "2024-01-01",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
   "booch-brew-co": {
     "name": "Booch Brew Co.",
@@ -3753,7 +3730,7 @@
     "category": "Businesses",
     "subcategory": "Pornography & Adult Products",
     "categoryUrl": "https://monerica.com/businesses/pornography-and-adult-products",
-    "status": "Admitted",
+    "status": "Verified",
     "javascript": "Required",
     "restrictions": {
       "other": "18+"
@@ -3762,7 +3739,7 @@
     "founded": "2022-03-17",
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-12-09"
+    "updated": "2026-12-11"
   },
   "buynumber": {
     "name": "BuyNumber",
@@ -4694,6 +4671,28 @@
     "added": "2025-09-07",
     "updated": "2026-12-06"
   },
+  "chartxmr": {
+    "name": "ChartXMR",
+    "slug": "chartxmr",
+    "profileUrl": "https://monerica.com/site/chartxmr",
+    "website": "https://www.chartxmr.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://q4mjodfg6bbq4rvm4n6qcxttpqbgyrrbretqaezgn75in55uztqidgad.onion/"
+      }
+    ],
+    "category": "Finance",
+    "subcategory": "Charts, Prices & Market Data",
+    "categoryUrl": "https://monerica.com/finance/charts-and-portfolios",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "founded": "2026-12-02",
+    "description": "Free XMR price chart built only from peer-to-peer markets (Bisq, Haveno, BasicSwap, eigenwallet) with open-offer depth, no exchange data, a no-JS view and a Tor mirror.",
+    "added": "2026-12-12",
+    "updated": "2026-12-12"
+  },
   "checki2p": {
     "name": "CheckI2P",
     "slug": "checki2p",
@@ -5197,7 +5196,7 @@
       "reviews": 4
     },
     "added": "2022-06-22",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
   "coincart-store": {
     "name": "Coincart.store",
@@ -5693,6 +5692,22 @@
     "description": "Compares quotes from several swap services and places the order with one of them. No account needed.",
     "added": "2026-11-22",
     "updated": "2026-12-09"
+  },
+  "coreswaps": {
+    "name": "CoreSwaps",
+    "slug": "coreswaps",
+    "profileUrl": "https://monerica.com/site/coreswaps",
+    "website": "https://coreswaps.com/",
+    "category": "Exchanges",
+    "subcategory": "Atomic Swaps",
+    "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "founded": "2026-11-12",
+    "description": "Browser-based atomic swaps between Bitcoin, Monero (XMR) and Litecoin on BasicSwap. Non-custodial, no account or ID; swap keys stay on your device.",
+    "added": "2026-12-11",
+    "updated": "2026-12-11"
   },
   "counseling-practice-r-l-fellner": {
     "name": "Counseling Practice R.L.Fellner",
@@ -6917,8 +6932,8 @@
     "founded": "2025-02-24",
     "description": "Automatic cryptocurrency exchange. Zero KYC, zero registration. No IP collection, no metadata logging.",
     "rating": {
-      "average": 4.7,
-      "reviews": 19
+      "average": 4.8,
+      "reviews": 20
     },
     "added": "2026-04-09",
     "updated": "2026-12-06"
@@ -10500,16 +10515,16 @@
     "name": "HodlCards",
     "slug": "hodlcards",
     "profileUrl": "https://monerica.com/site/hodlcards",
-    "website": "https://hodlgiftcards.com/",
     "category": "Cards",
     "subcategory": "Gift Cards",
     "categoryUrl": "https://monerica.com/cards/gift-cards",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-12-10",
     "description": "Gift cards from 465+ brands including Amazon, Steam, Apple, Netflix and Uber Eats in 39 countries, with delivery on a private order page and optional email.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "honest-people": {
     "name": "Honest People",
@@ -12224,7 +12239,7 @@
     "founded": "2026-02-01",
     "description": "Public XMR Node for HTTP/HTTPS, Tor. Clearnet domain is onion proxied. Zero logging.",
     "added": "2026-01-16",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
   "kuno": {
     "name": "Kuno",
@@ -12261,7 +12276,30 @@
     "founded": "2026-10-16",
     "description": "Non-custodial, Tor-native cryptocurrency exchange. Fully functional without JavaScript or registration. Prioritizes user privacy and control.",
     "added": "2026-10-26",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
+  },
+  "kvant-swap": {
+    "name": "Kvant Swap",
+    "slug": "kvant-swap",
+    "profileUrl": "https://monerica.com/site/kvant-swap",
+    "website": "https://kvant.finance/",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Third Party",
+    "rates": "Fixed & Float",
+    "javascript": "None",
+    "tags": [
+      "Account Not Required",
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2026-11-26",
+    "description": "Instant crypto swap service with floating and fixed rates, 22 interface languages, many coin pairs, order tracking by status and a partner API with revenue share.",
+    "added": "2026-12-11",
+    "updated": "2026-12-11"
   },
   "kvantis": {
     "name": "Kvantis",
@@ -16808,25 +16846,6 @@
     "added": "2026-02-11",
     "updated": "2026-12-06"
   },
-  "mycryptocheckout": {
-    "name": "MyCryptoCheckout",
-    "slug": "mycryptocheckout",
-    "profileUrl": "https://monerica.com/site/mycryptocheckout",
-    "website": "https://mycryptocheckout.com",
-    "category": "Merchant Services",
-    "subcategory": "Integrations",
-    "categoryUrl": "https://monerica.com/merchant-services/integrations",
-    "status": "Verified",
-    "javascript": "Optional",
-    "tags": [
-      "Affiliate Program"
-    ],
-    "country": "US",
-    "founded": "2017-12-07",
-    "description": "WordPress plugin for WooCommerce and Easy Digital Downloads that accepts 100+ cryptocurrencies including Monero (XMR), paid peer-to-peer to your own wallet with 0% fees.",
-    "added": "2022-06-22",
-    "updated": "2026-12-06"
-  },
   "myforexvps": {
     "name": "MyForexVPS",
     "slug": "myforexvps",
@@ -17292,6 +17311,34 @@
     "description": "Usenet newsgroup provider with unlimited plans, 50 SSL connections and long binary retention across US and EU server farms, with a VPN subscription included.",
     "added": "2026-02-21",
     "updated": "2026-12-09"
+  },
+  "newtxid": {
+    "name": "NewTxID",
+    "slug": "newtxid",
+    "profileUrl": "https://monerica.com/site/newtxid",
+    "website": "https://newtxid.com",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Float",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Letter of Guarantee",
+      "Owns Physical Servers"
+    ],
+    "founded": "2026-12-02",
+    "description": "Instant crypto swaps between LTC (MWEB), XMR and ZEC with floating rates and Tor and VPN access.",
+    "added": "2026-12-11",
+    "updated": "2026-12-11"
   },
   "nicevps-net": {
     "name": "NiceVPS.net",
@@ -18330,7 +18377,7 @@
     "founded": "2026-10-29",
     "description": "Instant crypto exchange with floating or fixed rates, order tracking by order number and PGP-signed receipts. Available over Tor and I2P with a multilingual interface.",
     "added": "2026-11-17",
-    "updated": "2026-12-08"
+    "updated": "2026-12-11"
   },
   "onlinesim": {
     "name": "OnlineSim",
@@ -21814,7 +21861,7 @@
     "description": "Private crypto swaps. No KYC, no accounts, no data stored. Every trade secured by escrow, with fees built into the rate.",
     "rating": {
       "average": 4.8,
-      "reviews": 25
+      "reviews": 27
     },
     "added": "2025-12-04",
     "updated": "2026-12-06"
@@ -22201,8 +22248,8 @@
     "founded": "2021-07-18",
     "description": "Anonymous VPS, cloud and dedicated servers plus web hosting in the Netherlands, Germany, Finland, the USA, Canada and Singapore.",
     "rating": {
-      "average": 4.2,
-      "reviews": 8
+      "average": 4.3,
+      "reviews": 9
     },
     "added": "2023-09-12",
     "updated": "2026-12-06"
@@ -23373,7 +23420,7 @@
     "name": "sms.lease",
     "slug": "sms-lease",
     "profileUrl": "https://monerica.com/site/sms-lease",
-    "website": "https://sms.lease",
+    "website": "https://sms.lease/?r=M0N3R1C4",
     "otherLinks": [
       {
         "label": "Tor",
@@ -23386,6 +23433,10 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
     "tags": [
       "API Available",
       "Email Not Required"
@@ -23393,7 +23444,7 @@
     "founded": "2026-11-04",
     "description": "Rent a temporary mobile number to receive one SMS verification code. 2,700+ services, automatic refund if no code arrives. Account is a random key; Tor mirror.",
     "added": "2026-11-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
   "smscodes": {
     "name": "smscodes",
@@ -24821,7 +24872,7 @@
     "description": "Swap aggregator comparing instant exchanges, bridges and DEXs, ranking routes by amount received after fees, with the KYC risk of each route shown. Non-custodial.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-11-24",
     "updated": "2026-12-06"
@@ -25967,7 +26018,7 @@
     "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps, and 0% TokensFund fee.",
     "rating": {
       "average": 4.8,
-      "reviews": 16
+      "reviews": 17
     },
     "added": "2026-06-11",
     "updated": "2026-12-06"
@@ -26825,6 +26876,46 @@
     "added": "2026-01-20",
     "updated": "2026-12-06"
   },
+  "veil": {
+    "name": "Veil",
+    "slug": "veil",
+    "profileUrl": "https://monerica.com/site/veil",
+    "website": "https://veil.st",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://3wx2taitcniiolpypxyabaflzpfqdrbbp53cmqno3v7bo74imlrwf5ad.onion"
+      }
+    ],
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "javascript": "Required",
+    "restrictions": {
+      "countriesNotServed": [
+        "CU",
+        "IR",
+        "KP",
+        "SY"
+      ],
+      "vpn": "Allowed",
+      "tor": "Allowed",
+      "other": "Minimum age 18"
+    },
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
+    ],
+    "country": "KN",
+    "founded": "2026-11-26",
+    "description": "Uncensored and abliterated open-weight AI models via chat and an OpenAI/Anthropic-compatible API, with prepaid credit, Tor onion access and no stored prompts.",
+    "added": "2026-12-11",
+    "updated": "2026-12-11"
+  },
   "veilrack": {
     "name": "VeilRack",
     "slug": "veilrack",
@@ -27241,6 +27332,25 @@
     "description": "Web hosting company offering shared and DMCA-free hosting, KVM and OpenVZ VPS, RDP and dedicated servers in the USA, France, Germany and the Netherlands.",
     "added": "2025-09-07",
     "updated": "2026-12-06"
+  },
+  "vuto": {
+    "name": "Vuto",
+    "slug": "vuto",
+    "profileUrl": "https://monerica.com/site/vuto",
+    "website": "https://vuto.ai",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "restrictions": {
+      "vpn": "Allowed",
+      "other": "Minimum age 18"
+    },
+    "founded": "2026-07-12",
+    "description": "Uncensored AI chat, coding agent and CLI, API with 524k context, image generation and editing, and an MCP server for developers.",
+    "added": "2026-12-12",
+    "updated": "2026-12-12"
   },
   "w3bs3c": {
     "name": "W3BS3C",

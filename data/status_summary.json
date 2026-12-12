@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-11T09:17:13Z",
-  "total": 1468,
+  "generated": "2026-12-12T04:22:03Z",
+  "total": 1472,
   "verified": 290,
-  "admitted": 1030,
+  "admitted": 1033,
   "questionable": 89,
-  "scam": 59,
-  "no_kyc": 389,
-  "tor_enabled": 149,
+  "scam": 60,
+  "no_kyc": 392,
+  "tor_enabled": 151,
   "active_warnings": [
     {
       "name": "ByFiswap",
@@ -16,6 +16,16 @@
       "status": "Questionable",
       "kycPolicy": "Rare KYC",
       "warning": "Marked as Questionable",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "HodlCards",
+      "slug": "hodlcards",
+      "profileUrl": "https://monerica.com/site/hodlcards",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-11"
     },
     {
@@ -495,16 +505,6 @@
       "category": "Web Hosting \u203a Cloud Resellers",
       "status": "Questionable",
       "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "Expeer",
-      "slug": "expeer",
-      "profileUrl": "https://monerica.com/site/expeer",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Shotgun KYC",
       "warning": "Marked as Questionable",
       "updated": "2026-12-06"
     }
