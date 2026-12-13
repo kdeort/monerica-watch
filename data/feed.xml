@@ -4,7 +4,43 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sun, 13 Dec 2026 03:48:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:48:35 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] Bitfares — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/bitfares</link>
+      <description>Category: Businesses › Travel &amp; Accommodation | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">bitfares-STATUS_CHANGE-2026-12-13T20:48:35Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] Bitfares — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/bitfares</link>
+      <description>Category: Businesses › Travel &amp; Accommodation | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">bitfares-WARNING_ADDED-2026-12-13T20:48:35Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] MenaChange — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/menachange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">menachange-NEW_LISTING-2026-12-13T20:48:35Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] MoneroPlace — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/moneroplace</link>
+      <description>Category: Businesses › Marketplaces | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">moneroplace-NEW_LISTING-2026-12-13T20:48:35Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] proxy.monster — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/proxy-monster</link>
+      <description>Category: VPNs &amp; Proxies › Proxies | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">proxy-monster-NEW_LISTING-2026-12-13T20:48:35Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] RimeProxies — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/rimeproxies</link>
+      <description>Category: VPNs &amp; Proxies › Proxies | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">rimeproxies-NEW_LISTING-2026-12-13T20:48:35Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] 0x01 — Status changed: Admitted → Scam</title>
       <link>https://monerica.com/site/0x01</link>
@@ -208,42 +244,6 @@
       <link>https://monerica.com/site/ghostvps</link>
       <description>Category: Web Hosting › VPS Hosting | Removed from directory (was Verified)</description>
       <guid isPermaLink="false">ghostvps-REMOVED_LISTING-2026-12-10T21:52:55Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Memorial Center — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/memorial-center</link>
-      <description>Category: Non-Profits › Institutes | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">memorial-center-REMOVED_LISTING-2026-12-10T21:52:55Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Bitfares — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/bitfares</link>
-      <description>Category: Businesses › Travel &amp; Accommodation | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">bitfares-NEW_LISTING-2026-12-10T02:13:54Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] Buttglass — KYC policy changed: Guaranteed No KYC → Not Stated</title>
-      <link>https://monerica.com/site/buttglass</link>
-      <description>Category: Businesses › Pornography &amp; Adult Products | KYC policy changed: Guaranteed No KYC → Not Stated</description>
-      <guid isPermaLink="false">buttglass-KYC_CHANGE-2026-12-10T02:13:54Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] GetSwap — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/getswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">getswap-NEW_LISTING-2026-12-10T02:13:54Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MAXKO Hosting — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/maxko-hosting</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">maxko-hosting-NEW_LISTING-2026-12-10T02:13:54Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] Nonease — KYC policy changed: Shotgun KYC → Rare KYC</title>
-      <link>https://monerica.com/site/nonease</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Shotgun KYC → Rare KYC</description>
-      <guid isPermaLink="false">nonease-KYC_CHANGE-2026-12-10T02:13:54Z</guid>
     </item>
   </channel>
 </rss>

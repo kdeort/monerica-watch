@@ -1,5 +1,65 @@
 [
   {
+    "timestamp": "2026-12-13T20:48:35Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Bitfares",
+    "slug": "bitfares",
+    "category": "Businesses \u203a Travel & Accommodation",
+    "profileUrl": "https://monerica.com/site/bitfares",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-13T20:48:35Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "Bitfares",
+    "slug": "bitfares",
+    "category": "Businesses \u203a Travel & Accommodation",
+    "profileUrl": "https://monerica.com/site/bitfares",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-13T20:48:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MenaChange",
+    "slug": "menachange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/menachange",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-13T20:48:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MoneroPlace",
+    "slug": "moneroplace",
+    "category": "Businesses \u203a Marketplaces",
+    "profileUrl": "https://monerica.com/site/moneroplace",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-13T20:48:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "proxy.monster",
+    "slug": "proxy-monster",
+    "category": "VPNs & Proxies \u203a Proxies",
+    "profileUrl": "https://monerica.com/site/proxy-monster",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-13T20:48:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "RimeProxies",
+    "slug": "rimeproxies",
+    "category": "VPNs & Proxies \u203a Proxies",
+    "profileUrl": "https://monerica.com/site/rimeproxies",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-13T03:48:32Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1938,65 +1998,5 @@
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/kvantis",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-27T00:54:30Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Zornado",
-    "slug": "zornado",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/zornado",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-26T18:45:38Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Dotberry",
-    "slug": "dotberry",
-    "category": "Web Hosting \u203a Domains & DNS",
-    "profileUrl": "https://monerica.com/site/dotberry",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-26T18:45:38Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "KuCoin",
-    "slug": "kucoin",
-    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-    "profileUrl": "https://monerica.com/site/kucoin",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-26T12:59:34Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "CloudSat",
-    "slug": "cloudsat",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/cloudsat",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-26T12:59:34Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "NordSwap",
-    "slug": "nordswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/nordswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-26T06:58:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "666.exchange",
-    "slug": "666-exchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/666-exchange",
-    "detail": "Status changed: Questionable \u2192 Verified"
   }
 ]
