@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-12T04:22:03Z",
-  "total": 1472,
-  "verified": 290,
-  "admitted": 1033,
+  "generated": "2026-12-13T02:52:06Z",
+  "total": 1477,
+  "verified": 291,
+  "admitted": 1036,
   "questionable": 89,
-  "scam": 60,
-  "no_kyc": 392,
-  "tor_enabled": 151,
+  "scam": 61,
+  "no_kyc": 394,
+  "tor_enabled": 150,
   "active_warnings": [
+    {
+      "name": "0x01",
+      "slug": "0x01",
+      "profileUrl": "https://monerica.com/site/0x01",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-12"
+    },
     {
       "name": "ByFiswap",
       "slug": "byfiswap",
@@ -496,16 +506,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-06"
-    },
-    {
-      "name": "Exodia",
-      "slug": "exodia",
-      "profileUrl": "https://monerica.com/site/exodia",
-      "category": "Web Hosting \u203a Cloud Resellers",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-06"
     }
   ]

@@ -1,5 +1,95 @@
 [
   {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "0x01",
+    "slug": "0x01",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/0x01",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "0x01",
+    "slug": "0x01",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/0x01",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "BuyAgedRedditAccounts",
+    "slug": "buyagedredditaccounts",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/buyagedredditaccounts",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "FreeWave VPN",
+    "slug": "freewave-vpn",
+    "category": "VPNs & Proxies \u203a Jurisdiction Not Disclosed",
+    "profileUrl": "https://monerica.com/site/freewave-vpn",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "PHPDEFENDER",
+    "slug": "phpdefender",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/phpdefender",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SimpleX Names",
+    "slug": "simplex-names",
+    "category": "Web Hosting \u203a Domains & DNS",
+    "profileUrl": "https://monerica.com/site/simplex-names",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Solar Swap",
+    "slug": "solar-swap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/solar-swap",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "Solar Swap",
+    "slug": "solar-swap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/solar-swap",
+    "detail": "KYC policy changed: Varies By Provider \u2192 Rare KYC"
+  },
+  {
+    "timestamp": "2026-12-13T03:48:32Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "TLFHost",
+    "slug": "tlfhost",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/tlfhost",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-12T09:06:32Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1908,95 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/666-exchange",
     "detail": "Status changed: Questionable \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-26T06:58:02Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Anubiz Host",
-    "slug": "anubiz-host",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/anubiz-host",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-26T06:58:02Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "GhostBuy",
-    "slug": "ghostbuy",
-    "category": "Businesses \u203a Proxy Shopping",
-    "profileUrl": "https://monerica.com/site/ghostbuy",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-26T06:58:02Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Spammail.org",
-    "slug": "spammail-org",
-    "category": "Businesses \u203a Email Providers/ Forwarders",
-    "profileUrl": "https://monerica.com/site/spammail-org",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-26T00:50:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "DediJet",
-    "slug": "dedijet",
-    "category": "Web Hosting \u203a Dedicated Servers",
-    "profileUrl": "https://monerica.com/site/dedijet",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-26T00:50:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "LowCostServ",
-    "slug": "lowcostserv",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/lowcostserv",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-25T18:40:41Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Black Cat VPN",
-    "slug": "black-cat-vpn",
-    "category": "VPNs & Proxies \u203a Jurisdiction Not Disclosed",
-    "profileUrl": "https://monerica.com/site/black-cat-vpn",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-25T18:40:41Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "WaldenPay",
-    "slug": "waldenpay",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/waldenpay",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-11-25T06:59:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "GhostSMS",
-    "slug": "ghostsms",
-    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-    "profileUrl": "https://monerica.com/site/ghostsms",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-25T00:51:00Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "666.exchange",
-    "slug": "666-exchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/666-exchange",
-    "detail": "Status changed: Admitted \u2192 Questionable"
   }
 ]

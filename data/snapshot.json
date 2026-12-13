@@ -37,17 +37,11 @@
     "name": "0x01",
     "slug": "0x01",
     "profileUrl": "https://monerica.com/site/0x01",
-    "website": "https://0x01.co/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://ooooxxxxlxxx2w22x3id5wblceajsynrufk3oz5luhqziu6ngir32uyd.onion/"
-      }
-    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Float",
@@ -64,7 +58,7 @@
     "founded": "2026-11-27",
     "description": "Instant crypto swaps with full privacy and clean coins.",
     "added": "2026-11-29",
-    "updated": "2026-12-06"
+    "updated": "2026-12-12"
   },
   "0xesim": {
     "name": "0xEsim",
@@ -1278,7 +1272,7 @@
       "reviews": 2
     },
     "added": "2026-04-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-12"
   },
   "anonroute-private-swap": {
     "name": "AnonRoute Private Swap",
@@ -3740,6 +3734,26 @@
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
     "updated": "2026-12-11"
+  },
+  "buyagedredditaccounts": {
+    "name": "BuyAgedRedditAccounts",
+    "slug": "buyagedredditaccounts",
+    "profileUrl": "https://monerica.com/site/buyagedredditaccounts",
+    "website": "https://buyagedredditaccounts.com/",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "founded": "2026-12-11",
+    "description": "Marketplace for aged Reddit accounts with post and comment karma, 1-10+ years old, delivered by email with credentials and recovery email, plus bulk offers and blank accounts.",
+    "added": "2026-12-12",
+    "updated": "2026-12-13"
   },
   "buynumber": {
     "name": "BuyNumber",
@@ -8804,6 +8818,25 @@
     "description": "Free open-source proxy and VPN service helping users in heavily censored regions reach the open internet, run by a US 501(c)(3) nonprofit.",
     "added": "2026-11-08",
     "updated": "2026-12-06"
+  },
+  "freewave-vpn": {
+    "name": "FreeWave VPN",
+    "slug": "freewave-vpn",
+    "profileUrl": "https://monerica.com/site/freewave-vpn",
+    "website": "https://freewavevpn.com",
+    "category": "VPNs & Proxies",
+    "subcategory": "Jurisdiction Not Disclosed",
+    "categoryUrl": "https://monerica.com/vpns/jurisdiction-not-disclosed",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
+    "founded": "2026-05-08",
+    "description": "VPN with WireGuard, AmneziaWG and VLESS/Reality protocols for bypassing deep packet inspection, set up on the website or in a Telegram bot, with a 3-day free trial.",
+    "added": "2026-12-12",
+    "updated": "2026-12-12"
   },
   "freiexchange": {
     "name": "FreiExchange",
@@ -19493,6 +19526,20 @@
     "added": "2026-11-06",
     "updated": "2026-12-06"
   },
+  "phpdefender": {
+    "name": "PHPDEFENDER",
+    "slug": "phpdefender",
+    "profileUrl": "https://monerica.com/site/phpdefender",
+    "website": "https://phpdefend.com",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "founded": "2018-12-03",
+    "description": "PHP source code encoder and licensing tool with loader-based and loaderless protection for PHP 5, 7 and 8, on Windows, Linux and macOS.",
+    "added": "2026-12-12",
+    "updated": "2026-12-12"
+  },
   "phreeli": {
     "name": "Phreeli",
     "slug": "phreeli",
@@ -20966,6 +21013,10 @@
       {
         "label": "Tor",
         "url": "http://r4focoma7gu2zdwwcjjad47ysxt634lg73sxmdbkdozanwqslho5ohyd.onion/"
+      },
+      {
+        "label": "I2P",
+        "url": "http://r4fo.i2p"
       }
     ],
     "category": "Non-Profits",
@@ -20973,12 +21024,20 @@
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
-    "javascript": "None",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
     "country": "NL",
     "founded": "2023-11-04",
-    "description": "Free, donation-funded private frontends such as Redlib and LibreMDB, self-hosted by r4fo, that proxy requests and strip ads and trackers. The server keeps no logs.",
+    "description": "Free private frontends such as Redlib and LibreMDB, self-hosted, that proxy requests and strip ads and trackers. The server keeps no logs.",
     "added": "2026-08-28",
-    "updated": "2026-12-06"
+    "updated": "2026-12-12"
   },
   "rabbitdns": {
     "name": "RabbitDNS",
@@ -23133,6 +23192,20 @@
     "added": "2025-09-06",
     "updated": "2026-12-06"
   },
+  "simplex-names": {
+    "name": "SimpleX Names",
+    "slug": "simplex-names",
+    "profileUrl": "https://monerica.com/site/simplex-names",
+    "website": "https://simplex.domains",
+    "category": "Web Hosting",
+    "subcategory": "Domains & DNS",
+    "categoryUrl": "https://monerica.com/web-hosting/domains",
+    "status": "Admitted",
+    "founded": "2026-08-24",
+    "description": "SimpleX Chat's official name service. Register a short .simplex name that points to your SimpleX channel and contact address, held by a wallet only you control.",
+    "added": "2026-12-12",
+    "updated": "2026-12-12"
+  },
   "simplified-privacy": {
     "name": "Simplified Privacy",
     "slug": "simplified-privacy",
@@ -23594,8 +23667,8 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Varies By Provider",
+    "status": "Verified",
+    "kycPolicy": "Rare KYC",
     "liquidity": "Third Party",
     "rates": "Float",
     "javascript": "Required",
@@ -23605,9 +23678,9 @@
     ],
     "country": "US",
     "founded": "2026-10-29",
-    "description": "Privacy-first, non-custodial crypto exchange. We never require KYC or freeze your funds. No accounts, just wallet-to-wallet swaps.",
+    "description": "Non-custodial cross-chain crypto swaps with live quotes, every fee shown before sending, wallet-to-wallet payouts, refund addresses and an API for integrators.",
     "added": "2026-10-30",
-    "updated": "2026-12-06"
+    "updated": "2026-12-12"
   },
   "solarhosting": {
     "name": "SolarHosting",
@@ -25990,6 +26063,21 @@
     "description": "No-KYC domain registrar and extension guide comparing 225 extensions with first-year and renewal prices side by side, WHOIS privacy info and 25 languages.",
     "added": "2026-12-10",
     "updated": "2026-12-10"
+  },
+  "tlfhost": {
+    "name": "TLFHost",
+    "slug": "tlfhost",
+    "profileUrl": "https://monerica.com/site/tlfhost",
+    "website": "https://tlfhost.com",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-04-16",
+    "description": "NVMe cloud VPS hosting in the UK, Germany, France and the USA, plus bare-metal dedicated servers across 16 hubs, with full root access and no ID documents on standard orders.",
+    "added": "2026-12-12",
+    "updated": "2026-12-12"
   },
   "tokensfund": {
     "name": "Tokensfund",
