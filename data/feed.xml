@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:48:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:06:12 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] blobd — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/blobd</link>
+      <description>Category: Web Hosting › Storage &amp; Seedboxes | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">blobd-NEW_LISTING-2026-12-14T12:06:12Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Lunomi — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/lunomi</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">lunomi-NEW_LISTING-2026-12-14T12:06:12Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] Bitfares — Status changed: Admitted → Scam</title>
       <link>https://monerica.com/site/bitfares</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/tldcompass</link>
       <description>Category: Web Hosting › Domains &amp; DNS | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">tldcompass-NEW_LISTING-2026-12-10T21:52:55Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] unmuzzled — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/unmuzzled</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">unmuzzled-NEW_LISTING-2026-12-10T21:52:55Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] GhostVPS — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/ghostvps</link>
-      <description>Category: Web Hosting › VPS Hosting | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">ghostvps-REMOVED_LISTING-2026-12-10T21:52:55Z</guid>
     </item>
   </channel>
 </rss>

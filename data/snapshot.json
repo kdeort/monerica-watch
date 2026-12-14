@@ -3190,6 +3190,37 @@
     "added": "2026-10-23",
     "updated": "2026-12-13"
   },
+  "blobd": {
+    "name": "blobd",
+    "slug": "blobd",
+    "profileUrl": "https://monerica.com/site/blobd",
+    "website": "https://blobd.org/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://blobdolxlnrwi3apbqymrime2ktgttrgpwdlgtkmyhf7a62gsnqaklyd.onion"
+      }
+    ],
+    "category": "Web Hosting",
+    "subcategory": "Storage & Seedboxes",
+    "categoryUrl": "https://monerica.com/web-hosting/storage-and-seedboxes",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "None",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "DMCA Ignored",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-12",
+    "description": "zero-knowledge encrypted restic (REST v2) backup storage in the EU with no accounts, email, JS, or IP logs. prepaid from $3/mo ($0.50 trial), append-only mode, and tor.",
+    "added": "2026-12-14",
+    "updated": "2026-12-14"
+  },
   "blockchain-legal": {
     "name": "Blockchain Legal",
     "slug": "blockchain-legal",
@@ -3815,7 +3846,7 @@
       "reviews": 1
     },
     "added": "2026-07-10",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "buyvm": {
     "name": "BuyVM",
@@ -13330,6 +13361,25 @@
     "added": "2026-08-15",
     "updated": "2026-12-13"
   },
+  "lunomi": {
+    "name": "Lunomi",
+    "slug": "lunomi",
+    "profileUrl": "https://monerica.com/site/lunomi",
+    "website": "https://lunomi.io/",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "tags": [
+      "API Available"
+    ],
+    "country": "US",
+    "founded": "2026-10-25",
+    "description": "Uncensored DeepSeek V4.1 Flash API on US GPUs with OpenAI and Anthropic SDK support, a 1M-token context, a browser playground and no prompt or reply logging.",
+    "added": "2026-12-13",
+    "updated": "2026-12-13"
+  },
   "lupibit": {
     "name": "Lupibit",
     "slug": "lupibit",
@@ -18911,7 +18961,7 @@
     "founded": "2026-11-15",
     "description": "Open source, non-custodial P2P desktop app for Bitcoin-to-Monero atomic swaps over Tor, with a built-in seller (ASB). Runs on Linux, macOS and Windows.",
     "added": "2026-12-07",
-    "updated": "2026-12-07"
+    "updated": "2026-12-14"
   },
   "ovd-info": {
     "name": "OVD.info",
@@ -18946,7 +18996,7 @@
     "founded": "2018-12-21",
     "description": "Self-custody mobile wallet for iOS and Android with a Monero watch wallet and QR-based offline signing on an air-gapped phone. Keys stay encrypted on your device.",
     "added": "2026-12-07",
-    "updated": "2026-12-07"
+    "updated": "2026-12-14"
   },
   "ownblock": {
     "name": "OwnBlock",
@@ -21187,7 +21237,7 @@
     "founded": "2026-11-25",
     "description": "Multi-provider AI API gateway with 39 chat, image, video and speech models on one API key, with automatic failover across providers and a local MCP server.",
     "added": "2026-12-06",
-    "updated": "2026-12-07"
+    "updated": "2026-12-13"
   },
   "rdctd-covert-operative-guide": {
     "name": "RDCTD: Covert Operative Guide",
@@ -24857,7 +24907,7 @@
     "founded": "2026-12-06",
     "description": "Non-custodial Telegram bot comparing live swap routes from Trocador and ChangeNOW for XMR, BTC, ETH, LTC, SOL, ZEC, USDT and USDC. Shows provider KYC ratings.",
     "added": "2026-12-06",
-    "updated": "2026-12-06"
+    "updated": "2026-12-13"
   },
   "swapped": {
     "name": "Swapped",

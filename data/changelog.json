@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-14T12:06:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "blobd",
+    "slug": "blobd",
+    "category": "Web Hosting \u203a Storage & Seedboxes",
+    "profileUrl": "https://monerica.com/site/blobd",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-14T12:06:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Lunomi",
+    "slug": "lunomi",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/lunomi",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-13T20:48:35Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1977,26 +1997,6 @@
     "slug": "eqvps",
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/eqvps",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-27T06:59:38Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "DROPS.ST",
-    "slug": "drops-st",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/drops-st",
-    "detail": "KYC policy changed: Not Stated \u2192 Guaranteed No KYC"
-  },
-  {
-    "timestamp": "2026-11-27T06:59:38Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Kvantis",
-    "slug": "kvantis",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/kvantis",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]
