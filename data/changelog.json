@@ -1,5 +1,365 @@
 [
   {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "aaprivacy",
+    "slug": "aaprivacy",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/aaprivacy",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "aloprivacy",
+    "slug": "aloprivacy",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/aloprivacy",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "ByFiswap",
+    "slug": "byfiswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/byfiswap",
+    "detail": "Status changed: Questionable \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "ByFiswap",
+    "slug": "byfiswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/byfiswap",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Currency Australia - CCA",
+    "slug": "currency-australia-cca",
+    "category": "Businesses \u203a Precious Metals",
+    "profileUrl": "https://monerica.com/site/currency-australia-cca",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "GPU Rent Hub",
+    "slug": "gpu-rent-hub",
+    "category": "Web Hosting \u203a GPU Servers",
+    "profileUrl": "https://monerica.com/site/gpu-rent-hub",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "GPU Rent Hub",
+    "slug": "gpu-rent-hub",
+    "category": "Web Hosting \u203a GPU Servers",
+    "profileUrl": "https://monerica.com/site/gpu-rent-hub",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "IronBalkans",
+    "slug": "ironbalkans",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/ironbalkans",
+    "detail": "Status changed: Admitted \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "KernelVPS",
+    "slug": "kernelvps",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/kernelvps",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Legionbox",
+    "slug": "legionbox",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/legionbox",
+    "detail": "Status changed: Admitted \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "LitePay",
+    "slug": "litepay",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/litepay",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MACH Engineering Monero Pool",
+    "slug": "mach-engineering-monero-pool",
+    "category": "Mining \u203a Pools",
+    "profileUrl": "https://monerica.com/site/mach-engineering-monero-pool",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "maskedvps",
+    "slug": "maskedvps",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/maskedvps",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Monostr",
+    "slug": "monostr",
+    "category": "Utilities \u203a Open Source Projects",
+    "profileUrl": "https://monerica.com/site/monostr",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Mukhost",
+    "slug": "mukhost",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/mukhost",
+    "detail": "Status changed: Admitted \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MurmurHost",
+    "slug": "murmurhost",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/murmurhost",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "NixPay",
+    "slug": "nixpay",
+    "category": "Wallets \u203a Web & Browser Wallets",
+    "profileUrl": "https://monerica.com/site/nixpay",
+    "detail": "KYC policy changed: Mandatory KYC \u2192 Guaranteed No KYC"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Nymhost",
+    "slug": "nymhost",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/nymhost",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Nymis",
+    "slug": "nymis",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/nymis",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "OnionVPS",
+    "slug": "onionvps",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/onionvps",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "OrbitSwap",
+    "slug": "orbitswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/orbitswap",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "OrbitSwap",
+    "slug": "orbitswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/orbitswap",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "pvthost",
+    "slug": "pvthost",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/pvthost",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "RowWarden",
+    "slug": "rowwarden",
+    "category": "Businesses \u203a IT Services",
+    "profileUrl": "https://monerica.com/site/rowwarden",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "RowWarden",
+    "slug": "rowwarden",
+    "category": "Businesses \u203a IT Services",
+    "profileUrl": "https://monerica.com/site/rowwarden",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "ShadowEX",
+    "slug": "shadowex",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/shadowex",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "ShadowEX",
+    "slug": "shadowex",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/shadowex",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Shadowswap",
+    "slug": "shadowswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/shadowswap",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "Shadowswap",
+    "slug": "shadowswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/shadowswap",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Swp.gg",
+    "slug": "swp-gg",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/swp-gg",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "Swp.gg",
+    "slug": "swp-gg",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/swp-gg",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "WaldenPay",
+    "slug": "waldenpay",
+    "category": "Cards \u203a Reloadable Cards",
+    "profileUrl": "https://monerica.com/site/waldenpay",
+    "detail": "KYC policy changed: Rare KYC \u2192 Mandatory KYC"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "XMR.Company",
+    "slug": "xmr-company",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/xmr-company",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "XMR.Company",
+    "slug": "xmr-company",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/xmr-company",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Yup",
+    "slug": "yup",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/yup",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-15T13:39:09Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "FixedFloat",
+    "slug": "fixedfloat",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/fixedfloat",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
     "timestamp": "2026-12-14T12:06:12Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1638,365 +1998,5 @@
     "category": "Other Directories \u203a No KYC Services",
     "profileUrl": "https://monerica.com/site/kycnot-me",
     "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "KycNotList",
-    "slug": "kycnotlist",
-    "category": "Other Directories \u203a Exchange Monitors",
-    "profileUrl": "https://monerica.com/site/kycnotlist",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monereo",
-    "slug": "monereo",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/monereo",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Community Index",
-    "slug": "monero-community-index",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/monero-community-index",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Directory",
-    "slug": "monero-directory",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/monero-directory",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Eco system",
-    "slug": "monero-eco-system",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/monero-eco-system",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Friendly",
-    "slug": "monero-friendly",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/monero-friendly",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Tier List",
-    "slug": "monero-tier-list",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/monero-tier-list",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "MoneroDir",
-    "slug": "monerodir",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/monerodir",
-    "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "MoneroIndex.com",
-    "slug": "moneroindex-com",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/moneroindex-com",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Moneroist",
-    "slug": "moneroist",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/moneroist",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "MoneroMaps",
-    "slug": "moneromaps",
-    "category": "Other Directories \u203a Business Directories",
-    "profileUrl": "https://monerica.com/site/moneromaps",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "MoneroShameList.com",
-    "slug": "moneroshamelist-com",
-    "category": "Other Directories \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/moneroshamelist-com",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "NULL_ROUTE Privacy Directory",
-    "slug": "null-route-privacy-directory",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/null-route-privacy-directory",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "OrangeFren",
-    "slug": "orangefren",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/orangefren",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Private Coffee",
-    "slug": "private-coffee",
-    "category": "Other Directories \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/private-coffee",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "SwapRaven",
-    "slug": "swapraven",
-    "category": "Other Directories \u203a Exchange Monitors",
-    "profileUrl": "https://monerica.com/site/swapraven",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "VPS Price Tracker",
-    "slug": "vps-price-tracker",
-    "category": "Other Directories \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/vps-price-tracker",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "XMR Land",
-    "slug": "xmr-land",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/xmr-land",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "XMR List",
-    "slug": "xmr-list",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/xmr-list",
-    "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "xmr.club",
-    "slug": "xmr-club",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/xmr-club",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "XMRHub",
-    "slug": "xmrhub",
-    "category": "Other Directories \u203a Monero Directories",
-    "profileUrl": "https://monerica.com/site/xmrhub",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-11-29T00:41:33Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SwapScout",
-    "slug": "swapscout",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/swapscout",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "CryptoSwap",
-    "slug": "cryptoswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/cryptoswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "FaustSwap",
-    "slug": "faustswap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/faustswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Gaine",
-    "slug": "gaine",
-    "category": "Wallets \u203a Desktop Wallets",
-    "profileUrl": "https://monerica.com/site/gaine",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "LetMail.in",
-    "slug": "letmail-in",
-    "category": "Businesses \u203a Email Providers/ Forwarders",
-    "profileUrl": "https://monerica.com/site/letmail-in",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "NeironVPS",
-    "slug": "neironvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/neironvps",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "NeironVPS",
-    "slug": "neironvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/neironvps",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-11-28T18:34:54Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "FAUST SWAP",
-    "slug": "faust-swap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/faust-swap",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-28T06:54:36Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "SwapRouter",
-    "slug": "swaprouter",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/swaprouter",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-11-28T06:54:36Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "XT.COM",
-    "slug": "xt-com",
-    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-    "profileUrl": "https://monerica.com/site/xt-com",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-28T00:51:05Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Helendor",
-    "slug": "helendor",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/helendor",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-28T00:51:05Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Monero Love",
-    "slug": "monero-love",
-    "category": "Media \u203a News (English)",
-    "profileUrl": "https://monerica.com/site/monero-love",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-27T18:44:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "CloudSat",
-    "slug": "cloudsat",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/cloudsat",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-11-27T18:44:02Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "CloudSat",
-    "slug": "cloudsat",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/cloudsat",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-11-27T18:44:02Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "EQVPS",
-    "slug": "eqvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/eqvps",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]

@@ -1,13 +1,123 @@
 {
-  "generated": "2026-12-14T10:15:22Z",
-  "total": 1483,
-  "verified": 291,
-  "admitted": 1041,
-  "questionable": 89,
-  "scam": 62,
-  "no_kyc": 398,
+  "generated": "2026-12-15T11:37:06Z",
+  "total": 1496,
+  "verified": 290,
+  "admitted": 1045,
+  "questionable": 91,
+  "scam": 70,
+  "no_kyc": 408,
   "tor_enabled": 151,
   "active_warnings": [
+    {
+      "name": "ByFiswap",
+      "slug": "byfiswap",
+      "profileUrl": "https://monerica.com/site/byfiswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Rare KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "GPU Rent Hub",
+      "slug": "gpu-rent-hub",
+      "profileUrl": "https://monerica.com/site/gpu-rent-hub",
+      "category": "Web Hosting \u203a GPU Servers",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "IronBalkans",
+      "slug": "ironbalkans",
+      "profileUrl": "https://monerica.com/site/ironbalkans",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "Legionbox",
+      "slug": "legionbox",
+      "profileUrl": "https://monerica.com/site/legionbox",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "Mukhost",
+      "slug": "mukhost",
+      "profileUrl": "https://monerica.com/site/mukhost",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "OrbitSwap",
+      "slug": "orbitswap",
+      "profileUrl": "https://monerica.com/site/orbitswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Shotgun KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "RowWarden",
+      "slug": "rowwarden",
+      "profileUrl": "https://monerica.com/site/rowwarden",
+      "category": "Businesses \u203a IT Services",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "ShadowEX",
+      "slug": "shadowex",
+      "profileUrl": "https://monerica.com/site/shadowex",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "Shadowswap",
+      "slug": "shadowswap",
+      "profileUrl": "https://monerica.com/site/shadowswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "Swp.gg",
+      "slug": "swp-gg",
+      "profileUrl": "https://monerica.com/site/swp-gg",
+      "category": "Merchant Services \u203a Integrations",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "XMR.Company",
+      "slug": "xmr-company",
+      "profileUrl": "https://monerica.com/site/xmr-company",
+      "category": "Businesses \u203a Digital Goods/ Services",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-14"
+    },
     {
       "name": "0x01",
       "slug": "0x01",
@@ -209,16 +319,6 @@
       "updated": "2026-12-13"
     },
     {
-      "name": "ByFiswap",
-      "slug": "byfiswap",
-      "profileUrl": "https://monerica.com/site/byfiswap",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Rare KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
       "name": "ChangeHero",
       "slug": "changehero",
       "profileUrl": "https://monerica.com/site/changehero",
@@ -406,106 +506,6 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "DoHost",
-      "slug": "dohost",
-      "profileUrl": "https://monerica.com/site/dohost",
-      "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "DotWee",
-      "slug": "dotwee",
-      "profileUrl": "https://monerica.com/site/dotwee",
-      "category": "Web Hosting \u203a Domains & DNS",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Duino-Coin",
-      "slug": "duino-coin",
-      "profileUrl": "https://monerica.com/site/duino-coin",
-      "category": "Businesses \u203a Blockchain Services",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "EagleSwap",
-      "slug": "eagleswap",
-      "profileUrl": "https://monerica.com/site/eagleswap",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "EasyCCV",
-      "slug": "easyccv",
-      "profileUrl": "https://monerica.com/site/easyccv",
-      "category": "Cards \u203a Prepaid Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "El Capo",
-      "slug": "el-capo",
-      "profileUrl": "https://monerica.com/site/el-capo",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Exchange XMR",
-      "slug": "exchange-xmr",
-      "profileUrl": "https://monerica.com/site/exchange-xmr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Exodia",
-      "slug": "exodia",
-      "profileUrl": "https://monerica.com/site/exodia",
-      "category": "Web Hosting \u203a Cloud Resellers",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Expeer",
-      "slug": "expeer",
-      "profileUrl": "https://monerica.com/site/expeer",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Shotgun KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "FMFW.io",
-      "slug": "fmfw-io",
-      "profileUrl": "https://monerica.com/site/fmfw-io",
-      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-13"
     }
   ]
