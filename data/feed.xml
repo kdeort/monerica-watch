@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:19:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:42:27 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] BoltFloat — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/boltfloat</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">boltfloat-NEW_LISTING-2026-12-16T20:42:27Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] BorderVPS — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/bordervps</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/shadowex</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Scam</description>
       <guid isPermaLink="false">shadowex-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] ShadowEX — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/shadowex</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">shadowex-WARNING_ADDED-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

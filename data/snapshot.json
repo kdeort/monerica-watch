@@ -3369,6 +3369,28 @@
     "added": "2025-08-26",
     "updated": "2026-12-13"
   },
+  "boltfloat": {
+    "name": "BoltFloat",
+    "slug": "boltfloat",
+    "profileUrl": "https://monerica.com/site/boltfloat",
+    "website": "https://boltfloat.com",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "rates": "Fixed & Float",
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-15",
+    "description": "Non-custodial instant crypto swap across 156 pairs on Bitcoin, Lightning, Ethereum, Solana, Tron and Litecoin, with fixed and floating rates and wallet-to-wallet settlement.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "bonsai-web-design": {
     "name": "Bonsai Web Design",
     "slug": "bonsai-web-design",
@@ -7003,7 +7025,7 @@
     "description": "Automatic cryptocurrency exchange. Zero KYC, zero registration. No IP collection, no metadata logging.",
     "rating": {
       "average": 4.8,
-      "reviews": 20
+      "reviews": 21
     },
     "added": "2026-04-09",
     "updated": "2026-12-13"
@@ -9283,7 +9305,7 @@
     "founded": "2026-08-25",
     "description": "Instant crypto exchange covering 2000+ coins and trading pairs, with wallet-to-wallet swaps, live rate estimates, fixed and floating rates, and an API for partners.",
     "added": "2026-12-09",
-    "updated": "2026-12-09"
+    "updated": "2026-12-16"
   },
   "ghostbox": {
     "name": "ghostBox",
@@ -13801,7 +13823,7 @@
     "founded": "2015-08-13",
     "description": "VPS, dedicated servers, cPanel web hosting and colocation in European and South African data centers, with unmetered bandwidth up to 10 Gbps and instant setup.",
     "added": "2026-12-09",
-    "updated": "2026-12-09"
+    "updated": "2026-12-16"
   },
   "mc-xyz": {
     "name": "MC.XYZ",

@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-16T20:42:27Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "BoltFloat",
+    "slug": "boltfloat",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/boltfloat",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-16T08:19:35Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1988,15 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/syntheticswap",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "0kyc",
-    "slug": "0kyc",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/0kyc",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]
