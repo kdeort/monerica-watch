@@ -1335,7 +1335,7 @@
     "founded": "2026-12-07",
     "description": "Swap Monero without handing over your identity. Compare routes from independent providers, choose the rate and privacy level you want, and send funds directly to the provider.",
     "added": "2026-12-09",
-    "updated": "2026-12-09"
+    "updated": "2026-12-16"
   },
   "anonymd": {
     "name": "AnonyMD",
@@ -1573,32 +1573,6 @@
     "founded": "2010-03-16",
     "description": "Minimal Arch Linux based live ISO with sensible defaults, running the MangoWM Wayland window manager. Free download with a guide and FAQ.",
     "added": "2026-09-10",
-    "updated": "2026-12-13"
-  },
-  "archon-systems": {
-    "name": "Archon Systems",
-    "slug": "archon-systems",
-    "profileUrl": "https://monerica.com/site/archon-systems",
-    "website": "https://archon.systems",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://archonsysige7mafbodrkmc2wcj7dqpc7uqmroo3pjlhnlqye5h4xjyd.onion"
-      }
-    ],
-    "category": "Businesses",
-    "subcategory": "IT Services",
-    "categoryUrl": "https://monerica.com/businesses/it-services",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "None",
-    "tags": [
-      "Email Not Required",
-      "Owns Physical Servers"
-    ],
-    "founded": "2025-12-04",
-    "description": "We build custom software, self-hosted systems and crypto payment tools. Tell us what you need to run, protect and keep under your control.",
-    "added": "2026-10-16",
     "updated": "2026-12-13"
   },
   "arnoldnakamura": {
@@ -3440,6 +3414,21 @@
     "added": "2025-09-18",
     "updated": "2026-12-13"
   },
+  "bordervps": {
+    "name": "BorderVPS",
+    "slug": "bordervps",
+    "profileUrl": "https://monerica.com/site/bordervps",
+    "website": "https://bordervps.com/en/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-13",
+    "description": "Linux virtual servers with a choice of regions, operating system images and billing periods. Account setup requires an email address.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "breaking-monero": {
     "name": "Breaking Monero",
     "slug": "breaking-monero",
@@ -3879,7 +3868,7 @@
     "description": "Real carrier UK +44 eSIM number for SMS and calls, not VoIP or rented, plus travel data eSIMs for 190+ countries and a private VPN. Tor mirror available.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-07-10",
     "updated": "2026-12-14"
@@ -4343,21 +4332,6 @@
     "founded": "2021-12-27",
     "description": "Cat sanctuary and co-working space in Nha Trang, Vietnam, caring for rescued cats and funded by patrons and donors. No longer a cat cafe.",
     "added": "2025-07-29",
-    "updated": "2026-12-13"
-  },
-  "catbox": {
-    "name": "Catbox",
-    "slug": "catbox",
-    "profileUrl": "https://monerica.com/site/catbox",
-    "website": "https://catbox.moe",
-    "category": "Non-Profits",
-    "subcategory": "Technologies",
-    "categoryUrl": "https://monerica.com/non-profits/technologies",
-    "status": "Verified",
-    "javascript": "Required",
-    "founded": "2015-04-06",
-    "description": "Catbox is a free, user-funded file hosting service for uploads up to 200 MB, with Litterbox for temporary files.",
-    "added": "2025-05-20",
     "updated": "2026-12-13"
   },
   "cavemanswap": {
@@ -7359,6 +7333,22 @@
     "added": "2026-11-26",
     "updated": "2026-12-13"
   },
+  "dotferry": {
+    "name": "DotFerry",
+    "slug": "dotferry",
+    "profileUrl": "https://monerica.com/site/dotferry",
+    "website": "https://dotferry.com/",
+    "category": "Web Hosting",
+    "subcategory": "Domains & DNS",
+    "categoryUrl": "https://monerica.com/web-hosting/domains",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-08",
+    "description": "Transfer a domain to a new provider while keeping its existing nameservers. Transfer rates are listed by extension.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "dotwee": {
     "name": "DotWee",
     "slug": "dotwee",
@@ -7699,9 +7689,9 @@
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Verified",
     "founded": "2025-07-02",
-    "description": "Open-source desktop Monero (XMR) wallet for Linux, macOS and Windows with peer-to-peer Bitcoin-to-Monero atomic swaps and built-in Tor. Formerly UnstoppableSwap.",
+    "description": "Open-source desktop and browser Monero (XMR) wallet for Linux, macOS and Windows with peer-to-peer Bitcoin-to-Monero atomic swaps and built-in Tor. Formerly UnstoppableSwap.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-15"
   },
   "el-capo": {
     "name": "El Capo",
@@ -7957,12 +7947,6 @@
     "slug": "etz-swap",
     "profileUrl": "https://monerica.com/site/etz-swap",
     "website": "https://etz-swap.com",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://ntrzt52ib6b7vwzmo4scfpcdjr54uaxobnrpsifb5i4y64rphylqe6ad.onion"
-      }
-    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -7985,7 +7969,7 @@
       "reviews": 3
     },
     "added": "2025-09-14",
-    "updated": "2026-12-13"
+    "updated": "2026-12-15"
   },
   "eunobit": {
     "name": "Eunobit",
@@ -8615,6 +8599,22 @@
     "added": "2026-11-20",
     "updated": "2026-12-13"
   },
+  "forgekvm": {
+    "name": "ForgeKVM",
+    "slug": "forgekvm",
+    "profileUrl": "https://monerica.com/site/forgekvm",
+    "website": "https://forgekvm.com/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-14",
+    "description": "Offshore KVM VPS with NVMe storage and root SSH in the Netherlands, Romania and Moldova, built within an hour, with DMCA notices not acted on and a 12-month term.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "forgeswap": {
     "name": "ForgeSwap",
     "slug": "forgeswap",
@@ -9090,9 +9090,9 @@
     "javascript": "Optional",
     "country": "CH",
     "founded": "2007-06-27",
-    "description": "Lightweight Linux desktop wallet in a single GTK 3 window, built in C over monero-wallet-cli and Electrum. Uses a remote node, no blockchain download, optional Bitcoin.",
+    "description": "Lightweight Linux desktop wallet in a single GTK 3 window, built in C over monero-wallet-rpc and Electrum. Uses a remote node, no blockchain download, optional Bitcoin.",
     "added": "2026-11-28",
-    "updated": "2026-12-13"
+    "updated": "2026-12-16"
   },
   "game-room-supplier": {
     "name": "Game Room Supplier",
@@ -11455,10 +11455,16 @@
     "slug": "ironbalkans",
     "profileUrl": "https://monerica.com/site/ironbalkans",
     "website": "https://ironbalkans.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://ironbalkxegt53bfwfyi6oucfyzjidpsxihtyig5nh6vyjjdy4bkpaqd.onion/"
+      }
+    ],
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Questionable",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "tags": [
@@ -11468,13 +11474,13 @@
     ],
     "country": "RO",
     "founded": "2026-09-01",
-    "description": "No-KYC KVM VPS hosting in Romania with dedicated vCPU and RAM, SSD storage, full root access, DDoS filtering and a random account ID with recovery key at signup.",
+    "description": "No-KYC KVM VPS hosting in Romania with dedicated vCPU and RAM, SSD storage, full root access and DDoS filtering, with a random account ID and recovery key at signup.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2026-11-11",
-    "updated": "2026-12-14"
+    "updated": "2026-12-16"
   },
   "ironswaps": {
     "name": "IronSwaps",
@@ -12286,7 +12292,7 @@
     "founded": "2026-10-05",
     "description": "Instant crypto swap service covering 1500+ coins and trading pairs, wallet to wallet with no account. Live rate estimates and optional refund address before you confirm.",
     "added": "2026-12-09",
-    "updated": "2026-12-09"
+    "updated": "2026-12-16"
   },
   "kryptex": {
     "name": "Kryptex",
@@ -12452,6 +12458,40 @@
     "description": "It is a collection of programs that simplify commercial and industrial electrical computations. Each tool is respectively compliant with IEEE, IEC, NEC, and NEMA standards.",
     "added": "2026-08-26",
     "updated": "2026-12-13"
+  },
+  "kyc-fail": {
+    "name": "KYC.fail",
+    "slug": "kyc-fail",
+    "profileUrl": "https://monerica.com/site/kyc-fail",
+    "website": "https://kyc.fail/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "https://kycfailr44bx7xqneslcjfqobik4xytjqcgxodfvc3evt22mwzw4kaid.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "rates": "Fixed & Float",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Letter of Guarantee"
+    ],
+    "country": "SC",
+    "founded": "2026-08-14",
+    "description": "No-KYC crypto swap aggregator comparing live rates from 16 providers, with a $10,000 cover reserve, human support chat and Tor access. Works without JavaScript.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
   },
   "kyc-rip": {
     "name": "KYC.RIP",
@@ -14723,22 +14763,6 @@
     "added": "2026-05-05",
     "updated": "2026-12-13"
   },
-  "monero-devices": {
-    "name": "Monero Devices",
-    "slug": "monero-devices",
-    "profileUrl": "https://monerica.com/site/monero-devices",
-    "website": "https://shop.monerodevices.com",
-    "category": "Businesses",
-    "subcategory": "Monero Merchandise & Hardware",
-    "categoryUrl": "https://monerica.com/businesses/monero-merchandise-and-hardware",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "country": "EE",
-    "founded": "2019-01-14",
-    "description": "Online shop of Monero Devices OU selling contactless NFC electronic badges such as the Intervillage and HCPP badges, DIY kits, and hardware design and support hours.",
-    "added": "2022-06-22",
-    "updated": "2026-12-13"
-  },
   "monero-discourse-subscriptions-plugin": {
     "name": "Monero Discourse Subscriptions Plugin",
     "slug": "monero-discourse-subscriptions-plugin",
@@ -15397,21 +15421,6 @@
     "description": "A community news platform covering Monero development activity, events, security issues, and discussions.",
     "added": "2022-06-22",
     "updated": "2026-12-13"
-  },
-  "monero-observer-lounge": {
-    "name": "Monero Observer Lounge",
-    "slug": "monero-observer-lounge",
-    "profileUrl": "https://monerica.com/site/monero-observer-lounge",
-    "website": "https://lounge.monero.observer/c/",
-    "category": "Communities",
-    "subcategory": "Forums",
-    "categoryUrl": "https://monerica.com/communities/forums",
-    "status": "Admitted",
-    "javascript": "None",
-    "founded": "2021-08-18",
-    "description": "Imageboard-style discussion forum run by Monero Observer for Monero (XMR) topics: wallets, news, P2P trading, community resources and newsletters.",
-    "added": "2025-12-18",
-    "updated": "2026-12-06"
   },
   "monero-one": {
     "name": "Monero One",
@@ -17890,7 +17899,7 @@
     "founded": "2026-08-07",
     "description": "Prepaid data-only travel eSIMs for 240+ destinations with country, regional and global plans. One-off plans with no subscription, delivered by email or a private order key.",
     "added": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-15"
   },
   "nonease": {
     "name": "Nonease",
@@ -18863,7 +18872,7 @@
     "founded": "2026-11-25",
     "description": "OpenAI-compatible and Anthropic API gateway for GPT and Claude models with one key. Pay-as-you-go usage billing, invite-only registration and no stored prompts or responses.",
     "added": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-15"
   },
   "opennim": {
     "name": "OpenIM",
@@ -19374,7 +19383,7 @@
     "description": "Privacy-focused hosting with servers in Finland and Switzerland. Shared, WordPress, VPS, and dedicated servers, plus domains. Email-only signup, no KYC.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-07-08",
     "updated": "2026-12-13"
@@ -19528,6 +19537,21 @@
     "description": "Operator-run exchange desk with fixed, pre-locked quotes. Crypto-to-crypto swaps and fiat-to-crypto buys by bank transfer or wire in EUR, USD, GBP, CNY, HKD, SGD or AED.",
     "added": "2026-11-23",
     "updated": "2026-12-13"
+  },
+  "paygate-to": {
+    "name": "PayGate.to",
+    "slug": "paygate-to",
+    "profileUrl": "https://monerica.com/site/paygate-to",
+    "website": "https://paygate.to/",
+    "category": "Merchant Services",
+    "subcategory": "Integrations",
+    "categoryUrl": "https://monerica.com/merchant-services/integrations",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2024-11-01",
+    "description": "Payment gateway and crypto processor for WooCommerce and WHMCS stores, with hosted checkout, payouts straight to the merchant's own wallet and API documentation.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
   },
   "paykassa": {
     "name": "PayKassa",
@@ -19929,7 +19953,7 @@
     "founded": "2026-12-07",
     "description": "Geo-grid Google Maps rank tracker that shows where a business ranks from every point on a map and which competitors beat it. Prepaid points never expire, API included.",
     "added": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-15"
   },
   "pinode-xmr": {
     "name": "PiNode XMR",
@@ -21274,6 +21298,22 @@
     "added": "2022-06-22",
     "updated": "2026-12-13"
   },
+  "quiettld": {
+    "name": "QuietTLD",
+    "slug": "quiettld",
+    "profileUrl": "https://monerica.com/site/quiettld",
+    "website": "https://quiettld.com/",
+    "category": "Web Hosting",
+    "subcategory": "Domains & DNS",
+    "categoryUrl": "https://monerica.com/web-hosting/domains",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "PA",
+    "founded": "2026-12-08",
+    "description": "Private domain registration with WHOIS privacy included, domain search, price comparison across extensions and domain management from one account.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "quiverflow-crm": {
     "name": "Quiverflow CRM",
     "slug": "quiverflow-crm",
@@ -22450,7 +22490,7 @@
     "founded": "2026-07-11",
     "description": "Daily SEC EDGAR and US IPO data: 6 CSV datasets covering pre-IPO companies, venture fund holdings and IPO lock-up dates, plus a REST API and hosted MCP server.",
     "added": "2026-12-09",
-    "updated": "2026-12-09"
+    "updated": "2026-12-16"
   },
   "selhorst-services-inc-cpa": {
     "name": "Selhorst Services Inc. - CPA",
@@ -25017,9 +25057,25 @@
       "API Available"
     ],
     "founded": "2026-11-06",
-    "description": "Private crypto swaps at live order-book rates with no account and no KYC. Pick any pair, get a guaranteed minimum or refund, and track swaps by ID. Tor mirror available.",
+    "description": "Instant crypto swap service across 33 coins and networks at live order-book rates, with guaranteed minimum or refund, live tracking by swap ID and a Tor mirror.",
     "added": "2026-11-10",
-    "updated": "2026-12-13"
+    "updated": "2026-12-15"
+  },
+  "swapking": {
+    "name": "SwapKing",
+    "slug": "swapking",
+    "profileUrl": "https://monerica.com/site/swapking",
+    "website": "https://swapking.io/",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "rates": "Fixed & Float",
+    "founded": "2025-04-04",
+    "description": "Non-custodial instant crypto swap service for 1000+ coins across 70+ blockchains, with floating and fixed rates, wallet-to-wallet transfers and an affiliate program and API.",
+    "added": "2026-12-15",
+    "updated": "2026-12-15"
   },
   "swaplume": {
     "name": "Swaplume",
@@ -27399,19 +27455,18 @@
     "subcategory": "Reloadable Cards",
     "categoryUrl": "https://monerica.com/cards/reloadable-cards",
     "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "tags": [
       "API Available"
     ],
     "founded": "2026-02-01",
-    "description": "It helps you turn crypto into spendable virtual cards for online payments, subscriptions, travel bookings, SaaS tools, and global checkout. No Waiting, No KYC",
+    "description": "Reloadable virtual Visa cards for online payments, up to $5,000 per payment with no daily or monthly limit, plus prepaid travel eSIM data plans for 201 countries.",
     "rating": {
       "average": 3.7,
       "reviews": 3
     },
     "added": "2026-06-06",
-    "updated": "2026-12-13"
+    "updated": "2026-12-16"
   },
   "veritasproxy": {
     "name": "VeritasProxy",
@@ -29679,7 +29734,7 @@
     "name": "YiFi",
     "slug": "yifi",
     "profileUrl": "https://monerica.com/site/yifi",
-    "website": "https://yifi.io/",
+    "website": "https://yifi.io/?utm_source=monerica",
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
@@ -29709,7 +29764,7 @@
       "reviews": 1
     },
     "added": "2026-03-26",
-    "updated": "2026-12-13"
+    "updated": "2026-12-15"
   },
   "yourcryptopal": {
     "name": "Yourcryptopal",

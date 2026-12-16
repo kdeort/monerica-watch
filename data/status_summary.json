@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-15T11:37:06Z",
-  "total": 1496,
+  "generated": "2026-12-16T05:39:42Z",
+  "total": 1499,
   "verified": 290,
-  "admitted": 1045,
-  "questionable": 91,
+  "admitted": 1049,
+  "questionable": 90,
   "scam": 70,
-  "no_kyc": 408,
+  "no_kyc": 413,
   "tor_enabled": 151,
   "active_warnings": [
+    {
+      "name": "VelshoCards",
+      "slug": "velshocards",
+      "profileUrl": "https://monerica.com/site/velshocards",
+      "category": "Cards \u203a Reloadable Cards",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "OpenGateway",
+      "slug": "opengateway",
+      "profileUrl": "https://monerica.com/site/opengateway",
+      "category": "Businesses \u203a AI Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-15"
+    },
     {
       "name": "ByFiswap",
       "slug": "byfiswap",
@@ -26,16 +46,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-14"
-    },
-    {
-      "name": "IronBalkans",
-      "slug": "ironbalkans",
-      "profileUrl": "https://monerica.com/site/ironbalkans",
-      "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-14"
     },
     {
@@ -496,16 +506,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "disapeer",
-      "slug": "disapeer",
-      "profileUrl": "https://monerica.com/site/disapeer",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-13"
     }
   ]

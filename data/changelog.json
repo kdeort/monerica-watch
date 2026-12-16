@@ -1,5 +1,135 @@
 [
   {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "BorderVPS",
+    "slug": "bordervps",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/bordervps",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "DotFerry",
+    "slug": "dotferry",
+    "category": "Web Hosting \u203a Domains & DNS",
+    "profileUrl": "https://monerica.com/site/dotferry",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "ForgeKVM",
+    "slug": "forgekvm",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/forgekvm",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "IronBalkans",
+    "slug": "ironbalkans",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/ironbalkans",
+    "detail": "Status changed: Questionable \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "KYC.fail",
+    "slug": "kyc-fail",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/kyc-fail",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "PayGate.to",
+    "slug": "paygate-to",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/paygate-to",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "QuietTLD",
+    "slug": "quiettld",
+    "category": "Web Hosting \u203a Domains & DNS",
+    "profileUrl": "https://monerica.com/site/quiettld",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapKing",
+    "slug": "swapking",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/swapking",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "VelshoCards",
+    "slug": "velshocards",
+    "category": "Cards \u203a Reloadable Cards",
+    "profileUrl": "https://monerica.com/site/velshocards",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Not Stated"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Archon Systems",
+    "slug": "archon-systems",
+    "category": "Businesses \u203a IT Services",
+    "profileUrl": "https://monerica.com/site/archon-systems",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Catbox",
+    "slug": "catbox",
+    "category": "Non-Profits \u203a Technologies",
+    "profileUrl": "https://monerica.com/site/catbox",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Devices",
+    "slug": "monero-devices",
+    "category": "Businesses \u203a Monero Merchandise & Hardware",
+    "profileUrl": "https://monerica.com/site/monero-devices",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-16T08:19:35Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero Observer Lounge",
+    "slug": "monero-observer-lounge",
+    "category": "Communities \u203a Forums",
+    "profileUrl": "https://monerica.com/site/monero-observer-lounge",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-15T13:39:09Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1868,135 +1998,5 @@
     "category": "Other Directories \u203a No KYC Services",
     "profileUrl": "https://monerica.com/site/0kyc",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Agorist Market",
-    "slug": "agorist-market",
-    "category": "Other Directories \u203a Business Directories",
-    "profileUrl": "https://monerica.com/site/agorist-market",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Antikyc",
-    "slug": "antikyc",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/antikyc",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Antiswap",
-    "slug": "antiswap",
-    "category": "Other Directories \u203a Exchange Monitors",
-    "profileUrl": "https://monerica.com/site/antiswap",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Bank Exit",
-    "slug": "bank-exit",
-    "category": "Other Directories \u203a Business Directories",
-    "profileUrl": "https://monerica.com/site/bank-exit",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Bitcoin VPS",
-    "slug": "bitcoin-vps",
-    "category": "Other Directories \u203a Business Directories",
-    "profileUrl": "https://monerica.com/site/bitcoin-vps",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "BitList",
-    "slug": "bitlist",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/bitlist",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Buy UK eSIM",
-    "slug": "buy-uk-esim",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/buy-uk-esim",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Cryptwerk",
-    "slug": "cryptwerk",
-    "category": "Other Directories \u203a Business Directories",
-    "profileUrl": "https://monerica.com/site/cryptwerk",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Donate Monero",
-    "slug": "donate-monero",
-    "category": "Other Directories \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/donate-monero",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Heroes of Hyperinflation",
-    "slug": "heroes-of-hyperinflation",
-    "category": "Other Directories \u203a Business Directories",
-    "profileUrl": "https://monerica.com/site/heroes-of-hyperinflation",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "IsItKYC",
-    "slug": "isitkyc",
-    "category": "Other Directories \u203a Exchange Monitors",
-    "profileUrl": "https://monerica.com/site/isitkyc",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "KYCnone",
-    "slug": "kycnone",
-    "category": "Other Directories \u203a Exchange Monitors",
-    "profileUrl": "https://monerica.com/site/kycnone",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "KYCnot.me",
-    "slug": "kycnot-me",
-    "category": "Other Directories \u203a No KYC Services",
-    "profileUrl": "https://monerica.com/site/kycnot-me",
-    "detail": "Removed from directory (was Verified)"
   }
 ]
