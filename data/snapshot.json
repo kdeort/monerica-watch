@@ -1640,7 +1640,7 @@
     "founded": "2024-06-13",
     "description": "Open-source, self-custodial Bitcoin wallet app forked from Samourai Wallet, created after the Samourai founders were charged and the project's servers were seized.",
     "added": "2025-03-04",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "askmonero": {
     "name": "AskMonero",
@@ -2190,7 +2190,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Float",
@@ -2200,9 +2200,9 @@
       "Email Not Required"
     ],
     "founded": "2026-11-05",
-    "description": "No-account swaps between Monero, Bitcoin, Ethereum and Solana, plus a 1:1 XMR to XMR2 bridge on Hyperliquid with a standing USDC bid and live reserve proofs.",
+    "description": "No-account swaps between Monero, Bitcoin, Ethereum, USDC, USDT, DAI and Solana, plus a 1:1 XMR to XMR2 bridge on Hyperliquid with a standing USDC bid and live reserve proofs.",
     "added": "2026-11-15",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "berggold": {
     "name": "Berggold",
@@ -2658,9 +2658,9 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Verified",
-    "kycPolicy": "Shotgun KYC",
+    "kycPolicy": "Rare KYC",
     "liquidity": "Own",
-    "rates": "Float",
+    "rates": "Fixed & Float",
     "restrictions": {
       "countriesNotServed": [
         "CU",
@@ -2673,17 +2673,18 @@
       "Account Not Required",
       "Affiliate Program",
       "API Available",
-      "Email Not Required"
+      "Email Not Required",
+      "Letter of Guarantee"
     ],
     "country": "PA",
     "founded": "2018-03-21",
-    "description": "Buy and sell Bitcoin (BTC), Ether (ETH), Tether (USDT) and many other cryptocurrencies and digital assets. Within minutes. No sign-up required.",
+    "description": "Instant crypto swap aggregator-style exchange for Bitcoin, Ether, USDT and other assets sent straight to your wallet, with fixed and floating rates, staking and an API.",
     "rating": {
       "average": 4,
       "reviews": 1
     },
     "added": "2024-01-12",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "bitcoinwiki-monero": {
     "name": "Bitcoinwiki - Monero",
@@ -3376,18 +3377,18 @@
     "name": "Blynex",
     "slug": "blynex",
     "profileUrl": "https://monerica.com/site/blynex",
-    "website": "https://blynex.com",
     "category": "Exchanges",
     "subcategory": "Centralized Exchanges (Account Required)",
     "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "liquidity": "Own",
     "javascript": "Required",
     "country": "AM",
     "founded": "2024-08-10",
     "description": "Centralized crypto exchange offering spot and futures trading, plus stock, forex and commodities markets, crypto loans and staking, with a Monero XMR/USDT pair.",
     "added": "2025-08-26",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "boltfloat": {
     "name": "BoltFloat",
@@ -3823,6 +3824,7 @@
     "subcategory": "Pornography & Adult Products",
     "categoryUrl": "https://monerica.com/businesses/pornography-and-adult-products",
     "status": "Verified",
+    "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "restrictions": {
       "other": "18+"
@@ -3831,7 +3833,7 @@
     "founded": "2022-03-17",
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "buyagedredditaccounts": {
     "name": "BuyAgedRedditAccounts",
@@ -8922,9 +8924,9 @@
       "vpn": "Allowed"
     },
     "founded": "2026-05-08",
-    "description": "VPN with WireGuard, AmneziaWG and VLESS/Reality protocols for bypassing deep packet inspection, set up on the website or in a Telegram bot, with a 3-day free trial.",
+    "description": "VPN with WireGuard, AmneziaWG, VLESS and Shadowsocks configs delivered in a Telegram bot, with QR codes, DPI-resistant protocols and a free 3-day trial.",
     "added": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-17"
   },
   "freiexchange": {
     "name": "FreiExchange",
@@ -9157,7 +9159,7 @@
     "founded": "2025-08-27",
     "description": "Arcade machines, pinball, pool tables, air hockey, shuffleboards, golf simulators and sports game equipment, with free shipping on many products and international delivery.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "gamegram-com": {
     "name": "Gamegram.com",
@@ -10651,7 +10653,7 @@
     "founded": "2026-12-10",
     "description": "Gift cards from 465+ brands including Amazon, Steam, Apple, Netflix and Uber Eats in 39 countries, with delivery on a private order page and optional email.",
     "added": "2026-12-10",
-    "updated": "2026-12-11"
+    "updated": "2026-12-17"
   },
   "honest-people": {
     "name": "Honest People",
@@ -16694,6 +16696,26 @@
     "added": "2026-06-03",
     "updated": "2026-12-13"
   },
+  "monerotalks": {
+    "name": "MoneroTalks",
+    "slug": "monerotalks",
+    "profileUrl": "https://monerica.com/site/monerotalks",
+    "website": "https://monerotalks.org/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://vqpjggq4qlapatmoppm5lffrswh7fegmsj6ws6f55rep7ni62yvucwad.onion/"
+      }
+    ],
+    "category": "Communities",
+    "subcategory": "Forums",
+    "categoryUrl": "https://monerica.com/communities/forums",
+    "status": "Admitted",
+    "founded": "2026-08-28",
+    "description": "Independent privacy-first forum and live feed on Monero and financial privacy, with group chat, a Tor mirror, optional PGP and no ads, trackers or IP logs.",
+    "added": "2026-12-17",
+    "updated": "2026-12-17"
+  },
   "monerotopia": {
     "name": "MoneroTopia",
     "slug": "monerotopia",
@@ -18172,7 +18194,7 @@
     "founded": "2021-05-18",
     "description": "NOW Wallet by ChangeNOW is a non-custodial mobile and desktop crypto wallet to store, buy, swap and stake Monero (XMR), Bitcoin and 1500+ tokens on 70+ blockchains.",
     "added": "2023-06-27",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "nownodes": {
     "name": "NOWNodes",
@@ -21831,7 +21853,7 @@
     "founded": "2026-09-18",
     "description": "Account-free crypto exchange for USDT, USDC, BTC, ETH, XMR, ZEC, SOL and TRX, with fee-inclusive quoted rates, a 30-minute locked rate and cash payout in Moscow.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "regxa": {
     "name": "Regxa",
@@ -26729,6 +26751,29 @@
     "added": "2025-08-28",
     "updated": "2026-12-13"
   },
+  "tradeguard": {
+    "name": "TradeGuard",
+    "slug": "tradeguard",
+    "profileUrl": "https://monerica.com/site/tradeguard",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Fixed",
+    "javascript": "None",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Owns Physical Servers"
+    ],
+    "founded": "2026-08-05",
+    "description": "Private XMR Escrow & Anonymous Crypto Swaps Trade with Confidence. Swap with Privacy",
+    "added": "2026-12-17",
+    "updated": "2026-12-17"
+  },
   "tradingview-monero-u-s-dollar": {
     "name": "TradingView - MONERO / U.S. DOLLAR",
     "slug": "tradingview-monero-u-s-dollar",
@@ -27079,7 +27124,7 @@
     "founded": "2026-12-02",
     "description": "Uncensored open-weight AI models via chat or an OpenAI-compatible API, with pay-per-token usage and no subscription.",
     "added": "2026-12-10",
-    "updated": "2026-12-11"
+    "updated": "2026-12-17"
   },
   "unredacted": {
     "name": "Unredacted",
@@ -28992,7 +29037,7 @@
     "founded": "2026-03-12",
     "description": "No-KYC travel eSIMs for 200+ countries, insured LBMA .9999 gold and silver bullion, non-custodial swap routing and a sandboxed privacy AI assistant billed per session.",
     "added": "2026-11-23",
-    "updated": "2026-12-14"
+    "updated": "2026-12-17"
   },
   "xmr-fan": {
     "name": "xmr.fan",
@@ -29091,7 +29136,7 @@
     "founded": "2024-05-24",
     "description": "OpenAlias service, convert long wallet addresses to human readable format. Try monerochan@xmr.ist in your wallet.",
     "added": "2024-05-25",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "xmr-mx": {
     "name": "XMR.MX",

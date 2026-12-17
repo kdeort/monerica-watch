@@ -4,7 +4,49 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:15:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:43:47 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] Beluga — Status changed: Admitted → Questionable</title>
+      <link>https://monerica.com/site/beluga</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Questionable</description>
+      <guid isPermaLink="false">beluga-STATUS_CHANGE-2026-12-17T21:43:47Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] BitcoinVN — KYC policy changed: Shotgun KYC → Rare KYC</title>
+      <link>https://monerica.com/site/bitcoinvn</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Shotgun KYC → Rare KYC</description>
+      <guid isPermaLink="false">bitcoinvn-KYC_CHANGE-2026-12-17T21:43:47Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Blynex — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/blynex</link>
+      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">blynex-STATUS_CHANGE-2026-12-17T21:43:47Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] Blynex — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/blynex</link>
+      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">blynex-WARNING_ADDED-2026-12-17T21:43:47Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] Buttglass — KYC policy changed: Not Stated → Guaranteed No KYC</title>
+      <link>https://monerica.com/site/buttglass</link>
+      <description>Category: Businesses › Pornography &amp; Adult Products | KYC policy changed: Not Stated → Guaranteed No KYC</description>
+      <guid isPermaLink="false">buttglass-KYC_CHANGE-2026-12-17T21:43:47Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] MoneroTalks — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/monerotalks</link>
+      <description>Category: Communities › Forums | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">monerotalks-NEW_LISTING-2026-12-17T21:43:47Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] TradeGuard — Added to directory (Status: Scam, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/tradeguard</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Scam, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">tradeguard-NEW_LISTING-2026-12-17T21:43:47Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Biscuit Wallet — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/biscuit-wallet</link>
@@ -202,48 +244,6 @@
       <link>https://monerica.com/site/mach-engineering-monero-pool</link>
       <description>Category: Mining › Pools | Added to directory (Status: Admitted, KYC: Not Stated)</description>
       <guid isPermaLink="false">mach-engineering-monero-pool-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] maskedvps — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/maskedvps</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">maskedvps-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Monostr — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/monostr</link>
-      <description>Category: Utilities › Open Source Projects | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">monostr-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Mukhost — Status changed: Admitted → Questionable</title>
-      <link>https://monerica.com/site/mukhost</link>
-      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Questionable</description>
-      <guid isPermaLink="false">mukhost-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MurmurHost — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/murmurhost</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">murmurhost-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] NixPay — KYC policy changed: Mandatory KYC → Guaranteed No KYC</title>
-      <link>https://monerica.com/site/nixpay</link>
-      <description>Category: Wallets › Web &amp; Browser Wallets | KYC policy changed: Mandatory KYC → Guaranteed No KYC</description>
-      <guid isPermaLink="false">nixpay-KYC_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Nymhost — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/nymhost</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">nymhost-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Nymis — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
-      <link>https://monerica.com/site/nymis</link>
-      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
-      <guid isPermaLink="false">nymis-NEW_LISTING-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

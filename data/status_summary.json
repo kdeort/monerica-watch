@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-17T11:57:12Z",
-  "total": 1505,
+  "generated": "2026-12-17T21:22:05Z",
+  "total": 1507,
   "verified": 289,
-  "admitted": 1055,
-  "questionable": 90,
-  "scam": 71,
-  "no_kyc": 415,
-  "tor_enabled": 150,
+  "admitted": 1054,
+  "questionable": 91,
+  "scam": 73,
+  "no_kyc": 417,
+  "tor_enabled": 151,
   "active_warnings": [
+    {
+      "name": "Beluga",
+      "slug": "beluga",
+      "profileUrl": "https://monerica.com/site/beluga",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-17"
+    },
     {
       "name": "Bitfares",
       "slug": "bitfares",
@@ -19,10 +29,50 @@
       "updated": "2026-12-17"
     },
     {
+      "name": "Blynex",
+      "slug": "blynex",
+      "profileUrl": "https://monerica.com/site/blynex",
+      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-17"
+    },
+    {
+      "name": "HodlCards",
+      "slug": "hodlcards",
+      "profileUrl": "https://monerica.com/site/hodlcards",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-17"
+    },
+    {
       "name": "Pablo.Cash",
       "slug": "pablo-cash",
       "profileUrl": "https://monerica.com/site/pablo-cash",
       "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-17"
+    },
+    {
+      "name": "TradeGuard",
+      "slug": "tradeguard",
+      "profileUrl": "https://monerica.com/site/tradeguard",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-17"
+    },
+    {
+      "name": "XMR.Company",
+      "slug": "xmr-company",
+      "profileUrl": "https://monerica.com/site/xmr-company",
+      "category": "Businesses \u203a Digital Goods/ Services",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
@@ -133,16 +183,6 @@
       "slug": "swp-gg",
       "profileUrl": "https://monerica.com/site/swp-gg",
       "category": "Merchant Services \u203a Integrations",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-14"
-    },
-    {
-      "name": "XMR.Company",
-      "slug": "xmr-company",
-      "profileUrl": "https://monerica.com/site/xmr-company",
-      "category": "Businesses \u203a Digital Goods/ Services",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
@@ -465,46 +505,6 @@
       "category": "Businesses \u203a Postage & Shipping Services",
       "status": "Questionable",
       "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Cryptostamps",
-      "slug": "cryptostamps",
-      "profileUrl": "https://monerica.com/site/cryptostamps",
-      "category": "Businesses \u203a Postage & Shipping Services",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Crystal Trade",
-      "slug": "crystal-trade",
-      "profileUrl": "https://monerica.com/site/crystal-trade",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Shotgun KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "CyberFear",
-      "slug": "cyberfear",
-      "profileUrl": "https://monerica.com/site/cyberfear",
-      "category": "Businesses \u203a Email Providers/ Forwarders",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "DarkVps",
-      "slug": "darkvps",
-      "profileUrl": "https://monerica.com/site/darkvps",
-      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
       "updated": "2026-12-13"
     }
