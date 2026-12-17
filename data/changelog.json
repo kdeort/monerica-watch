@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Biscuit Wallet",
+    "slug": "biscuit-wallet",
+    "category": "Wallets \u203a Desktop Wallets",
+    "profileUrl": "https://monerica.com/site/biscuit-wallet",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MeritSwap",
+    "slug": "meritswap",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/meritswap",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Pablo.Cash",
+    "slug": "pablo-cash",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/pablo-cash",
+    "detail": "Status changed: Verified \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "Pablo.Cash",
+    "slug": "pablo-cash",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/pablo-cash",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Passky",
+    "slug": "passky",
+    "category": "Utilities \u203a Open Source Projects",
+    "profileUrl": "https://monerica.com/site/passky",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Proxies.Vision",
+    "slug": "proxies-vision",
+    "category": "VPNs & Proxies \u203a Proxies",
+    "profileUrl": "https://monerica.com/site/proxies-vision",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-17T04:25:17Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Spice Wallet",
+    "slug": "spice-wallet",
+    "category": "Wallets \u203a Desktop Wallets",
+    "profileUrl": "https://monerica.com/site/spice-wallet",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-16T20:42:27Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1928,75 +1998,5 @@
     "category": "Businesses \u203a Clothing, Apparel & Accessories",
     "profileUrl": "https://monerica.com/site/reflectacles",
     "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-11-30T07:13:05Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Hup",
-    "slug": "hup",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/hup",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-11-30T00:47:34Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "0x01",
-    "slug": "0x01",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/0x01",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-30T00:47:34Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Hup",
-    "slug": "hup",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/hup",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "AnonMarket",
-    "slug": "anonmarket",
-    "category": "Businesses \u203a Marketplaces",
-    "profileUrl": "https://monerica.com/site/anonmarket",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "BuyUKeSIM",
-    "slug": "buyukesim",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/buyukesim",
-    "detail": "Added to directory (Status: Verified, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Nodecode",
-    "slug": "nodecode",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/nodecode",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-11-29T18:38:11Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SyntheticSwap",
-    "slug": "syntheticswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/syntheticswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]

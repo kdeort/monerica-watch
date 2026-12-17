@@ -4,7 +4,49 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:42:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:25:17 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Biscuit Wallet — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/biscuit-wallet</link>
+      <description>Category: Wallets › Desktop Wallets | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">biscuit-wallet-NEW_LISTING-2026-12-17T04:25:17Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] MeritSwap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/meritswap</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">meritswap-NEW_LISTING-2026-12-17T04:25:17Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Pablo.Cash — Status changed: Verified → Scam</title>
+      <link>https://monerica.com/site/pablo-cash</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Verified → Scam</description>
+      <guid isPermaLink="false">pablo-cash-STATUS_CHANGE-2026-12-17T04:25:17Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] Pablo.Cash — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/pablo-cash</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">pablo-cash-WARNING_ADDED-2026-12-17T04:25:17Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Passky — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/passky</link>
+      <description>Category: Utilities › Open Source Projects | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">passky-NEW_LISTING-2026-12-17T04:25:17Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Proxies.Vision — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/proxies-vision</link>
+      <description>Category: VPNs &amp; Proxies › Proxies | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">proxies-vision-NEW_LISTING-2026-12-17T04:25:17Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Spice Wallet — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/spice-wallet</link>
+      <description>Category: Wallets › Desktop Wallets | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">spice-wallet-NEW_LISTING-2026-12-17T04:25:17Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] BoltFloat — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/boltfloat</link>
@@ -202,48 +244,6 @@
       <link>https://monerica.com/site/nymis</link>
       <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
       <guid isPermaLink="false">nymis-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] OnionVPS — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/onionvps</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">onionvps-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] OrbitSwap — Status changed: Admitted → Scam</title>
-      <link>https://monerica.com/site/orbitswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Scam</description>
-      <guid isPermaLink="false">orbitswap-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] OrbitSwap — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/orbitswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">orbitswap-WARNING_ADDED-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] pvthost — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/pvthost</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">pvthost-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] RowWarden — Status changed: Admitted → Scam</title>
-      <link>https://monerica.com/site/rowwarden</link>
-      <description>Category: Businesses › IT Services | Status changed: Admitted → Scam</description>
-      <guid isPermaLink="false">rowwarden-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] RowWarden — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/rowwarden</link>
-      <description>Category: Businesses › IT Services | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">rowwarden-WARNING_ADDED-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] ShadowEX — Status changed: Admitted → Scam</title>
-      <link>https://monerica.com/site/shadowex</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Scam</description>
-      <guid isPermaLink="false">shadowex-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

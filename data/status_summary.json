@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-16T18:12:46Z",
-  "total": 1500,
-  "verified": 290,
-  "admitted": 1050,
+  "generated": "2026-12-17T03:44:11Z",
+  "total": 1505,
+  "verified": 289,
+  "admitted": 1055,
   "questionable": 90,
-  "scam": 70,
-  "no_kyc": 413,
-  "tor_enabled": 151,
+  "scam": 71,
+  "no_kyc": 415,
+  "tor_enabled": 150,
   "active_warnings": [
+    {
+      "name": "Bitfares",
+      "slug": "bitfares",
+      "profileUrl": "https://monerica.com/site/bitfares",
+      "category": "Businesses \u203a Travel & Accommodation",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-17"
+    },
+    {
+      "name": "Pablo.Cash",
+      "slug": "pablo-cash",
+      "profileUrl": "https://monerica.com/site/pablo-cash",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-17"
+    },
     {
       "name": "VelshoCards",
       "slug": "velshocards",
@@ -259,16 +279,6 @@
       "updated": "2026-12-13"
     },
     {
-      "name": "Bitfares",
-      "slug": "bitfares",
-      "profileUrl": "https://monerica.com/site/bitfares",
-      "category": "Businesses \u203a Travel & Accommodation",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
       "name": "Bitgolder",
       "slug": "bitgolder",
       "profileUrl": "https://monerica.com/site/bitgolder",
@@ -496,16 +506,6 @@
       "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Dex.CR",
-      "slug": "dex-cr",
-      "profileUrl": "https://monerica.com/site/dex-cr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-13"
     }
   ]

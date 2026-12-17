@@ -2432,6 +2432,26 @@
     "added": "2025-10-20",
     "updated": "2026-12-13"
   },
+  "biscuit-wallet": {
+    "name": "Biscuit Wallet",
+    "slug": "biscuit-wallet",
+    "profileUrl": "https://monerica.com/site/biscuit-wallet",
+    "website": "https://biscuitwallet.com/",
+    "category": "Wallets",
+    "subcategory": "Desktop Wallets",
+    "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "None",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-09-27",
+    "description": "monerica should list biscuit wallet apparantley its not on here yet",
+    "added": "2026-10-10",
+    "updated": "2026-12-16"
+  },
   "bisq": {
     "name": "Bisq",
     "slug": "bisq",
@@ -2713,7 +2733,7 @@
     "founded": "2026-07-05",
     "description": "Book flights and hotels worldwide and pay in Monero, Bitcoin, USDT or USDC from your own wallet. USD prices with taxes included. No account needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "bitfinex": {
     "name": "BitFinex",
@@ -3972,7 +3992,7 @@
     "description": "Instant crypto-to-crypto swaps between 582 coins on 66 networks, wallet to wallet. Shows rate, fee and limit before you send, with a public API.",
     "rating": {
       "average": 1,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-12-06",
     "updated": "2026-12-14"
@@ -4992,7 +5012,7 @@
     "founded": "2026-12-08",
     "description": "No-KYC VPS hosting with signup by random order ID, plans for Tor relays, Monero nodes, WireGuard VPN, seedboxes and trading bots, and Iceland servers.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "cloud-climax": {
     "name": "Cloud Climax",
@@ -7165,7 +7185,7 @@
     "founded": "2026-12-08",
     "description": "Storage dedicated servers with 24 TB to 160 TB of hard drives in Amsterdam, Bucharest and Chisinau. Monthly plans, online order management and multilingual documentation.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "disroot": {
     "name": "Disroot",
@@ -7652,7 +7672,7 @@
     "name": "Edge",
     "slug": "edge",
     "profileUrl": "https://monerica.com/site/edge",
-    "website": "https://edge.app",
+    "website": "https://edge.app/monero-wallet?utm_source=monerica",
     "category": "Wallets",
     "subcategory": "Mobile Wallets",
     "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
@@ -7661,9 +7681,9 @@
     "javascript": "Optional",
     "country": "US",
     "founded": "2014-01-01",
-    "description": "Store Monero (XMR), Bitcoin, Ethereum and more in this self-custody mobile wallet for iOS and Android, with in-app swaps, buy/sell and username/password backup.",
+    "description": "Choose Fast Sync for quick access to Monero or Full Sync for on-device verification. Your keys are encrypted on your device. No personal information needed to create a wallet.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-16"
   },
   "editable-templates": {
     "name": "Editable Templates",
@@ -14043,6 +14063,24 @@
     "added": "2025-04-20",
     "updated": "2026-12-13"
   },
+  "meritswap": {
+    "name": "MeritSwap",
+    "slug": "meritswap",
+    "profileUrl": "https://monerica.com/site/meritswap",
+    "website": "https://meritswap.com",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Third Party",
+    "rates": "Fixed & Float",
+    "javascript": "Required",
+    "founded": "2026-11-28",
+    "description": "Swap aggregator comparing live quotes from several routes with no fee added, plus a private mode that routes swaps through two separate exchanges.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
+  },
   "meshcore-open": {
     "name": "MeshCore Open",
     "slug": "meshcore-open",
@@ -19356,17 +19394,11 @@
     "name": "Pablo.Cash",
     "slug": "pablo-cash",
     "profileUrl": "https://monerica.com/site/pablo-cash",
-    "website": "https://pablo.cash/",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://pablocashyjghnx5yzrd2a73eau47zx5eyc7peomtuldnumdicg3doyd.onion/"
-      }
-    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Mixed",
     "rates": "Float",
@@ -19381,11 +19413,11 @@
     "founded": "2026-08-29",
     "description": "Instant crypto exchange for BTC, XMR, ETH, LTC, SOL, XRP, USDT, USDC and more, with no account, Tor and no-JS access, PGP, and guarantee deposits listed publicly.",
     "rating": {
-      "average": 4.6,
-      "reviews": 8
+      "average": 4.2,
+      "reviews": 9
     },
     "added": "2026-09-03",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "packetra": {
     "name": "Packetra",
@@ -19527,6 +19559,22 @@
     "description": "Privacy-first VPN, no logs policy, and pay-as-you-go pricing. No subscriptions. Powered by WireGuard. Unlimited devices. Full REST API.",
     "added": "2025-12-18",
     "updated": "2026-12-13"
+  },
+  "passky": {
+    "name": "Passky",
+    "slug": "passky",
+    "profileUrl": "https://monerica.com/site/passky",
+    "website": "https://passky.org",
+    "category": "Utilities",
+    "subcategory": "Open Source Projects",
+    "categoryUrl": "https://monerica.com/utilities/open-source-projects",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "SI",
+    "founded": "2021-05-20",
+    "description": "Open-source password manager with end-to-end encrypted vaults for logins, passkeys and SSH keys, apps for desktop, mobile and browsers, and a self-hosting option.",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
   },
   "paxwolfswap": {
     "name": "Paxwolfswap",
@@ -20863,6 +20911,22 @@
     "added": "2025-03-29",
     "updated": "2026-12-13"
   },
+  "proxies-vision": {
+    "name": "Proxies.Vision",
+    "slug": "proxies-vision",
+    "profileUrl": "https://monerica.com/site/proxies-vision",
+    "website": "https://proxies.vision",
+    "category": "VPNs & Proxies",
+    "subcategory": "Proxies",
+    "categoryUrl": "https://monerica.com/vpns/proxies",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "SG",
+    "founded": "2024-11-18",
+    "description": "Residential proxies in 200+ countries at a flat $1 per GB. Country, city and ASN targeting, rotating or sticky sessions, HTTP and SOCKS5. Sign up with email or Telegram, no KY",
+    "added": "2026-12-17",
+    "updated": "2026-12-17"
+  },
   "proxmint": {
     "name": "Proxmint",
     "slug": "proxmint",
@@ -21433,7 +21497,7 @@
     "founded": "2026-12-08",
     "description": "Offshore dedicated servers with unmetered 1 and 10 Gbit/s ports in Reykjavik, Zurich, Bucharest and Amsterdam, with root access, a public plan catalog and online ordering.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "rad-web-hosting": {
     "name": "Rad Web Hosting",
@@ -22366,7 +22430,7 @@
     "founded": "2026-12-08",
     "description": "Linux VPS hosting in the US and Europe with six city locations, five plans, one price across cities and a 12-month term. Instant provisioning, no ID document needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "sauce-nao": {
     "name": "Sauce Nao",
@@ -24281,6 +24345,20 @@
     "description": "Sphinx hardware gadget: an offline alternative password manager that keeps passwords unique, sold in original, Monero (XMR) and custom-logo collections.",
     "added": "2022-06-22",
     "updated": "2026-12-13"
+  },
+  "spice-wallet": {
+    "name": "Spice Wallet",
+    "slug": "spice-wallet",
+    "profileUrl": "https://monerica.com/site/spice-wallet",
+    "website": "https://spicewallet.org/",
+    "category": "Wallets",
+    "subcategory": "Desktop Wallets",
+    "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
+    "status": "Admitted",
+    "founded": "2026-07-01",
+    "description": "this wallet isn't on here either big fan of monerica btw",
+    "added": "2026-12-16",
+    "updated": "2026-12-16"
   },
   "spinatoshi": {
     "name": "Spinatoshi",
@@ -26393,7 +26471,7 @@
     "founded": "2026-12-09",
     "description": "Virtual private server hosting with online plan ordering, customer account and invoice management, and service information in 24 languages.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "tiekoetter": {
     "name": "Tiekoetter",
@@ -26460,7 +26538,7 @@
     "founded": "2026-12-08",
     "description": "No-KYC domain registrar and extension guide comparing 225 extensions with first-year and renewal prices side by side, WHOIS privacy info and 25 languages.",
     "added": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-17"
   },
   "tlfhost": {
     "name": "TLFHost",
@@ -30146,7 +30224,7 @@
     "founded": "2015-08-12",
     "description": "A multidisciplinary design studio specializing in limited edition streetwear at the intersection of design and technology.",
     "added": "2022-06-28",
-    "updated": "2026-12-13"
+    "updated": "2026-12-17"
   },
   "zita-live": {
     "name": "Zita Live",
