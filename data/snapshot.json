@@ -5822,7 +5822,7 @@
     "founded": "2026-11-12",
     "description": "Browser-based atomic swaps between Bitcoin, Monero (XMR) and Litecoin on BasicSwap. Non-custodial, no account or ID; swap keys stay on your device.",
     "added": "2026-12-11",
-    "updated": "2026-12-11"
+    "updated": "2026-12-18"
   },
   "counseling-practice-r-l-fellner": {
     "name": "Counseling Practice R.L.Fellner",
@@ -19433,7 +19433,7 @@
     "category": "VPNs & Proxies",
     "subcategory": "Proxies",
     "categoryUrl": "https://monerica.com/vpns/proxies",
-    "status": "Admitted",
+    "status": "Verified",
     "tags": [
       "Email Not Required"
     ],

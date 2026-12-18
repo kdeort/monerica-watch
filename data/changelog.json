@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-18T21:31:08Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "P1rateProxy",
+    "slug": "p1rateproxy",
+    "category": "VPNs & Proxies \u203a Proxies",
+    "profileUrl": "https://monerica.com/site/p1rateproxy",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
     "timestamp": "2026-12-18T17:17:12Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1988,15 +1998,5 @@
     "category": "Businesses \u203a AI Services",
     "profileUrl": "https://monerica.com/site/sealedin",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-01T13:52:00Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "AnonChange",
-    "slug": "anonchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/anonchange",
-    "detail": "Removed from directory (was Verified)"
   }
 ]

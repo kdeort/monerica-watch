@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:17:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:31:08 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] P1rateProxy — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/p1rateproxy</link>
+      <description>Category: VPNs &amp; Proxies › Proxies | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">p1rateproxy-STATUS_CHANGE-2026-12-18T21:31:08Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] P1rateProxy — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/p1rateproxy</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/byfiswap</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
       <guid isPermaLink="false">byfiswap-WARNING_ADDED-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Currency Australia - CCA — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/currency-australia-cca</link>
-      <description>Category: Businesses › Precious Metals | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">currency-australia-cca-NEW_LISTING-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>
