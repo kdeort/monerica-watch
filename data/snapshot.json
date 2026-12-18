@@ -454,10 +454,11 @@
     "categoryUrl": "https://monerica.com/businesses/artwork",
     "status": "Admitted",
     "javascript": "Optional",
+    "country": "AF",
     "founded": "2021-07-07",
-    "description": "Online shop of contemporary artist Abdullah Khan selling original acrylic paintings on canvas and linen, with free worldwide shipping.",
+    "description": "Contemporary artist's online shop selling original acrylic paintings on canvas and linen, with complimentary shipping worldwide.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "abliteratedllm": {
     "name": "AbliteratedLLM",
@@ -3848,7 +3849,7 @@
     "founded": "2022-03-17",
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "buyagedredditaccounts": {
     "name": "BuyAgedRedditAccounts",
@@ -12480,7 +12481,7 @@
     "founded": "2026-11-26",
     "description": "Instant crypto swap service with floating and fixed rates, 22 interface languages, many coin pairs, order tracking by status and a partner API with revenue share.",
     "added": "2026-12-11",
-    "updated": "2026-12-11"
+    "updated": "2026-12-18"
   },
   "kvantis": {
     "name": "Kvantis",
@@ -13854,7 +13855,7 @@
     "founded": "2024-04-24",
     "description": "CPA and Enrolled Agent firm in Roswell, Georgia offering tax preparation, bookkeeping, fractional CFO and cryptocurrency tax advisory.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "maxko-hosting": {
     "name": "MAXKO Hosting",
@@ -17708,7 +17709,7 @@
     "founded": "2026-12-02",
     "description": "Instant crypto swaps between LTC (MWEB), XMR and ZEC with floating rates and Tor and VPN access.",
     "added": "2026-12-11",
-    "updated": "2026-12-11"
+    "updated": "2026-12-18"
   },
   "nicevps-net": {
     "name": "NiceVPS.net",
@@ -18193,8 +18194,12 @@
     ],
     "founded": "2026-10-19",
     "description": "Swap service without an account. The destination is locked when the order is made, with a signed receipt you can check offline. No IP logs, no cookies, no analytics.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-11-30",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "novonode": {
     "name": "Novonode",
@@ -19413,6 +19418,29 @@
     "description": "The entertainment & propaganda arm of The Free Republic of P.A.ZNIA. Featuring live shows on privacy, security, music & all topics of self-liberation. Stream the Second Realm.",
     "added": "2025-08-17",
     "updated": "2026-12-13"
+  },
+  "p1rateproxy": {
+    "name": "P1rateProxy",
+    "slug": "p1rateproxy",
+    "profileUrl": "https://monerica.com/site/p1rateproxy",
+    "website": "https://p1rateproxy.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://kvw6xjudqrng5aqnlbsx2nzppdtixswxnjp6tn43yyqmye7yixtdpsid.onion/"
+      }
+    ],
+    "category": "VPNs & Proxies",
+    "subcategory": "Proxies",
+    "categoryUrl": "https://monerica.com/vpns/proxies",
+    "status": "Admitted",
+    "tags": [
+      "Email Not Required"
+    ],
+    "founded": "2026-09-11",
+    "description": "Residential, ISP and mobile proxies with Tor access. Residential Unlimited shows uptime, speed and blacklist records before you rent an IP.",
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
   },
   "p2p-isp": {
     "name": "P2P ISP",
@@ -22812,8 +22840,8 @@
     "founded": "2021-07-18",
     "description": "Anonymous VPS, cloud and dedicated servers plus web hosting in the Netherlands, Germany, Finland, the USA, Canada and Singapore.",
     "rating": {
-      "average": 4.3,
-      "reviews": 9
+      "average": 4.4,
+      "reviews": 10
     },
     "added": "2023-09-12",
     "updated": "2026-12-13"
@@ -25163,6 +25191,41 @@
     "added": "2026-08-30",
     "updated": "2026-12-13"
   },
+  "swapcabana": {
+    "name": "SwapCabana",
+    "slug": "swapcabana",
+    "profileUrl": "https://monerica.com/site/swapcabana",
+    "website": "https://www.swapcabana.com",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Third Party",
+    "rates": "Fixed & Float",
+    "javascript": "Required",
+    "restrictions": {
+      "countriesNotServed": [
+        "CD",
+        "CU",
+        "IQ",
+        "IR",
+        "KP",
+        "SD",
+        "SS",
+        "SY",
+        "ZW"
+      ]
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2025-11-18",
+    "description": "Swap aggregator comparing live quotes from 10+ exchange partners side by side, with fixed and floating rates, direct payouts to your own wallet and live swap status tracking.",
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
+  },
   "swapcore": {
     "name": "Swapcore",
     "slug": "swapcore",
@@ -25494,6 +25557,23 @@
     "description": "Cross-chain atomic swap exchange and wallet for Windows, macOS and Linux to trade BTC, ETH, Monero (XMR), USDT, USDC and ERC-20 tokens peer to peer, no signup required.",
     "added": "2026-01-28",
     "updated": "2026-12-13"
+  },
+  "swapscenter": {
+    "name": "SwapsCenter",
+    "slug": "swapscenter",
+    "profileUrl": "https://monerica.com/site/swapscenter",
+    "website": "https://swapscenter.com",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Varies By Provider",
+    "rates": "Float",
+    "founded": "2024-02-04",
+    "description": "Crypto-to-crypto swap service with floating spot rates, 160+ coins and tokens across chains, and a Private Swap option that pays out from a separate wallet.",
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
   },
   "swapscout": {
     "name": "SwapScout",
@@ -27560,7 +27640,7 @@
     "founded": "2026-11-26",
     "description": "Uncensored and abliterated open-weight AI models via chat and an OpenAI/Anthropic-compatible API, with prepaid credit, Tor onion access and no stored prompts.",
     "added": "2026-12-11",
-    "updated": "2026-12-11"
+    "updated": "2026-12-18"
   },
   "veilrack": {
     "name": "VeilRack",

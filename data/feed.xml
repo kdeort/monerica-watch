@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 18 Dec 2026 11:54:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:17:12 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] P1rateProxy — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/p1rateproxy</link>
+      <description>Category: VPNs &amp; Proxies › Proxies | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">p1rateproxy-NEW_LISTING-2026-12-18T17:17:12Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] SwapCabana — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/swapcabana</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">swapcabana-NEW_LISTING-2026-12-18T17:17:12Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] SwapsCenter — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/swapscenter</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">swapscenter-NEW_LISTING-2026-12-18T17:17:12Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonGiftCards — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/anongiftcards</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/currency-australia-cca</link>
       <description>Category: Businesses › Precious Metals | Added to directory (Status: Admitted, KYC: Not Stated)</description>
       <guid isPermaLink="false">currency-australia-cca-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] GPU Rent Hub — Status changed: Admitted → Scam</title>
-      <link>https://monerica.com/site/gpu-rent-hub</link>
-      <description>Category: Web Hosting › GPU Servers | Status changed: Admitted → Scam</description>
-      <guid isPermaLink="false">gpu-rent-hub-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] GPU Rent Hub — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/gpu-rent-hub</link>
-      <description>Category: Web Hosting › GPU Servers | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">gpu-rent-hub-WARNING_ADDED-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] IronBalkans — Status changed: Admitted → Questionable</title>
-      <link>https://monerica.com/site/ironbalkans</link>
-      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Questionable</description>
-      <guid isPermaLink="false">ironbalkans-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

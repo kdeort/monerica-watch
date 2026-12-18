@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-18T17:17:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "P1rateProxy",
+    "slug": "p1rateproxy",
+    "category": "VPNs & Proxies \u203a Proxies",
+    "profileUrl": "https://monerica.com/site/p1rateproxy",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-18T17:17:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapCabana",
+    "slug": "swapcabana",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/swapcabana",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-12-18T17:17:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapsCenter",
+    "slug": "swapscenter",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/swapscenter",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
     "timestamp": "2026-12-18T03:43:14Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/anonchange",
     "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-01T13:52:00Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "FortunaSwap",
-    "slug": "fortunaswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/fortunaswap",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-01T13:52:00Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Hollymolly",
-    "slug": "hollymolly",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/hollymolly",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-01T13:52:00Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Plinko XMR",
-    "slug": "plinko-xmr",
-    "category": "Businesses \u203a Gambling",
-    "profileUrl": "https://monerica.com/site/plinko-xmr",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]
