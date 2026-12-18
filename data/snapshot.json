@@ -15,9 +15,9 @@
       "Email Not Required"
     ],
     "founded": "2026-08-26",
-    "description": "Instant, privacy-first eSIMs for 190+ countries. No account or email required. No KYC",
+    "description": "Instant, privacy-first eSIMs for 190+ countries. No account or email required. No KYC.",
     "added": "2026-09-16",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "0807": {
     "name": "0807",
@@ -267,9 +267,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2023-02-09",
-    "description": "Advanced, open-source web-based control panel designed for managing Xray-core server. It offers a user-friendly interface for configuring and monitoring various VPN an",
+    "description": "Advanced, open-source web control panel for managing an Xray-core server, with a user-friendly interface for configuring and monitoring VPN and proxy protocols.",
     "added": "2026-01-15",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "3xpl": {
     "name": "3xpl",
@@ -1215,6 +1215,21 @@
     "added": "2023-01-08",
     "updated": "2026-12-13"
   },
+  "anongiftcards": {
+    "name": "AnonGiftCards",
+    "slug": "anongiftcards",
+    "profileUrl": "https://monerica.com/site/anongiftcards",
+    "website": "https://anongiftcards.com/",
+    "category": "Cards",
+    "subcategory": "Gift Cards",
+    "categoryUrl": "https://monerica.com/cards/gift-cards",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-17",
+    "description": "No-KYC gift card shop. 1,400+ gift cards for 39 countries, paid with Bitcoin, Monero, Litecoin, USDT or USDC. No sign-up and no ID at any amount.",
+    "added": "2026-12-17",
+    "updated": "2026-12-18"
+  },
   "anonkyc": {
     "name": "AnonKyc",
     "slug": "anonkyc",
@@ -1333,9 +1348,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-07",
-    "description": "Swap Monero without handing over your identity. Compare routes from independent providers, choose the rate and privacy level you want, and send funds directly to the provider.",
+    "description": "Swap Monero without handing over your identity. Compare routes from independent providers, choose your rate and privacy level, and send funds directly to the provider.",
     "added": "2026-12-09",
-    "updated": "2026-12-16"
+    "updated": "2026-12-18"
   },
   "anonymd": {
     "name": "AnonyMD",
@@ -1667,9 +1682,9 @@
     "javascript": "Optional",
     "country": "SC",
     "founded": "2009-12-03",
-    "description": "Private no-logs VPN that supports multiple protocols and works on Windows, macOS, Linux, Android, iOS and routers",
+    "description": "Private no-logs VPN that supports multiple protocols and works on Windows, macOS, Linux, Android, iOS and routers.",
     "added": "2024-04-24",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "asura-hosting": {
     "name": "Asura Hosting",
@@ -1766,9 +1781,9 @@
     "javascript": "Optional",
     "country": "PL",
     "founded": "2003-03-25",
-    "description": "Car service of all brands. Repairs General repairs and reconstruction of off -road and camping cars. Construction of cars for individual needs",
+    "description": "Car service for all brands. General repairs and reconstruction of off-road and camping cars, and custom car builds for individual needs.",
     "added": "2024-08-07",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "ava-holyass": {
     "name": "Ava Holyass",
@@ -2265,13 +2280,13 @@
     ],
     "country": "CW",
     "founded": "2026-03-26",
-    "description": "Brings two tools together in one service: a privacy crypto exchange and a provably-fair casino. Swap BTC or USDT (TRON) into XMR",
+    "description": "Two tools in one service: a privacy crypto exchange and a provably fair casino. Swap BTC or USDT (TRON) into XMR.",
     "rating": {
       "average": 4.7,
       "reviews": 12
     },
     "added": "2026-06-08",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "big-cat-botanics": {
     "name": "Big Cat Botanics",
@@ -2412,9 +2427,9 @@
     "javascript": "Optional",
     "country": "GB",
     "founded": "1996-04-13",
-    "description": "A London-based digital marketing agency known for precision, creativity, and measurable results. We specialize in expert SEO, PPC, and web design services",
+    "description": "A London-based digital marketing agency specializing in SEO, PPC and web design services.",
     "added": "2025-10-24",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "bird-marketing-usa": {
     "name": "Bird Marketing USA",
@@ -2448,9 +2463,9 @@
       "Email Not Required"
     ],
     "founded": "2026-09-27",
-    "description": "monerica should list biscuit wallet apparantley its not on here yet",
+    "description": "Private, open-source desktop wallet for Monero, Bitcoin and other coins, forked from Feather Wallet. Built-in Tor, no-KYC swaps and atomic swaps, with no account.",
     "added": "2026-10-10",
-    "updated": "2026-12-16"
+    "updated": "2026-12-18"
   },
   "bisq": {
     "name": "Bisq",
@@ -3248,9 +3263,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-12",
-    "description": "zero-knowledge encrypted restic (REST v2) backup storage in the EU with no accounts, email, JS, or IP logs. prepaid from $3/mo ($0.50 trial), append-only mode, and tor.",
+    "description": "Zero-knowledge encrypted restic (REST v2) backup storage in the EU with no accounts, email, JS or IP logs. Prepaid from $3/mo ($0.50 trial), append-only mode, and Tor.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-18"
   },
   "blockchain-legal": {
     "name": "Blockchain Legal",
@@ -3583,9 +3598,9 @@
     "status": "Admitted",
     "javascript": "Required",
     "founded": "2025-12-23",
-    "description": "Compares different cryptocurrencies to commodities like burgers to see how many you can get for 1 unit",
+    "description": "Compares cryptocurrencies to commodities like burgers to show how many you can get for 1 unit.",
     "added": "2026-04-16",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "btc-mints": {
     "name": "BTC Mints",
@@ -4029,9 +4044,9 @@
       "API Available"
     ],
     "founded": "2026-02-02",
-    "description": "A web-based utility that resolves destination URLs from ad-link shorteners and key systems. Supports Linkvertise, LootLabs, Work.ink, Delta, and 50+ other services. API availa",
+    "description": "A web tool that resolves destination URLs from ad-link shorteners and key systems. Supports Linkvertise, LootLabs, Work.ink, Delta and 50+ other services. API available.",
     "added": "2026-03-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "cafe-monero": {
     "name": "Caf\u00e9 Monero",
@@ -4095,13 +4110,13 @@
     "javascript": "Optional",
     "country": "US",
     "founded": "2018-01-01",
-    "description": "Allows you to safely store, send, receive, and exchange your XMR, BTC, and LTC (and exchange other currencies)",
+    "description": "Lets you safely store, send, receive, and exchange XMR, BTC, and LTC. You can also exchange other currencies.",
     "rating": {
       "average": 4.4,
       "reviews": 11
     },
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "calibour": {
     "name": "Calibour",
@@ -4115,9 +4130,9 @@
     "javascript": "Required",
     "country": "GB",
     "founded": "2025-05-02",
-    "description": "Independent European hosting company founded in 2014. Cloud Servers And Dedicated Servers. Powered by Green Energy",
+    "description": "Independent European hosting company founded in 2014. Cloud servers and dedicated servers, powered by green energy.",
     "added": "2025-07-26",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "call-me-hemp": {
     "name": "Call Me HEMP",
@@ -4137,9 +4152,9 @@
     ],
     "country": "US",
     "founded": "2023-04-20",
-    "description": "Federally Legal Cannabis \u2013 Ships Discreetly. All of our products are federally legal.",
+    "description": "Federally legal cannabis products, shipped discreetly.",
     "added": "2026-04-19",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "call-to-concious": {
     "name": "Call to Conscience",
@@ -4856,9 +4871,9 @@
       "Account Not Required"
     ],
     "founded": "2026-10-06",
-    "description": "Personalized online training programs. Built for strength. Designed for privacy. No accounts. No cards. Free 4-week training program available.",
+    "description": "Personalized online strength and conditioning programs, built for privacy: no accounts and no cards. A free 4-week training program is available.",
     "added": "2026-10-16",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "citizen-erased": {
     "name": "CITIZEN_ERASED",
@@ -5886,9 +5901,9 @@
       "Email Not Required"
     ],
     "founded": "2026-07-08",
-    "description": "No accounts, No kyc and payouts you can split across multiple wallets. Fast & Private",
+    "description": "No accounts, no KYC, and payouts you can split across multiple wallets. Fast and private.",
     "added": "2026-09-20",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "crmclick": {
     "name": "CRMClick",
@@ -6008,9 +6023,9 @@
     "status": "Admitted",
     "country": "DE",
     "founded": "2026-08-25",
-    "description": "We deliver a tiny rubber dick to anyone\u2019s door. Discreetly, anonymously, anywhere. We don\u2019t ask who you are. Your bank doesn\u2019t need to know either.",
+    "description": "Delivers a tiny rubber dick to anyone's door, discreetly and anonymously, anywhere. No questions about who you are.",
     "added": "2026-08-27",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "crypto-for-the-homeless": {
     "name": "Crypto For The Homeless",
@@ -6091,9 +6106,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2024-10-17",
-    "description": "A standalone way to donate in sovereign cryptocurrency : Monero XMR, Bitcoin BTC & June G1",
+    "description": "A standalone way to donate in sovereign cryptocurrency: Monero (XMR), Bitcoin (BTC) and June (G1).",
     "added": "2025-07-29",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "crypto-am": {
     "name": "Crypto.am",
@@ -6188,9 +6203,9 @@
     "status": "Admitted",
     "javascript": "Required",
     "founded": "2019-10-24",
-    "description": "Enter an investment start and end date, a regular interval and investment amount",
+    "description": "Calculates dollar cost averaging results from a start and end date, a regular interval and an investment amount.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "cryptodeepapp": {
     "name": "CryptoDeepApp",
@@ -6354,6 +6369,21 @@
     "description": "Purchase and print USPS, UPS, FedEx, and DHL shipping labels online. Enter shipment details, compare available rates, pay, and receive a printable shipping label.",
     "added": "2022-06-22",
     "updated": "2026-12-13"
+  },
+  "cryptopostage-xyz": {
+    "name": "CryptoPostage.xyz",
+    "slug": "cryptopostage-xyz",
+    "profileUrl": "https://monerica.com/site/cryptopostage-xyz",
+    "website": "https://www.cryptopostage.xyz/",
+    "category": "Businesses",
+    "subcategory": "Postage & Shipping Services",
+    "categoryUrl": "https://monerica.com/businesses/postage-and-shipping-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2024-10-09",
+    "description": "Compare live USPS, UPS, FedEx, DHL and Canada Post rates and buy printable shipping labels online, with bulk label upload, package tracking and an API.",
+    "added": "2026-12-18",
+    "updated": "2026-12-18"
   },
   "cryptostamps": {
     "name": "Cryptostamps",
@@ -6565,9 +6595,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2022-06-10",
-    "description": "a decentralized, privacy-preserving, multi-party messaging protocol that can be used to build metadata resistant applications.",
+    "description": "A decentralized, privacy-preserving, multi-party messaging protocol for building metadata-resistant applications.",
     "added": "2025-04-17",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "cyberfear": {
     "name": "CyberFear",
@@ -6640,9 +6670,9 @@
     "javascript": "Optional",
     "country": "US",
     "founded": "2018-05-06",
-    "description": "We work with many FOSS projects that we believe in to sell merchandise and donate to them",
+    "description": "Works with FOSS projects to sell their merchandise and donate to them.",
     "added": "2026-03-21",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "cypher-vpn": {
     "name": "Cypher VPN",
@@ -7278,9 +7308,9 @@
       "Email Not Required"
     ],
     "founded": "2026-10-06",
-    "description": "Offshore Domain | DMCA Ignored Dedicated Servers | DMCA Ignored Site Protection | Privacy Focused | No Email Required",
+    "description": "Offshore domains, DMCA-ignored dedicated servers and DMCA-ignored site protection. Privacy focused, with no email required.",
     "added": "2026-10-08",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "dnsproxy": {
     "name": "DNSProxy",
@@ -7537,9 +7567,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2022-06-08",
-    "description": "A one-person project focused on various initiatives, including the scanner.ducks.party, Honeypot network, and creating AI models and datasets under free license",
+    "description": "A one-person project focused on various initiatives, including scanner.ducks.party, a honeypot network, and AI models and datasets released under free licenses.",
     "added": "2025-06-08",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "duino-coin": {
     "name": "Duino-Coin",
@@ -7719,9 +7749,9 @@
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "None",
     "founded": "2026-09-01",
-    "description": "small mailbox hosted from my bedroom \u2014 Tor-friendly, no AWS, no Cloudflare, no analytics, no ads, no giant SaaS stack.",
+    "description": "Small mailbox hosted from the operator's bedroom: Tor-friendly, with no AWS, no Cloudflare, no analytics, no ads and no giant SaaS stack.",
     "added": "2026-10-01",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "eigenwallet": {
     "name": "eigenwallet",
@@ -7732,10 +7762,11 @@
     "subcategory": "Atomic Swaps",
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Verified",
+    "kycPolicy": "Guaranteed No KYC",
     "founded": "2025-07-02",
     "description": "Open-source desktop and browser Monero (XMR) wallet for Linux, macOS and Windows with peer-to-peer Bitcoin-to-Monero atomic swaps and built-in Tor. Formerly UnstoppableSwap.",
     "added": "2022-06-22",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "el-capo": {
     "name": "El Capo",
@@ -7759,13 +7790,13 @@
     ],
     "country": "MX",
     "founded": "2026-06-19",
-    "description": "No KYC, Tor Native, noJS Onion, No JS available, 24/7 support - Anonymous/Privacy Oriented exchange with first-class Monero support",
+    "description": "Anonymous, privacy-oriented exchange with first-class Monero support. No KYC, Tor native with a no-JavaScript onion site, and 24/7 support.",
     "rating": {
       "average": 3.7,
       "reviews": 3
     },
     "added": "2026-07-02",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "el-monero": {
     "name": "El Monero",
@@ -8085,9 +8116,9 @@
     ],
     "country": "BB",
     "founded": "2025-05-31",
-    "description": "We've been working since 2019. No monitoring nor logging of your online activities",
+    "description": "Operating since 2019, with no monitoring or logging of your online activity.",
     "added": "2026-01-20",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "exit-chat-control": {
     "name": "Exit Chat Control",
@@ -8548,13 +8579,13 @@
     ],
     "country": "AE",
     "founded": "2024-07-24",
-    "description": "Rotating Mobile, Residential, Datacenter Proxies | Mobile LTE, Static Residential | IPv4/6 Datacenter",
+    "description": "Rotating mobile, residential and datacenter proxies, including mobile LTE, static residential and IPv4/IPv6 datacenter options.",
     "rating": {
       "average": 3,
       "reviews": 2
     },
     "added": "2025-07-27",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "flokinet": {
     "name": "FlokiNET",
@@ -8568,13 +8599,13 @@
     "javascript": "Optional",
     "country": "IS",
     "founded": "2012-08-11",
-    "description": "Shared hosting, VPS, dedicated servers, domain registrations, DDoS protection and managed Proton",
+    "description": "Shared hosting, VPS, dedicated servers, domain registration and DDoS protection.",
     "rating": {
       "average": 4,
       "reviews": 1
     },
     "added": "2023-10-01",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "flowersussr": {
     "name": "FlowersUSSR",
@@ -8960,9 +8991,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "country": "GY",
-    "description": "Exchange Bitcoin/ Monero / crypto for cash /gift card (guyacadeau, paysafecard, neosurf, amazon) in person",
+    "description": "Exchange Bitcoin, Monero and other crypto in person for cash or gift cards (Guyacadeau, Paysafecard, Neosurf, Amazon).",
     "added": "2026-08-10",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "frugal-usenet": {
     "name": "Frugal Usenet",
@@ -9479,9 +9510,9 @@
     ],
     "country": "DE",
     "founded": "2025-09-13",
-    "description": "A privacy-focused crypto swap platform built to simplify cross-chain asset exchange",
+    "description": "A privacy-focused crypto swap platform built to simplify cross-chain asset exchange.",
     "added": "2026-05-20",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "ghostvps-shop": {
     "name": "GhostVPS.SHOP",
@@ -10075,9 +10106,9 @@
     ],
     "country": "PT",
     "founded": "2001-12-27",
-    "description": "Self-custodial reliable crypto wallet built to make a complex multi-chain life work as one dependable system",
+    "description": "Self-custodial, multi-chain crypto wallet built to manage many blockchains in one dependable app.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "guncad-index": {
     "name": "GunCAD Index",
@@ -10129,9 +10160,9 @@
       "API Available"
     ],
     "founded": "2005-09-27",
-    "description": "A long-standing online community dedicated to the discussion, education, and advancement of technology, cybersecurity, programming, privacy, digital culture, and entrepreneurs",
+    "description": "A long-standing online community for discussing and learning technology, cybersecurity, programming, privacy, digital culture and entrepreneurship.",
     "added": "2026-06-06",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "hammervm-ltd": {
     "name": "HammerVM LTD",
@@ -10150,13 +10181,13 @@
     ],
     "country": "GB",
     "founded": "2024-02-14",
-    "description": "VPS Hosting Starting @ 0.99/mo - AMD Epyc CPU, up to 10 Gbit/s - Registered UK Company",
+    "description": "VPS hosting from 0.99 a month on AMD EPYC CPUs, with up to 10 Gbit/s. Registered UK company.",
     "rating": {
       "average": 3,
       "reviews": 2
     },
     "added": "2025-03-04",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "happymeat": {
     "name": "HappyMeat",
@@ -10356,13 +10387,13 @@
     ],
     "country": "UA",
     "founded": "2024-05-27",
-    "description": "Reliable exchange/ No KYC, no registration/ support 24/7/ exchange in 5 minutes/ free AML check",
+    "description": "No-KYC exchange with no registration, 24/7 support, swaps in about 5 minutes and a free AML check.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2025-10-10",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "helpdesk": {
     "name": "Helpdesk",
@@ -10438,9 +10469,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2023-04-26",
-    "description": "A user-friendly all-in-one cross-platform, (uni-curses compatible component, module and uitility) software for orchestrating and debloating your Android devices from unwanted",
+    "description": "A user-friendly, cross-platform tool for orchestrating and debloating Android devices by removing unwanted software.",
     "added": "2025-09-06",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "hiddenswap": {
     "name": "HiddenSwap",
@@ -10479,9 +10510,9 @@
       "DMCA Ignored"
     ],
     "founded": "2026-10-03",
-    "description": "Every AI model, one private API. 624 text models, 43 of them uncensored, plus 529 more for images, video, audio and embeddings, from OpenAI, Anthropic, Google, DeepSeek, xAI",
+    "description": "Every AI model, one private API: 624 text models, 43 of them uncensored, plus 529 more for images, video, audio and embeddings, from OpenAI, Anthropic, Google and others.",
     "added": "2026-11-04",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "hide-me": {
     "name": "Hide.Me",
@@ -10534,9 +10565,9 @@
       "Letter of Guarantee"
     ],
     "founded": "2026-10-14",
-    "description": "KYC free zone we will never, under any circumstances, require our users to undergo KYC procedures. Swap BTC, ETH, XMR, ZEC & USDT anonymous, no account. No logs.",
+    "description": "No-KYC swaps for BTC, ETH, XMR, ZEC and USDT with no account and no logs. States it will never require users to undergo KYC.",
     "added": "2026-10-15",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "hideour-name": {
     "name": "hideour.name",
@@ -10550,9 +10581,9 @@
     "javascript": "Optional",
     "country": "UA",
     "founded": "2025-01-26",
-    "description": "VPN service for secure, anonymous and unrestricted internet access on all devices",
+    "description": "VPN service for secure, anonymous and unrestricted internet access on all devices.",
     "added": "2025-10-02",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "hidetap": {
     "name": "HideTap",
@@ -10902,9 +10933,9 @@
     ],
     "country": "VC",
     "founded": "2022-04-12",
-    "description": "Compliant privacy for crypto transactions. Swap non-custodially across 120+ chains. Transact Freely. Stay Private.",
+    "description": "Compliant privacy for crypto transactions. Swap non-custodially across 120+ chains.",
     "added": "2023-09-12",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "howtobuymonero-net": {
     "name": "HowToBuyMonero.net",
@@ -11702,9 +11733,9 @@
     "javascript": "Optional",
     "country": "GB",
     "founded": "2014-02-04",
-    "description": "24/7 locksmith, covers the south-east coast of the UK (between Peacehaven and Worthing).",
+    "description": "24/7 locksmith covering the south-east coast of the UK, between Peacehaven and Worthing.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "jewelry-liquidation": {
     "name": "Jewelry Liquidation",
@@ -11721,9 +11752,9 @@
     ],
     "country": "US",
     "founded": "2008-10-10",
-    "description": "One of the largest fine jewelry online retailers with over 10,000 designs. All items made in USA",
+    "description": "One of the largest online fine jewelry retailers, with over 10,000 designs. All items are made in the USA.",
     "added": "2025-01-18",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "jimbob-sheets": {
     "name": "Jimbob Sheets",
@@ -12128,9 +12159,9 @@
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "founded": "2024-09-11",
-    "description": "Fast, private, and reliable SMTP for businesses. No KYC required. Up and running in 2 minutes.",
+    "description": "Fast, private and reliable SMTP for businesses. No KYC required. Up and running in 2 minutes.",
     "added": "2026-05-04",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "kink-com": {
     "name": "Kink.com",
@@ -13285,9 +13316,9 @@
       "Email Not Required"
     ],
     "founded": "2026-07-25",
-    "description": "This site is a peer-to-peer crypto trading directory. It lists ads; it never holds funds. User can use the optional SimpleX escrow bot. (similar to lnp2pbot)",
+    "description": "A peer-to-peer crypto trading directory that lists ads and never holds funds. Users can choose the optional SimpleX escrow bot, which is similar to lnp2pbot.",
     "added": "2026-08-16",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "localcdn": {
     "name": "LocalCDN",
@@ -13976,9 +14007,9 @@
       "Affiliate Program"
     ],
     "founded": "2015-03-03",
-    "description": "A crypto powered PTC ad network that pays for your attention. View ads, earn rewards daily and cash out to your wallet when you're ready.",
+    "description": "A crypto-powered PTC ad network that pays for your attention. View ads, earn rewards daily and cash out to your wallet when you're ready.",
     "added": "2026-02-21",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "memes": {
     "name": "Memes",
@@ -14324,13 +14355,13 @@
       "Email Not Required"
     ],
     "founded": "2026-05-04",
-    "description": "Swap Across 50+ blockchains via Atomic Swap, THORChain, Chainflip, and Near-Intents all without KYC",
+    "description": "Swap across 50+ blockchains via atomic swaps, THORChain, Chainflip and NEAR Intents, all without KYC.",
     "rating": {
       "average": 2.5,
       "reviews": 2
     },
     "added": "2026-05-05",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "mistex": {
     "name": "Mistex",
@@ -16230,9 +16261,9 @@
       "Email Not Required"
     ],
     "founded": "2026-10-24",
-    "description": "Provably Fair PvP mini-games. Our retro-style gaming site lets you create free or xmr-based games, that you can play against your friends or enemies. Ingame chat included.",
+    "description": "Provably fair PvP mini-games on a retro-style site. Create free or XMR-based games to play against friends or enemies, with in-game chat.",
     "added": "2026-10-31",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "moneroc": {
     "name": "moneroc",
@@ -16396,13 +16427,13 @@
     ],
     "country": "US",
     "founded": "2026-04-01",
-    "description": "Comprehensive Monero POS and accounting System. Fully Open Source. XMR referral rewards system. Accept Monero Instantly, without giving up custody.",
+    "description": "Open-source Monero point-of-sale and accounting system with an XMR referral rewards program. Accept Monero instantly without giving up custody.",
     "rating": {
       "average": 1,
       "reviews": 1
     },
     "added": "2026-04-17",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "monerohash-blockchain-explorer": {
     "name": "MoneroHash - Blockchain Explorer",
@@ -17008,9 +17039,9 @@
     ],
     "country": "US",
     "founded": "2009-11-21",
-    "description": "Web hosting, domain registration, web builder, WordPress hosting, anonymous domain registration",
+    "description": "Web hosting, WordPress hosting, a website builder, and standard and anonymous domain registration.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "moodsim": {
     "name": "MoodSIM",
@@ -17327,7 +17358,7 @@
       "reviews": 1
     },
     "added": "2025-05-09",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "nano-pool": {
     "name": "nano pool",
@@ -17628,13 +17659,13 @@
     ],
     "country": "UA",
     "founded": "2025-01-25",
-    "description": "Anonymous exchange/NoKYC, Fast and low-cost exchange.Own liquidity.Telegram/SimpleX support 24/7. Free AML check.",
+    "description": "Anonymous no-KYC exchange with fast, low-cost swaps and its own liquidity. Telegram and SimpleX support 24/7. Free AML check.",
     "rating": {
       "average": 1,
       "reviews": 1
     },
     "added": "2025-10-08",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "newsdemon": {
     "name": "NewsDemon",
@@ -18612,13 +18643,13 @@
     ],
     "country": "US",
     "founded": "2026-06-01",
-    "description": "A privacy-first crypto exchange built for true anonymity. Our Core Features: No KYC Verification, No logs & JavaScript, Own Liquidity Pool",
+    "description": "A privacy-first crypto exchange with no KYC verification, no logs, no JavaScript required and its own liquidity pool.",
     "rating": {
       "average": 1,
       "reviews": 2
     },
     "added": "2026-06-19",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "omamonero": {
     "name": "OmaMonero",
@@ -18908,9 +18939,9 @@
     "javascript": "Optional",
     "country": "CA",
     "founded": "2018-02-11",
-    "description": "The Open Privacy Research Society (Open Privacy for short) is a non-profit Canadian group",
+    "description": "The Open Privacy Research Society (Open Privacy for short) is a Canadian non-profit group.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "open-source-technology-improvement-fund": {
     "name": "Open Source Technology Improvement Fund",
@@ -19032,9 +19063,9 @@
       "Email Not Required"
     ],
     "founded": "2026-08-20",
-    "description": "Spin up your own Monero Shop with 1 click today. Share your QR code to let others find your shop. Sell goods, process orders and receive Monero.",
+    "description": "Spin up your own Monero shop with 1 click. Share your QR code so others can find your shop. Sell goods, process orders and receive Monero.",
     "added": "2026-09-27",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "opentunnel": {
     "name": "Opentunnel",
@@ -19136,9 +19167,9 @@
     ],
     "country": "AE",
     "founded": "2026-06-12",
-    "description": "Non-custodial, no-KYC instant swap service for exchanging into and out of Monero. No account or registration; funds pass straight through with no persistent balance held. Floa",
+    "description": "Non-custodial, no-KYC instant swap service for exchanging into and out of Monero. No account or registration; funds pass straight through with no balance held.",
     "added": "2026-09-08",
-    "updated": "2026-12-14"
+    "updated": "2026-12-18"
   },
   "organic-maps": {
     "name": "Organic Maps",
@@ -19547,9 +19578,9 @@
     "javascript": "Optional",
     "country": "SK",
     "founded": "2017-03-22",
-    "description": "a non-profit informal community to advance building of parallel society, liberty and promoting use of cryptocurrencies",
+    "description": "A non-profit informal community that advances a parallel society, liberty and the use of cryptocurrencies.",
     "added": "2023-09-29",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "parrot-os": {
     "name": "Parrot OS",
@@ -19741,9 +19772,9 @@
       "Email Not Required"
     ],
     "founded": "2026-09-02",
-    "description": "Deepest market data available for $XMR Monero. Synthetization and aggregation for [any asset] charts.",
+    "description": "Deep market data for Monero (XMR), with synthesized and aggregated charts for any asset.",
     "added": "2026-09-12",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "peer-shop": {
     "name": "Peer Shop",
@@ -20945,7 +20976,7 @@
     "kycPolicy": "Guaranteed No KYC",
     "country": "SG",
     "founded": "2024-11-18",
-    "description": "Residential proxies in 200+ countries at a flat $1 per GB. Country, city and ASN targeting, rotating or sticky sessions, HTTP and SOCKS5. Sign up with email or Telegram, no KY",
+    "description": "Residential proxies in 200+ countries at a flat $1 per GB. Country, city and ASN targeting, rotating or sticky sessions, HTTP and SOCKS5. Sign up with email or Telegram.",
     "added": "2026-12-17",
     "updated": "2026-12-17"
   },
@@ -21311,9 +21342,9 @@
     "status": "Admitted",
     "javascript": "None",
     "founded": "2012-02-27",
-    "description": "lightweight and user-friendly desktop operating system built on the rock solid foundation of Debian Linux.",
+    "description": "Lightweight, user-friendly desktop operating system built on Debian Linux.",
     "added": "2026-08-30",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "qloudhost": {
     "name": "QloudHost",
@@ -21549,9 +21580,9 @@
     "javascript": "Optional",
     "country": "US",
     "founded": "2010-01-01",
-    "description": "Affordable and reliable managed IT services and remote support solutions for residential and commercial clients. Specializing in Dell, Sonicwall, Unifi and N-Able products.",
+    "description": "Affordable and reliable managed IT services and remote support for residential and commercial clients. Specializing in Dell, SonicWall, UniFi and N-able products.",
     "added": "2026-02-25",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "rastersec": {
     "name": "Rastersec",
@@ -21620,9 +21651,9 @@
     ],
     "country": "US",
     "founded": "2022-03-11",
-    "description": "No KYC Virtual Private Servers (& RDP), Dedicated Servers & Domains @ Up to 10 Gbit/s",
+    "description": "No-KYC virtual private servers, RDP, dedicated servers and domains, with speeds up to 10 Gbit/s.",
     "added": "2025-06-29",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "rdp-vision": {
     "name": "Rdp.Vision",
@@ -22074,9 +22105,9 @@
     "javascript": "None",
     "country": "RU",
     "founded": "2018-08-27",
-    "description": "Product designer creating user interfaces, transit maps, logos, and promotional material",
+    "description": "Product designer creating user interfaces, transit maps, logos and promotional material.",
     "added": "2024-09-28",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "rowwarden": {
     "name": "RowWarden",
@@ -24017,9 +24048,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2014-10-21",
-    "description": "Get Real and Virtual Phone Numbers from 60+ Countries \u2014 Instant SMS, High Success Rate, No SIM Needed",
+    "description": "Real and virtual phone numbers from 60+ countries, with instant SMS, a high success rate and no SIM needed.",
     "added": "2026-09-21",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "snapswap-io": {
     "name": "SnapSwap.io",
@@ -24198,13 +24229,13 @@
       "API Available"
     ],
     "founded": "2026-04-07",
-    "description": "Get a No-KYC debit card (EURO & USD) in seconds with just your email. Works worldwide with Apple Pay, Google Pay, and 3D Secure. Now featuring eSIMs for 150+ countries.",
+    "description": "Get a no-KYC debit card (EUR and USD) in seconds with just your email. Works worldwide with Apple Pay, Google Pay and 3D Secure. Also offers eSIMs for 150+ countries.",
     "rating": {
       "average": 3.4,
       "reviews": 15
     },
     "added": "2026-04-09",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "sorn": {
     "name": "SORN",
@@ -24378,9 +24409,9 @@
     "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
     "status": "Admitted",
     "founded": "2026-07-01",
-    "description": "this wallet isn't on here either big fan of monerica btw",
+    "description": "Open-source, self-custody light wallet for Monero, Bitcoin, Ethereum and DAI on mobile and desktop. One seed for every asset, with Tor built in.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-18"
   },
   "spinatoshi": {
     "name": "Spinatoshi",
@@ -24629,9 +24660,9 @@
     ],
     "country": "US",
     "founded": "2023-08-19",
-    "description": "Premium residential, budget residential, static residential, datacenter proxy, and LTE proxy",
+    "description": "Premium residential, budget residential, static residential, datacenter and LTE proxies.",
     "added": "2025-12-03",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "sshwap": {
     "name": "sshwap",
@@ -24897,9 +24928,9 @@
     "status": "Admitted",
     "country": "DE",
     "founded": "2026-05-05",
-    "description": "Group buy: access to top paid investing groups & newsletters for a fraction of the original price",
+    "description": "Group buys that give access to top paid investing groups and newsletters for a fraction of the original price.",
     "added": "2026-05-08",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "stop1984": {
     "name": "Stop1984",
@@ -25218,9 +25249,9 @@
       "Email Not Required"
     ],
     "founded": "2026-11-03",
-    "description": "Aggregator compares live offers from 9 instant exchanges by amount received after fees. Not an exchange; no account, no wallet connection, never holds funds. KYC varies by pro",
+    "description": "Aggregator that compares live offers from 9 instant exchanges by amount received after fees. Not an exchange: no account, no wallet connection, never holds funds.",
     "added": "2026-11-13",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "swapmonero": {
     "name": "SwapMonero",
@@ -26277,9 +26308,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2018-11-18",
-    "description": "Harm reduction, Risk mitigation, Personal Safety",
+    "description": "Harm reduction, risk mitigation and personal safety information for drug users.",
     "added": "2026-11-03",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "the-monero-book": {
     "name": "The Monero Book",
@@ -26363,9 +26394,9 @@
     "status": "Admitted",
     "country": "US",
     "founded": "2023-05-03",
-    "description": "Envisions a future where money can not be controlled or manipulated by any person, institution, or nation",
+    "description": "Envisions a future where money cannot be controlled or manipulated by any person, institution or nation.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "the-privacy-dad": {
     "name": "The Privacy Dad",
@@ -26393,9 +26424,9 @@
     "status": "Admitted",
     "country": "US",
     "founded": "2016-12-15",
-    "description": "Devoted to weaving community with people from all walks of life who share an interest in the exploration of altered states of consciousness",
+    "description": "A community for people from all walks of life who share an interest in exploring altered states of consciousness.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "the-rage": {
     "name": "The Rage",
@@ -26755,11 +26786,17 @@
     "name": "TradeGuard",
     "slug": "tradeguard",
     "profileUrl": "https://monerica.com/site/tradeguard",
+    "website": "https://tgxmr.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://tradegunm5bhwvgyoufxu5jsy656zsycdzylwecba752mzjw6qdl33ad.onion/"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Fixed",
@@ -26770,9 +26807,9 @@
       "Owns Physical Servers"
     ],
     "founded": "2026-08-05",
-    "description": "Private XMR Escrow & Anonymous Crypto Swaps Trade with Confidence. Swap with Privacy",
+    "description": "Private XMR escrow and anonymous crypto swaps.",
     "added": "2026-12-17",
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "tradingview-monero-u-s-dollar": {
     "name": "TradingView - MONERO / U.S. DOLLAR",
@@ -27138,9 +27175,9 @@
     "javascript": "Optional",
     "country": "US",
     "founded": "2014-09-17",
-    "description": "A 501(c)(3) non-profit organization that provides free and open services that help people evade censorship and protect their right to privacy",
+    "description": "A 501(c)(3) non-profit organization that provides free and open services that help people evade censorship and protect their right to privacy.",
     "added": "2024-11-04",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "unshackled": {
     "name": "Unshackled",
@@ -27328,9 +27365,9 @@
       "Account Not Required"
     ],
     "founded": "2025-01-02",
-    "description": "Offers XMR to anything without KYC. Literally anything. CashApp/other fiats, 100+ Cryptos, Discord Products, Telegram Products, Mullvad B4U & more being added daily.",
+    "description": "Swaps XMR to almost anything without KYC: Cash App and other fiat options, 100+ cryptocurrencies, Discord and Telegram products, Mullvad and more.",
     "added": "2026-05-28",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "uthrive-labs": {
     "name": "uThrive Labs",
@@ -28301,9 +28338,9 @@
       "Account Not Required"
     ],
     "founded": "2006-10-04",
-    "description": "Specializes in the analysis and publication of large datasets of censored or otherwise restricted official materials involving war, spying and corruption",
+    "description": "Specializes in the analysis and publication of large datasets of censored or otherwise restricted official materials involving war, spying and corruption.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "wikipedia-monero": {
     "name": "Wikipedia - Monero",
@@ -28920,9 +28957,9 @@
     "subcategory": "Reddit",
     "categoryUrl": "https://monerica.com/communities/reddit",
     "status": "Admitted",
-    "description": "Discuss price movements, market dynamics, news, and trades involving Monero here",
+    "description": "A place to discuss price movements, market dynamics, news and trades involving Monero.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "xmr-shop-eth": {
     "name": "xmr-shop.eth",
@@ -29173,9 +29210,9 @@
       "other": "18+"
     },
     "founded": "2021-02-05",
-    "description": "Theoretically anonymous poker tables that exclusively use Monero. No limit Texas Hold 'Em You can choose from one of the set stakes or rent a private server. Low rakes of 1%",
+    "description": "Theoretically anonymous poker tables that use only Monero. No-limit Texas Hold 'Em: choose one of the set stakes or rent a private server, with low rakes.",
     "added": "2023-11-15",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "xmr-pw": {
     "name": "XMR.pw",
@@ -29197,13 +29234,13 @@
       "Email Not Required"
     ],
     "founded": "2026-01-07",
-    "description": "Monero Mining pool with p2pool and solo mode, realtime dashboard, AI support agent",
+    "description": "Monero mining pool with P2Pool and solo modes, a real-time dashboard and an AI support agent.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2026-01-07",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "xmr-sarl-sports-betting-and-casino": {
     "name": "XMR.sarl | Sports Betting & Casino",
@@ -29393,9 +29430,9 @@
     ],
     "country": "US",
     "founded": "2026-11-01",
-    "description": "The Monero micropayment imageboard",
+    "description": "The Monero micropayment imageboard.",
     "added": "2026-11-01",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "xmrchat": {
     "name": "XMRChat",
@@ -29481,9 +29518,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2021-11-13",
-    "description": "XMRig for Android App uses android arm/x86 version of XMRig to run on mobile (for Android)",
+    "description": "This Android app uses the Android arm and x86 versions of XMRig to run on mobile devices.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "xmrig-proxy": {
     "name": "XMRig Proxy",
@@ -29496,9 +29533,9 @@
     "status": "Admitted",
     "javascript": "Optional",
     "founded": "2016-09-15",
-    "description": "Extremely high-performance CryptoNote stratum protocol proxy. Works with any pool and any miner with nicehash support.",
+    "description": "Extremely high-performance CryptoNote stratum protocol proxy. Works with any pool and any miner with NiceHash support.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "xmrlottery": {
     "name": "XMRLottery",
@@ -29857,9 +29894,9 @@
     ],
     "country": "RU",
     "founded": "2023-06-17",
-    "description": "Exchange xmr and receive funds from legal exchange, fast swaps, loyalty programm (more swaps lower fees) in aml trigger return to the sender's address",
+    "description": "Exchange XMR and receive funds from legal exchanges. Fast swaps and a loyalty program: more swaps, lower fees. On an AML trigger, funds return to the sender's address.",
     "added": "2026-09-09",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "yewtu-be": {
     "name": "Yewtu.be",
@@ -30106,9 +30143,9 @@
     "categoryUrl": "https://monerica.com/education/e-books",
     "status": "Admitted",
     "founded": "2014-06-12",
-    "description": "A technical guide to a private digital currency for beginners, amateurs, and experts",
+    "description": "A technical guide to a private digital currency, for beginners, amateurs and experts.",
     "added": "2022-06-22",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "zero-xmr": {
     "name": "zero-xmr",

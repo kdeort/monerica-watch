@@ -4,7 +4,31 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:43:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:43:14 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] AnonGiftCards — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/anongiftcards</link>
+      <description>Category: Cards › Gift Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">anongiftcards-NEW_LISTING-2026-12-18T03:43:14Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] CryptoPostage.xyz — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/cryptopostage-xyz</link>
+      <description>Category: Businesses › Postage &amp; Shipping Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">cryptopostage-xyz-NEW_LISTING-2026-12-18T03:43:14Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] eigenwallet — KYC policy changed: Not Stated → Guaranteed No KYC</title>
+      <link>https://monerica.com/site/eigenwallet</link>
+      <description>Category: Exchanges › Atomic Swaps | KYC policy changed: Not Stated → Guaranteed No KYC</description>
+      <guid isPermaLink="false">eigenwallet-KYC_CHANGE-2026-12-18T03:43:14Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] TradeGuard — Status changed: Scam → Verified</title>
+      <link>https://monerica.com/site/tradeguard</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Scam → Verified</description>
+      <guid isPermaLink="false">tradeguard-STATUS_CHANGE-2026-12-18T03:43:14Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] Beluga — Status changed: Admitted → Questionable</title>
       <link>https://monerica.com/site/beluga</link>
@@ -220,30 +244,6 @@
       <link>https://monerica.com/site/ironbalkans</link>
       <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Questionable</description>
       <guid isPermaLink="false">ironbalkans-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] KernelVPS — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/kernelvps</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">kernelvps-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Legionbox — Status changed: Admitted → Questionable</title>
-      <link>https://monerica.com/site/legionbox</link>
-      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Questionable</description>
-      <guid isPermaLink="false">legionbox-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] LitePay — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/litepay</link>
-      <description>Category: Merchant Services › Integrations | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">litepay-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MACH Engineering Monero Pool — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/mach-engineering-monero-pool</link>
-      <description>Category: Mining › Pools | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">mach-engineering-monero-pool-NEW_LISTING-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

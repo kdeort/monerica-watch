@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-18T03:43:14Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AnonGiftCards",
+    "slug": "anongiftcards",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/anongiftcards",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-18T03:43:14Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "CryptoPostage.xyz",
+    "slug": "cryptopostage-xyz",
+    "category": "Businesses \u203a Postage & Shipping Services",
+    "profileUrl": "https://monerica.com/site/cryptopostage-xyz",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-18T03:43:14Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "eigenwallet",
+    "slug": "eigenwallet",
+    "category": "Exchanges \u203a Atomic Swaps",
+    "profileUrl": "https://monerica.com/site/eigenwallet",
+    "detail": "KYC policy changed: Not Stated \u2192 Guaranteed No KYC"
+  },
+  {
+    "timestamp": "2026-12-18T03:43:14Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "TradeGuard",
+    "slug": "tradeguard",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/tradeguard",
+    "detail": "Status changed: Scam \u2192 Verified"
+  },
+  {
     "timestamp": "2026-12-17T21:43:47Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1958,45 +1998,5 @@
     "category": "Businesses \u203a Gambling",
     "profileUrl": "https://monerica.com/site/plinko-xmr",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-01T13:52:00Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Vpster",
-    "slug": "vpster",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/vpster",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-01T01:11:04Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Beluga",
-    "slug": "beluga",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/beluga",
-    "detail": "Status changed: Questionable \u2192 Admitted"
-  },
-  {
-    "timestamp": "2026-12-01T01:11:04Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "NorthHost",
-    "slug": "northhost",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/northhost",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-01T01:11:04Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Pryvero.net",
-    "slug": "pryvero-net",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/pryvero-net",
-    "detail": "Status changed: Verified \u2192 Scam"
   }
 ]
