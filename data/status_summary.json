@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-18T21:22:06Z",
+  "generated": "2026-12-19T03:22:06Z",
   "total": 1512,
-  "verified": 291,
-  "admitted": 1058,
-  "questionable": 91,
-  "scam": 72,
+  "verified": 290,
+  "admitted": 1057,
+  "questionable": 92,
+  "scam": 73,
   "no_kyc": 419,
   "tor_enabled": 153,
   "active_warnings": [
+    {
+      "name": "aaprivacy",
+      "slug": "aaprivacy",
+      "profileUrl": "https://monerica.com/site/aaprivacy",
+      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "Axon",
+      "slug": "axon",
+      "profileUrl": "https://monerica.com/site/axon",
+      "category": "Businesses \u203a AI Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-19"
+    },
     {
       "name": "El Capo",
       "slug": "el-capo",
@@ -485,26 +505,6 @@
       "category": "Businesses \u203a Precious Metals",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "BTC Mints",
-      "slug": "btc-mints",
-      "profileUrl": "https://monerica.com/site/btc-mints",
-      "category": "Businesses \u203a Precious Metals",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-13"
-    },
-    {
-      "name": "Bull Miners",
-      "slug": "bull-miners",
-      "profileUrl": "https://monerica.com/site/bull-miners",
-      "category": "Businesses \u203a Electronics/ Computer Hardware",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-13"
     }

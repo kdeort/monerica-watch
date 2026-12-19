@@ -430,19 +430,23 @@
     "name": "aaprivacy",
     "slug": "aaprivacy",
     "profileUrl": "https://monerica.com/site/aaprivacy",
-    "website": "https://aaprivacy.com/",
     "category": "Web Hosting",
     "subcategory": "Offshore & Privacy Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/offshore",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "tags": [
       "DMCA Ignored"
     ],
     "founded": "2026-11-29",
     "description": "Offshore VPS, dedicated servers, GPU compute and storage in eight jurisdictions, with no-KYC signup, DMCA-ignored hosting and fast server deployment.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-19"
   },
   "abdullah-khan": {
     "name": "Abdullah Khan",
@@ -1850,7 +1854,7 @@
     "category": "Businesses",
     "subcategory": "AI Services",
     "categoryUrl": "https://monerica.com/businesses/ai-services",
-    "status": "Verified",
+    "status": "Questionable",
     "javascript": "Optional",
     "tags": [
       "Account Not Required",
@@ -1859,7 +1863,7 @@
     "founded": "2026-07-30",
     "description": "One key for all AI models: Claude, GPT, GLM, DeepSeek (Uncensored) and more, starting at $20/month. No account needed.",
     "added": "2026-08-19",
-    "updated": "2026-12-13"
+    "updated": "2026-12-19"
   },
   "azura": {
     "name": "Azura",
@@ -4806,7 +4810,7 @@
     "founded": "2026-12-02",
     "description": "Free XMR price chart built only from peer-to-peer markets (Bisq, Haveno, BasicSwap, eigenwallet) with open-offer depth, no exchange data, a no-JS view and a Tor mirror.",
     "added": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-19"
   },
   "checki2p": {
     "name": "CheckI2P",
@@ -28075,7 +28079,7 @@
     "founded": "2026-07-12",
     "description": "Uncensored AI chat, coding agent and CLI, API with 524k context, image generation and editing, and an MCP server for developers.",
     "added": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-19"
   },
   "w3bs3c": {
     "name": "W3BS3C",

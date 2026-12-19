@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:31:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:38:46 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] aaprivacy — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/aaprivacy</link>
+      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">aaprivacy-STATUS_CHANGE-2026-12-19T03:38:46Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] aaprivacy — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/aaprivacy</link>
+      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">aaprivacy-WARNING_ADDED-2026-12-19T03:38:46Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Axon — Status changed: Verified → Questionable</title>
+      <link>https://monerica.com/site/axon</link>
+      <description>Category: Businesses › AI Services | Status changed: Verified → Questionable</description>
+      <guid isPermaLink="false">axon-STATUS_CHANGE-2026-12-19T03:38:46Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] P1rateProxy — Status changed: Admitted → Verified</title>
       <link>https://monerica.com/site/p1rateproxy</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/aaprivacy</link>
       <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">aaprivacy-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] aloprivacy — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/aloprivacy</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">aloprivacy-NEW_LISTING-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] ByFiswap — Status changed: Questionable → Scam</title>
-      <link>https://monerica.com/site/byfiswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Questionable → Scam</description>
-      <guid isPermaLink="false">byfiswap-STATUS_CHANGE-2026-12-15T13:39:09Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] ByFiswap — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/byfiswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">byfiswap-WARNING_ADDED-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

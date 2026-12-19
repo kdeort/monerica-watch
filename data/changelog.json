@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-19T03:38:46Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "aaprivacy",
+    "slug": "aaprivacy",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/aaprivacy",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-19T03:38:46Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "aaprivacy",
+    "slug": "aaprivacy",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/aaprivacy",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-19T03:38:46Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Axon",
+    "slug": "axon",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/axon",
+    "detail": "Status changed: Verified \u2192 Questionable"
+  },
+  {
     "timestamp": "2026-12-18T21:31:08Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Mining \u203a Pools",
     "profileUrl": "https://monerica.com/site/monero-ocean",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-01T19:46:10Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "BuyVM",
-    "slug": "buyvm",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/buyvm",
-    "detail": "Added to directory (Status: Admitted, KYC: Mandatory KYC)"
-  },
-  {
-    "timestamp": "2026-12-01T19:46:10Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Pryvero.net",
-    "slug": "pryvero-net",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/pryvero-net",
-    "detail": "Status changed: Scam \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-12-01T13:52:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SealedIn",
-    "slug": "sealedin",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/sealedin",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]
