@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-19T16:26:31Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AgoraSwap",
+    "slug": "agoraswap",
+    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
+    "profileUrl": "https://monerica.com/site/agoraswap",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-19T16:26:31Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Veil",
+    "slug": "veil",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/veil",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-19T16:26:31Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Xendris",
+    "slug": "xendris",
+    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+    "profileUrl": "https://monerica.com/site/xendris",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-19T16:26:31Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Anna's Archive",
+    "slug": "anna-s-archive",
+    "category": "Non-Profits \u203a Knowledge",
+    "profileUrl": "https://monerica.com/site/anna-s-archive",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
     "timestamp": "2026-12-19T03:38:46Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1958,45 +1998,5 @@
     "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
     "profileUrl": "https://monerica.com/site/bitfinex",
     "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-02T01:36:21Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "MoneroOcean",
-    "slug": "moneroocean",
-    "category": "Mining \u203a Pools",
-    "profileUrl": "https://monerica.com/site/moneroocean",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-02T01:36:21Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Z\u00e9 Carioca",
-    "slug": "ze-carioca",
-    "category": "Non-Profits \u203a Individuals",
-    "profileUrl": "https://monerica.com/site/ze-carioca",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-02T01:36:21Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "HupExchange",
-    "slug": "hupexchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/hupexchange",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-02T01:36:21Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Ocean",
-    "slug": "monero-ocean",
-    "category": "Mining \u203a Pools",
-    "profileUrl": "https://monerica.com/site/monero-ocean",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]

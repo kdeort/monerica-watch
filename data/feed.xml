@@ -4,7 +4,31 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:24:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:26:31 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] AgoraSwap — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/agoraswap</link>
+      <description>Category: Exchanges › Peer-to-Peer Exchanges | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">agoraswap-NEW_LISTING-2026-12-19T16:26:31Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Veil — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/veil</link>
+      <description>Category: Businesses › AI Services | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">veil-STATUS_CHANGE-2026-12-19T16:26:31Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Xendris — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/xendris</link>
+      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">xendris-NEW_LISTING-2026-12-19T16:26:31Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Anna&#x27;s Archive — Removed from directory (was Verified)</title>
+      <link>https://monerica.com/site/anna-s-archive</link>
+      <description>Category: Non-Profits › Knowledge | Removed from directory (was Verified)</description>
+      <guid isPermaLink="false">anna-s-archive-REMOVED_LISTING-2026-12-19T16:26:31Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] aaprivacy — Status changed: Admitted → Scam</title>
       <link>https://monerica.com/site/aaprivacy</link>
@@ -220,30 +244,6 @@
       <link>https://monerica.com/site/archon-systems</link>
       <description>Category: Businesses › IT Services | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">archon-systems-REMOVED_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Catbox — Removed from directory (was Verified)</title>
-      <link>https://monerica.com/site/catbox</link>
-      <description>Category: Non-Profits › Technologies | Removed from directory (was Verified)</description>
-      <guid isPermaLink="false">catbox-REMOVED_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Devices — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-devices</link>
-      <description>Category: Businesses › Monero Merchandise &amp; Hardware | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-devices-REMOVED_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero Observer Lounge — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-observer-lounge</link>
-      <description>Category: Communities › Forums | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-observer-lounge-REMOVED_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] aaprivacy — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/aaprivacy</link>
-      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">aaprivacy-NEW_LISTING-2026-12-15T13:39:09Z</guid>
     </item>
   </channel>
 </rss>

@@ -727,6 +727,24 @@
     "added": "2026-09-17",
     "updated": "2026-12-13"
   },
+  "agoraswap": {
+    "name": "AgoraSwap",
+    "slug": "agoraswap",
+    "profileUrl": "https://monerica.com/site/agoraswap",
+    "website": "https://www.agoraswap.app",
+    "category": "Exchanges",
+    "subcategory": "Peer-to-Peer Exchanges",
+    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "None",
+    "founded": "2026-12-14",
+    "description": "Haveno instance for buying and selling XMR P2P.",
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
+  },
   "airvpn": {
     "name": "AirVPN",
     "slug": "airvpn",
@@ -1165,28 +1183,6 @@
       "reviews": 1
     },
     "added": "2022-06-22",
-    "updated": "2026-12-13"
-  },
-  "anna-s-archive": {
-    "name": "Anna's Archive",
-    "slug": "anna-s-archive",
-    "profileUrl": "https://monerica.com/site/anna-s-archive",
-    "website": "https://annas-archive.gl",
-    "category": "Non-Profits",
-    "subcategory": "Knowledge",
-    "categoryUrl": "https://monerica.com/non-profits/knowledge",
-    "status": "Verified",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required"
-    ],
-    "founded": "2022-11-19",
-    "description": "Open-source, open-data shadow library and search engine mirroring Library Genesis, Sci-Hub, Z-Library and more for books and papers.",
-    "rating": {
-      "average": 5,
-      "reviews": 1
-    },
-    "added": "2023-09-12",
     "updated": "2026-12-13"
   },
   "annihilator": {
@@ -19521,11 +19517,11 @@
     "founded": "2025-12-01",
     "description": "Privacy-focused hosting with servers in Finland and Switzerland. Shared, WordPress, VPS, and dedicated servers, plus domains. Email-only signup, no KYC.",
     "rating": {
-      "average": 5,
-      "reviews": 2
+      "average": 4.3,
+      "reviews": 3
     },
     "added": "2026-07-08",
-    "updated": "2026-12-13"
+    "updated": "2026-12-19"
   },
   "pago": {
     "name": "Pago",
@@ -19900,8 +19896,8 @@
     "founded": "2024-02-23",
     "description": "Instant crypto swap service supporting 1000+ coins, with fixed and floating rates, own liquidity and an optional-JavaScript site, plus a Tor onion mirror.",
     "rating": {
-      "average": 5,
-      "reviews": 7
+      "average": 4.9,
+      "reviews": 8
     },
     "added": "2025-01-22",
     "updated": "2026-12-13"
@@ -19986,7 +19982,7 @@
     "founded": "2018-12-03",
     "description": "PHP source code encoder and licensing tool with loader-based and loaderless protection for PHP 5, 7 and 8, on Windows, Linux and macOS.",
     "added": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-19"
   },
   "phreeli": {
     "name": "Phreeli",
@@ -27620,7 +27616,7 @@
     "category": "Businesses",
     "subcategory": "AI Services",
     "categoryUrl": "https://monerica.com/businesses/ai-services",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Rare KYC",
     "javascript": "Required",
     "restrictions": {
@@ -27644,7 +27640,7 @@
     "founded": "2026-11-26",
     "description": "Uncensored and abliterated open-weight AI models via chat and an OpenAI/Anthropic-compatible API, with prepaid credit, Tor onion access and no stored prompts.",
     "added": "2026-12-11",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "veilrack": {
     "name": "VeilRack",
@@ -28665,6 +28661,30 @@
     "description": "To help foster the growth and adoption of cryptocurrency by building blockchain services and hosting crypto events for the community.",
     "added": "2022-06-28",
     "updated": "2026-12-13"
+  },
+  "xendris": {
+    "name": "Xendris",
+    "slug": "xendris",
+    "profileUrl": "https://monerica.com/site/xendris",
+    "website": "https://Xendris.com",
+    "category": "Exchanges",
+    "subcategory": "Centralized Exchanges (Account Required)",
+    "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "liquidity": "Own & Third-Party",
+    "rates": "Fixed",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
+    "tags": [
+      "API Available"
+    ],
+    "founded": "2026-10-27",
+    "description": "Spot crypto exchange with an order book, AMM liquidity pools, one-step swaps, fixed savings, on-chain staking, an API and a proof of reserves page.",
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
   },
   "xeovo": {
     "name": "Xeovo",
