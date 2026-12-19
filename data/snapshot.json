@@ -2453,6 +2453,12 @@
     "slug": "biscuit-wallet",
     "profileUrl": "https://monerica.com/site/biscuit-wallet",
     "website": "https://biscuitwallet.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://biscuit6qpejzxfr7us7oibhjasvrozfeno7xonffzzoj4lmw6o3kbyd.onion/"
+      }
+    ],
     "category": "Wallets",
     "subcategory": "Desktop Wallets",
     "categoryUrl": "https://monerica.com/wallets/desktop-wallets",
@@ -2466,7 +2472,7 @@
     "founded": "2026-09-27",
     "description": "Private, open-source desktop wallet for Monero, Bitcoin and other coins, forked from Feather Wallet. Built-in Tor, no-KYC swaps and atomic swaps, with no account.",
     "added": "2026-10-10",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "bisq": {
     "name": "Bisq",
@@ -8958,7 +8964,7 @@
     "founded": "2026-05-08",
     "description": "VPN with WireGuard, AmneziaWG, VLESS and Shadowsocks configs delivered in a Telegram bot, with QR codes, DPI-resistant protocols and a free 3-day trial.",
     "added": "2026-12-12",
-    "updated": "2026-12-17"
+    "updated": "2026-12-19"
   },
   "freiexchange": {
     "name": "FreiExchange",
@@ -12849,6 +12855,22 @@
     "description": "Official shop for Ledger hardware wallets, including Nano, Flex and Stax devices, for offline storage of crypto. Ledger devices can secure Monero (XMR).",
     "added": "2022-06-22",
     "updated": "2026-12-13"
+  },
+  "ledgersim": {
+    "name": "LedgerSim",
+    "slug": "ledgersim",
+    "profileUrl": "https://monerica.com/site/ledgersim",
+    "website": "https://ledgersim.com/",
+    "category": "Phone & SMS",
+    "subcategory": "eSIMs & SIM Cards",
+    "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "founded": "2026-11-27",
+    "description": "Prepaid travel eSIMs for countries, regions and worldwide, delivered by email in minutes. Data plans for 150+ destinations, no account or ID needed.",
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
   },
   "legionbox": {
     "name": "Legionbox",
@@ -17102,6 +17124,25 @@
     "description": "Free, open-source federated E2EE messenger with no phone number or email: the account is a key you own. Includes Morok Mail (@morok.email aliases).",
     "added": "2026-09-13",
     "updated": "2026-12-13"
+  },
+  "morphit": {
+    "name": "Morphit",
+    "slug": "morphit",
+    "profileUrl": "https://monerica.com/site/morphit",
+    "website": "https://morphit.io/en",
+    "category": "Exchanges",
+    "subcategory": "Peer-to-Peer Exchanges",
+    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "javascript": "Required",
+    "restrictions": {
+      "tor": "Allowed"
+    },
+    "description": "Open-source peer-to-peer board for buying and selling Monero, Bitcoin and more. Non-custodial with no escrow; trades are arranged in end-to-end encrypted chat.",
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
   },
   "motiv-ngo": {
     "name": "Motiv NGO",
@@ -22840,8 +22881,8 @@
     "founded": "2021-07-18",
     "description": "Anonymous VPS, cloud and dedicated servers plus web hosting in the Netherlands, Germany, Finland, the USA, Canada and Singapore.",
     "rating": {
-      "average": 4.4,
-      "reviews": 10
+      "average": 4.5,
+      "reviews": 11
     },
     "added": "2023-09-12",
     "updated": "2026-12-13"
@@ -23731,7 +23772,7 @@
     "founded": "2026-08-24",
     "description": "SimpleX Chat's official name service. Register a short .simplex name that points to your SimpleX channel and contact address, held by a wallet only you control.",
     "added": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-19"
   },
   "simplified-privacy": {
     "name": "Simplified Privacy",
@@ -26686,7 +26727,7 @@
     "founded": "2026-04-16",
     "description": "NVMe cloud VPS hosting in the UK, Germany, France and the USA, plus bare-metal dedicated servers across 16 hubs, with full root access and no ID documents on standard orders.",
     "added": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-19"
   },
   "tokensfund": {
     "name": "Tokensfund",

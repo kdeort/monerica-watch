@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 19 Dec 2026 16:26:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:49:23 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] LedgerSim — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/ledgersim</link>
+      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">ledgersim-NEW_LISTING-2026-12-19T20:49:23Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Morphit — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/morphit</link>
+      <description>Category: Exchanges › Peer-to-Peer Exchanges | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">morphit-NEW_LISTING-2026-12-19T20:49:23Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AgoraSwap — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/agoraswap</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/swapking</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">swapking-NEW_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] VelshoCards — KYC policy changed: Guaranteed No KYC → Not Stated</title>
-      <link>https://monerica.com/site/velshocards</link>
-      <description>Category: Cards › Reloadable Cards | KYC policy changed: Guaranteed No KYC → Not Stated</description>
-      <guid isPermaLink="false">velshocards-KYC_CHANGE-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Archon Systems — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/archon-systems</link>
-      <description>Category: Businesses › IT Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">archon-systems-REMOVED_LISTING-2026-12-16T08:19:35Z</guid>
     </item>
   </channel>
 </rss>
