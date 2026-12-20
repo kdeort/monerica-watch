@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-20T16:43:10Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "KOVX",
+    "slug": "kovx",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/kovx",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-20T16:43:10Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MoneroHaven",
+    "slug": "monerohaven",
+    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
+    "profileUrl": "https://monerica.com/site/monerohaven",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-20T03:23:12Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1978,25 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/temst",
     "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "VeilRack",
-    "slug": "veilrack",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/veilrack",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Zenkoral",
-    "slug": "zenkoral",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/zenkoral",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]

@@ -12321,6 +12321,39 @@
     "added": "2026-03-19",
     "updated": "2026-12-20"
   },
+  "kovx": {
+    "name": "KOVX",
+    "slug": "kovx",
+    "profileUrl": "https://monerica.com/site/kovx",
+    "website": "https://kovx.cc",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "rates": "Fixed & Float",
+    "javascript": "Required",
+    "restrictions": {
+      "countriesNotServed": [
+        "CU",
+        "IR",
+        "KP",
+        "SY"
+      ],
+      "vpn": "Allowed",
+      "other": "Crypto only; no fiat deposits or payouts."
+    },
+    "tags": [
+      "Account Not Required",
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-13",
+    "description": "Noncustodial swap aggregator comparing live quotes from several liquidity providers, with fixed and floating rates, 860+ coins and direct payouts to your own wallet.",
+    "added": "2026-12-20",
+    "updated": "2026-12-20"
+  },
   "kpowbit-exchange": {
     "name": "KpowBIT Exchange",
     "slug": "kpowbit-exchange",
@@ -14131,7 +14164,7 @@
     "founded": "2026-09-21",
     "description": "Instant exchange for Monero, Bitcoin and other coins across networks at a fixed or floating rate. No account needed, and every order can be tracked.",
     "added": "2026-12-13",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "mentality-cloud-services": {
     "name": "Mentality Cloud Services",
@@ -16501,6 +16534,40 @@
     "founded": "2014-10-28",
     "description": "Monero (XMR) blockchain explorer from the MoneroHash mining pool showing the mempool, blocks and transactions, with a tx pusher, key image checker and output key checker.",
     "added": "2025-12-15",
+    "updated": "2026-12-20"
+  },
+  "monerohaven": {
+    "name": "MoneroHaven",
+    "slug": "monerohaven",
+    "profileUrl": "https://monerica.com/site/monerohaven",
+    "website": "https://monerohaven.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://xmrhaven7hgzpprd3jnr4kjl2voqmhvepwj2xvh6ve6765cirtn4n2ad.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Peer-to-Peer Exchanges",
+    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Fixed & Float",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-14",
+    "description": "P2P marketplace to buy and sell Monero with escrow, listings by country and payment method, 0% maker fee promotions, a Tor mirror, an API and no logs or analytics.",
+    "added": "2026-12-20",
     "updated": "2026-12-20"
   },
   "monerokon": {
@@ -21117,7 +21184,7 @@
     "founded": "2026-02-17",
     "description": "Residential, static ISP, datacenter and rotating IPv6 proxies in 195 countries over HTTP(S) and SOCKS5, with sub-users and a reseller API.",
     "added": "2026-12-13",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "proxypagos": {
     "name": "ProxyPagos",
@@ -21752,7 +21819,7 @@
       "API Available",
       "Owns Physical Servers"
     ],
-    "country": "US",
+    "country": "FR",
     "founded": "2022-03-11",
     "description": "No-KYC virtual private servers, RDP, dedicated servers and domains, with speeds up to 10 Gbit/s.",
     "added": "2025-06-29",
@@ -24802,7 +24869,7 @@
     "founded": "2026-10-28",
     "description": "Domain registrar for .com, .net, .org, .ai, .xyz, .dev and 440 endings, with guest checkout, free WHOIS privacy, instant DNS and an API for developers and AI agents.",
     "added": "2026-12-19",
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   "stack-wallet": {
     "name": "Stack Wallet",
