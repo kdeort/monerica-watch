@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-20T21:00:24Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AliBitress",
+    "slug": "alibitress",
+    "category": "Businesses \u203a Proxy Shopping",
+    "profileUrl": "https://monerica.com/site/alibitress",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-20T16:43:10Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1988,15 +1998,5 @@
     "category": "Businesses \u203a Food & Drink (In Person)",
     "profileUrl": "https://monerica.com/site/scarlet-thistle-farm",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "TEMST",
-    "slug": "temst",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/temst",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
   }
 ]

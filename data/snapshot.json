@@ -903,6 +903,27 @@
     "added": "2022-06-22",
     "updated": "2026-12-20"
   },
+  "alibitress": {
+    "name": "AliBitress",
+    "slug": "alibitress",
+    "profileUrl": "https://monerica.com/site/alibitress",
+    "website": "https://www.alibitress.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://alibitpuettxabwjdroplsyoisxynperynpts4n3jiwqqjhw3r7h75qd.onion"
+      }
+    ],
+    "category": "Businesses",
+    "subcategory": "Proxy Shopping",
+    "categoryUrl": "https://monerica.com/businesses/proxy-shopping",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2022-07-17",
+    "description": "Proxy buyer for AliExpress, eBay and Amazon. Paste a product link, see the price with shipping and import tax, and the item is bought and sent to you. Guest checkout.",
+    "added": "2026-12-20",
+    "updated": "2026-12-20"
+  },
   "alkaline": {
     "name": "Alkaline",
     "slug": "alkaline",
@@ -16751,7 +16772,7 @@
     "founded": "2026-12-08",
     "description": "Private marketplace for goods, services and digital products with automatic escrow and buyer and seller protection.",
     "added": "2026-12-13",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "moneropostage": {
     "name": "Moneropostage",
@@ -22209,7 +22230,7 @@
     "founded": "2026-12-10",
     "description": "Residential, mobile, ISP and datacenter proxies in 200+ countries, sold per GB with credit that never expires, plus speed and day based datacenter, ISP and IPv6 plans.",
     "added": "2026-12-13",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "rimgo": {
     "name": "Rimgo",
@@ -25530,7 +25551,7 @@
     "founded": "2026-12-06",
     "description": "Non-custodial Telegram bot comparing live swap routes from Trocador and ChangeNOW for XMR, BTC, ETH, LTC, SOL, ZEC, USDT and USDC. Shows provider KYC ratings.",
     "added": "2026-12-06",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "swapped": {
     "name": "Swapped",
