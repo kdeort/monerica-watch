@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 19 Dec 2026 20:49:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:23:12 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Haul Ledger — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/haul-ledger</link>
+      <description>Category: Businesses › Digital Goods/ Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">haul-ledger-NEW_LISTING-2026-12-20T03:23:12Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] StableDomains — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/stabledomains</link>
+      <description>Category: Web Hosting › Domains &amp; DNS | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">stabledomains-NEW_LISTING-2026-12-20T03:23:12Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] xmrhop — KYC policy changed: Rare KYC → Guaranteed No KYC</title>
+      <link>https://monerica.com/site/xmrhop</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Rare KYC → Guaranteed No KYC</description>
+      <guid isPermaLink="false">xmrhop-KYC_CHANGE-2026-12-20T03:23:12Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] LedgerSim — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/ledgersim</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/kyc-fail</link>
       <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">kyc-fail-NEW_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] PayGate.to — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/paygate-to</link>
-      <description>Category: Merchant Services › Integrations | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">paygate-to-NEW_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] QuietTLD — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/quiettld</link>
-      <description>Category: Web Hosting › Domains &amp; DNS | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">quiettld-NEW_LISTING-2026-12-16T08:19:35Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] SwapKing — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/swapking</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">swapking-NEW_LISTING-2026-12-16T08:19:35Z</guid>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-20T03:23:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Haul Ledger",
+    "slug": "haul-ledger",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/haul-ledger",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-20T03:23:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "StableDomains",
+    "slug": "stabledomains",
+    "category": "Web Hosting \u203a Domains & DNS",
+    "profileUrl": "https://monerica.com/site/stabledomains",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-20T03:23:12Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "xmrhop",
+    "slug": "xmrhop",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/xmrhop",
+    "detail": "KYC policy changed: Rare KYC \u2192 Guaranteed No KYC"
+  },
+  {
     "timestamp": "2026-12-19T20:49:23Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Web Hosting \u203a Offshore & Privacy Hosting",
     "profileUrl": "https://monerica.com/site/zenkoral",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ZeroTrace",
-    "slug": "zerotrace",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/zerotrace",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Swapgate",
-    "slug": "swapgate",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/swapgate",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-02T13:49:16Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "OnionGPT",
-    "slug": "oniongpt",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/oniongpt",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]

@@ -1296,6 +1296,10 @@
     "country": "GB",
     "founded": "2023-10-04",
     "description": "Offshore and bulletproof hosting provider selling VPS/RDP and dedicated servers in Lithuania, Netherlands, Sweden and the US, plus domains, FastFlux and web hosting.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2025-03-03",
     "updated": "2026-12-13"
   },
@@ -3813,6 +3817,10 @@
     "country": "LT",
     "founded": "2026-11-11",
     "description": "Offshore KVM VPS, dedicated servers, Plesk web hosting and private domains in Vilnius, Lithuania. Linux, Windows and one-click apps, with a Tor .onion site.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-11-23",
     "updated": "2026-12-13"
   },
@@ -3875,7 +3883,7 @@
     "founded": "2026-12-11",
     "description": "Marketplace for aged Reddit accounts with post and comment karma, 1-10+ years old, delivered by email with credentials and recovery email, plus bulk offers and blank accounts.",
     "added": "2026-12-12",
-    "updated": "2026-12-13"
+    "updated": "2026-12-19"
   },
   "buynumber": {
     "name": "BuyNumber",
@@ -9331,6 +9339,9 @@
     "status": "Questionable",
     "kycPolicy": "Rare KYC",
     "javascript": "Optional",
+    "restrictions": {
+      "other": "No bank / fintech services"
+    },
     "tags": [
       "Affiliate Program",
       "API Available"
@@ -9343,7 +9354,7 @@
       "reviews": 2
     },
     "added": "2026-03-19",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "getswap": {
     "name": "GetSwap",
@@ -10248,6 +10259,21 @@
     "added": "2023-09-16",
     "updated": "2026-12-13"
   },
+  "haul-ledger": {
+    "name": "Haul Ledger",
+    "slug": "haul-ledger",
+    "profileUrl": "https://monerica.com/site/haul-ledger",
+    "website": "https://haulledger.ai",
+    "category": "Businesses",
+    "subcategory": "Digital Goods/ Services",
+    "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
+    "status": "Admitted",
+    "country": "US",
+    "founded": "2026-11-28",
+    "description": "Dispatch, paperwork and pay software for portable-building and small hauling operators, with job boards, late-pay alerts and an office assistant.",
+    "added": "2026-12-19",
+    "updated": "2026-12-20"
+  },
   "haveno": {
     "name": "Haveno",
     "slug": "haveno",
@@ -10858,6 +10884,10 @@
     "country": "DE",
     "founded": "2015-12-30",
     "description": "Netherlands hosting provider of DDoS-protected dedicated and bare-metal servers, unmetered 10Gbit and 40Gbit bandwidth servers, custom builds and a reseller program.",
+    "rating": {
+      "average": 4,
+      "reviews": 1
+    },
     "added": "2025-09-07",
     "updated": "2026-12-13"
   },
@@ -20807,6 +20837,10 @@
     "country": "CH",
     "founded": "2019-05-27",
     "description": "Offshore hosting services, powered by an ethical team of professionals, Infrastructure for people who care about privacy and control.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2024-10-14",
     "updated": "2026-12-13"
   },
@@ -24754,6 +24788,21 @@
     "description": "A terminal-UI cryptocurrency swapper accessible over SSH. It works on any device with a terminal emulator, an SSH client and low bandwidth internet.",
     "added": "2026-05-09",
     "updated": "2026-12-13"
+  },
+  "stabledomains": {
+    "name": "StableDomains",
+    "slug": "stabledomains",
+    "profileUrl": "https://monerica.com/site/stabledomains",
+    "website": "https://stabledomains.net/pay-with/monero?utm_source=monerica&utm_medium=directory&utm_campaign=100sales",
+    "category": "Web Hosting",
+    "subcategory": "Domains & DNS",
+    "categoryUrl": "https://monerica.com/web-hosting/domains",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-10-28",
+    "description": "Domain registrar for .com, .net, .org, .ai, .xyz, .dev and 440 endings, with guest checkout, free WHOIS privacy, instant DNS and an API for developers and AI agents.",
+    "added": "2026-12-19",
+    "updated": "2026-12-19"
   },
   "stack-wallet": {
     "name": "Stack Wallet",
@@ -29616,14 +29665,20 @@
     "slug": "xmrhop",
     "profileUrl": "https://monerica.com/site/xmrhop",
     "website": "https://xmrhop.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://xmrnojsfc7ir7jcdz2lobefytjtdeggblv6ufoztkbyyszume2k7bwid.onion"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Rare KYC",
+    "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Third Party",
     "rates": "Float",
-    "javascript": "Required",
+    "javascript": "Optional",
     "restrictions": {
       "vpn": "Allowed",
       "tor": "Allowed"
@@ -29635,7 +29690,7 @@
     "founded": "2026-11-29",
     "description": "Instant swaps from XMR to USDC, USDT, SOL, ETH or BTC on the chain you pick, and back. No account or email, wallet to wallet, fees shown before you send.",
     "added": "2026-11-30",
-    "updated": "2026-12-13"
+    "updated": "2026-12-19"
   },
   "xmrig": {
     "name": "Xmrig",
