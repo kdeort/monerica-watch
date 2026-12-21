@@ -2034,7 +2034,7 @@
     "description": "Private Cross Chain Swaps. Buy and exchange \u2014 fast, secure, no limits or default KYC. Low fees, instant swaps, and free AML verification.",
     "rating": {
       "average": 4.9,
-      "reviews": 15
+      "reviews": 16
     },
     "added": "2025-12-09",
     "updated": "2026-12-20"
@@ -4503,7 +4503,7 @@
     "description": "This is a fully automated service that allows you to quickly exchange various cryptocurrencies such as XMR, BTC, ETH, and SOL without requiring identity verification.",
     "rating": {
       "average": 4.9,
-      "reviews": 16
+      "reviews": 17
     },
     "added": "2025-07-06",
     "updated": "2026-12-20"
@@ -7113,7 +7113,7 @@
     "description": "Automatic cryptocurrency exchange. Zero KYC, zero registration. No IP collection, no metadata logging.",
     "rating": {
       "average": 4.8,
-      "reviews": 21
+      "reviews": 22
     },
     "added": "2026-04-09",
     "updated": "2026-12-20"
@@ -9963,6 +9963,27 @@
     "description": "No account or identity verification is required. Transactions are screened for AML, and high-risk deposits can be refunded or exchanged with an additional risk-processing fee.",
     "added": "2026-07-06",
     "updated": "2026-12-20"
+  },
+  "gowebget-tor-build-and-setup": {
+    "name": "GoWebGet Tor Build & Setup",
+    "slug": "gowebget-tor-build-and-setup",
+    "profileUrl": "https://monerica.com/site/gowebget-tor-build-and-setup",
+    "website": "https://gowebget.com/tor-setup",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://gowebg3tsncdfefp6z56lflclgc2npyzmdts7tumje3udv7bfjp5urad.onion/"
+      }
+    ],
+    "category": "Web Hosting",
+    "subcategory": "Tor & Onion Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/tor-hosting",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2026-12-15",
+    "description": "Custom Tor .onion sites built and deployed for you, with full server and key handover. 36 zero-JavaScript templates and a hardened Nginx/Tor setup.",
+    "added": "2026-12-20",
+    "updated": "2026-12-21"
   },
   "goymail": {
     "name": "GoyMail",
@@ -13654,7 +13675,7 @@
     "founded": "2026-10-25",
     "description": "Uncensored DeepSeek V4.1 Flash API on US GPUs with OpenAI and Anthropic SDK support, a 1M-token context, a browser playground and no prompt or reply logging.",
     "added": "2026-12-13",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "lupibit": {
     "name": "Lupibit",
@@ -19464,7 +19485,7 @@
     "founded": "2018-12-21",
     "description": "Self-custody mobile wallet for iOS and Android with a Monero watch wallet and QR-based offline signing on an air-gapped phone. Keys stay encrypted on your device.",
     "added": "2026-12-07",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "ownblock": {
     "name": "OwnBlock",
@@ -21807,7 +21828,7 @@
     "founded": "2026-11-25",
     "description": "Multi-provider AI API gateway with 39 chat, image, video and speech models on one API key, with automatic failover across providers and a local MCP server.",
     "added": "2026-12-06",
-    "updated": "2026-12-13"
+    "updated": "2026-12-20"
   },
   "rdctd-covert-operative-guide": {
     "name": "RDCTD: Covert Operative Guide",
@@ -22616,7 +22637,7 @@
     "description": "Private crypto swaps. No KYC, no accounts, no data stored. Every trade secured by escrow, with fees built into the rate.",
     "rating": {
       "average": 4.8,
-      "reviews": 28
+      "reviews": 29
     },
     "added": "2025-12-04",
     "updated": "2026-12-20"
@@ -23533,6 +23554,10 @@
       {
         "label": "Tor",
         "url": "http://silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion/"
+      },
+      {
+        "label": "I2P",
+        "url": "http://silentxecyeccfrylpz6t6csiulvdnqyh5ytgcdcdyspn456i53a.b32.i2p/"
       }
     ],
     "category": "Exchanges",
@@ -23544,41 +23569,24 @@
     "rates": "Fixed & Float",
     "javascript": "Optional",
     "restrictions": {
-      "countriesNotServed": [
-        "AS",
-        "BD",
-        "BO",
-        "CN",
-        "CU",
-        "GU",
-        "IR",
-        "KP",
-        "MM",
-        "MP",
-        "PR",
-        "SD",
-        "SO",
-        "SY",
-        "US",
-        "VI",
-        "YE",
-        "ZW"
-      ],
+      "vpn": "Allowed",
       "tor": "Allowed"
     },
     "tags": [
       "Account Not Required",
+      "Affiliate Program",
+      "API Available",
       "Email Not Required"
     ],
     "country": "SC",
     "founded": "2021-11-05",
-    "description": "No-account crypto swap service with 1,100+ coins and tokens, floating or fixed rates, fees shown in every quote, and a Tor onion mirror. Works without JavaScript.",
+    "description": "No-account crypto swaps with 1,100+ coins and networks, fixed or floating rates. Silent Trades: no KYC asked, flagged deposits refunded. On Tor (no JS) and I2P.",
     "rating": {
       "average": 5,
       "reviews": 3
     },
     "added": "2023-10-01",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "silent-link": {
     "name": "Silent Link",
@@ -28700,7 +28708,7 @@
     "description": "Non-custodial instant exchange for Monero (XMR), Bitcoin, Ethereum, Litecoin, Zcash, Dash, Firo, PIVX, Particl, Zano and more. No account; available on Tor.",
     "rating": {
       "average": 5,
-      "reviews": 2
+      "reviews": 3
     },
     "added": "2023-06-22",
     "updated": "2026-12-20"
