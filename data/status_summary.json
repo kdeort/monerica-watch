@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T02:27:13Z",
-  "total": 1521,
-  "verified": 290,
-  "admitted": 1066,
+  "generated": "2026-12-21T13:22:08Z",
+  "total": 1523,
+  "verified": 291,
+  "admitted": 1067,
   "questionable": 92,
   "scam": 73,
-  "no_kyc": 427,
-  "tor_enabled": 158,
+  "no_kyc": 428,
+  "tor_enabled": 159,
   "active_warnings": [
     {
       "name": "0x01",

@@ -1637,6 +1637,31 @@
     "added": "2026-03-03",
     "updated": "2026-12-20"
   },
+  "arrabon-escrow": {
+    "name": "Arrabon Escrow",
+    "slug": "arrabon-escrow",
+    "profileUrl": "https://monerica.com/site/arrabon-escrow",
+    "website": "https://arrabon-v3.codeberg.page/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://arrabvwgg5mlowxhhnvs77hcwxkixsklqtz2ex46aamb4d4u7kamnoyd.onion"
+      }
+    ],
+    "category": "Merchant Services",
+    "subcategory": "Open Source Projects",
+    "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "None",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "description": "Moderated no-JS Monero escrow on Tor for legitimate freelance work, digital goods, and services. Dedicated subaddress per deal, verifiable tx_key payouts, and /sample demo.",
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
   "artix-linux": {
     "name": "Artix Linux",
     "slug": "artix-linux",
@@ -3297,7 +3322,7 @@
     "founded": "2026-12-12",
     "description": "Zero-knowledge encrypted restic (REST v2) backup storage in the EU with no accounts, email, JS or IP logs. Prepaid from $3/mo ($0.50 trial), append-only mode, and Tor.",
     "added": "2026-12-14",
-    "updated": "2026-12-18"
+    "updated": "2026-12-21"
   },
   "blockchain-legal": {
     "name": "Blockchain Legal",
@@ -10286,6 +10311,20 @@
     "added": "2026-10-04",
     "updated": "2026-12-20"
   },
+  "hashridge": {
+    "name": "HashRidge",
+    "slug": "hashridge",
+    "profileUrl": "https://monerica.com/site/hashridge",
+    "website": "https://hashridge.net/",
+    "category": "Mining",
+    "subcategory": "Pools",
+    "categoryUrl": "https://monerica.com/mining/pools",
+    "status": "Admitted",
+    "founded": "2026-10-02",
+    "description": "Public RandomX mining pool for CPU miners with 0.5% PPLNS fee, 0.003 XMR minimum payout, preconfigured XMRig downloads, live pool stats and a miner lookup.",
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
+  },
   "hashvault": {
     "name": "HashVault",
     "slug": "hashvault",
@@ -10360,7 +10399,7 @@
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "restrictions": {
@@ -10375,7 +10414,7 @@
     "founded": "2025-10-08",
     "description": "Privacy-focused VPS and dedicated servers in Amsterdam with root access, bare-metal options and a no-ID signup. Colocation and IP transit are planned.",
     "added": "2026-12-04",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "heleket": {
     "name": "Heleket",
@@ -19450,7 +19489,7 @@
     "founded": "2026-11-15",
     "description": "Open source, non-custodial P2P desktop app for Bitcoin-to-Monero atomic swaps over Tor, with a built-in seller (ASB). Runs on Linux, macOS and Windows.",
     "added": "2026-12-07",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "ovd-info": {
     "name": "OVD.info",
@@ -26901,7 +26940,7 @@
     "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps, and 0% TokensFund fee.",
     "rating": {
       "average": 4.7,
-      "reviews": 18
+      "reviews": 19
     },
     "added": "2026-06-11",
     "updated": "2026-12-20"
@@ -30301,7 +30340,7 @@
     "founded": "2026-11-28",
     "description": "Instant swaps between Monero and Bitcoin, Ethereum, Solana, TRON, Litecoin, USDT or USDC, with a clear rate and fee breakdown before you confirm.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "zanox": {
     "name": "ZanoX",

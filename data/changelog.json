@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-21T14:02:51Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Arrabon Escrow",
+    "slug": "arrabon-escrow",
+    "category": "Merchant Services \u203a Open Source Projects",
+    "profileUrl": "https://monerica.com/site/arrabon-escrow",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-21T14:02:51Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "HashRidge",
+    "slug": "hashridge",
+    "category": "Mining \u203a Pools",
+    "profileUrl": "https://monerica.com/site/hashridge",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-21T14:02:51Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "HavenRacks",
+    "slug": "havenracks",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/havenracks",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
     "timestamp": "2026-12-21T03:43:09Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1967,36 +1997,6 @@
     "slug": "monero-matters",
     "category": "Media \u203a YouTube Channels (English)",
     "profileUrl": "https://monerica.com/site/monero-matters",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Neko Swap",
-    "slug": "neko-swap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/neko-swap",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "rdp.monster",
-    "slug": "rdp-monster",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/rdp-monster",
-    "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ReachBoostly",
-    "slug": "reachboostly",
-    "category": "Businesses \u203a Marketing",
-    "profileUrl": "https://monerica.com/site/reachboostly",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]
