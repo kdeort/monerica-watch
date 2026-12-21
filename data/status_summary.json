@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-21T13:22:08Z",
-  "total": 1523,
+  "generated": "2026-12-21T22:22:07Z",
+  "total": 1525,
   "verified": 291,
-  "admitted": 1067,
+  "admitted": 1068,
   "questionable": 92,
-  "scam": 73,
-  "no_kyc": 428,
+  "scam": 74,
+  "no_kyc": 429,
   "tor_enabled": 159,
   "active_warnings": [
+    {
+      "name": "aaprivacy",
+      "slug": "aaprivacy",
+      "profileUrl": "https://monerica.com/site/aaprivacy",
+      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "Azura",
+      "slug": "azura",
+      "profileUrl": "https://monerica.com/site/azura",
+      "category": "Cards \u203a Reloadable Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-21"
+    },
     {
       "name": "0x01",
       "slug": "0x01",
@@ -486,26 +506,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "Exchange XMR",
-      "slug": "exchange-xmr",
-      "profileUrl": "https://monerica.com/site/exchange-xmr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "Exodia",
-      "slug": "exodia",
-      "profileUrl": "https://monerica.com/site/exodia",
-      "category": "Web Hosting \u203a Cloud Resellers",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-20"
     }
   ]

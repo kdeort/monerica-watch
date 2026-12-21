@@ -446,7 +446,7 @@
       "reviews": 1
     },
     "added": "2026-12-14",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   "abdullah-khan": {
     "name": "Abdullah Khan",
@@ -1003,7 +1003,7 @@
     "founded": "2026-09-27",
     "description": "Offshore VPS, dedicated bare metal, GPU compute and S3-compatible storage across eight jurisdictions, with DMCA-ignored hosting and an API for provisioning.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "altcoin-trader": {
     "name": "Altcoin Trader",
@@ -1915,11 +1915,11 @@
     "name": "Azura",
     "slug": "azura",
     "profileUrl": "https://monerica.com/site/azura",
-    "website": "https://azura.cards/",
     "category": "Cards",
     "subcategory": "Reloadable Cards",
     "categoryUrl": "https://monerica.com/cards/reloadable-cards",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "tags": [
@@ -1928,11 +1928,11 @@
     "founded": "2026-09-16",
     "description": "No-KYC virtual cards for ads, AI tools, cloud and subscriptions. No ID, no selfie, no bank account. Your card is ready in under a minute. $0 monthly fees.",
     "rating": {
-      "average": 5,
-      "reviews": 1
+      "average": 3,
+      "reviews": 2
     },
     "added": "2026-10-13",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "b2p-central": {
     "name": "B2P Central",
@@ -3985,13 +3985,13 @@
     ],
     "country": "GB",
     "founded": "2025-12-20",
-    "description": "Real carrier UK +44 eSIM number for SMS and calls, not VoIP or rented, plus travel data eSIMs for 190+ countries and a private VPN. Tor mirror available.",
+    "description": "Real carrier UK +44 eSIM number for SMS and calls, not VoIP or rented, plus travel data eSIMs for 190+ countries and a private VPN with a Tor mirror.",
     "rating": {
       "average": 5,
-      "reviews": 2
+      "reviews": 3
     },
     "added": "2026-07-10",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "buyvm": {
     "name": "BuyVM",
@@ -6613,7 +6613,7 @@
     "country": "AU",
     "description": "Australian numismatic coin dealer selling decimal and predecimal coins, mint and proof sets, PCGS-graded and error coins, coin rolls, and gold and silver coins.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "custodial-fail": {
     "name": "custodial.fail",
@@ -10927,7 +10927,7 @@
     "founded": "1995-11-04",
     "description": "Ryzen and EPYC VPS and dedicated servers, plus NVMe storage VPS in Warsaw and Stockholm. 10 Gbps network, hourly billing, modern control panel and API.",
     "added": "2024-09-26",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "hostry": {
     "name": "Hostry",
@@ -11122,6 +11122,22 @@
     "description": "Centralized exchange, formerly Huobi, with an XMR/USDT spot market and XMR/USDT perpetual futures. Monero deposits and withdrawals are open. Other XMR pairs are offline.",
     "added": "2025-08-06",
     "updated": "2026-12-20"
+  },
+  "huldra": {
+    "name": "HULDRA",
+    "slug": "huldra",
+    "profileUrl": "https://monerica.com/site/huldra",
+    "website": "https://huldra.online/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "country": "IS",
+    "founded": "2026-12-14",
+    "description": "Hosting for developers and small teams: KVM VPS, shared hosting, dedicated servers, NVMe storage, seedboxes, hourly GPU cloud, backup and TLS certificates.",
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
   },
   "husher": {
     "name": "Husher",
@@ -12118,7 +12134,7 @@
     "founded": "2026-11-27",
     "description": "Offshore VPS, dedicated servers, GPU servers and Windows RDP in 15 privacy-first locations, with NVMe storage, DDoS protection and no KYC.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "kevinhq-com": {
     "name": "kevinhq.com",
@@ -13341,7 +13357,7 @@
     "founded": "2026-11-19",
     "description": "Crypto payment gateway for websites and merchants with a no-signup Payment API, a Merchant API with plugins, invoices and developer documentation.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "live-xmr-wishlist-as-a-service": {
     "name": "Live XMR wishlist as a service",
@@ -13820,7 +13836,7 @@
     "founded": "2026-07-11",
     "description": "Monero mining pool in Prague, Czech Republic with P2Pool-Mini PPLNS, direct mainchain PPLNS and non-custodial solo modes, 0% fee and auto-payout at 0.005 XMR.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "madaidans": {
     "name": "Madaidans",
@@ -13975,7 +13991,7 @@
     "founded": "2026-12-02",
     "description": "Offshore VPS, dedicated servers and Windows VPS, paid in crypto including Monero. No KYC signup.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "mastering-monero": {
     "name": "Mastering Monero",
@@ -17180,7 +17196,7 @@
     "founded": "2026-03-20",
     "description": "Open-source Nostr client for Android with tipping from your own wallet. No Lightning, no custodian and no wallet inside the app. Public beta.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "monovm": {
     "name": "MonoVM",
@@ -17415,7 +17431,7 @@
     "founded": "2026-12-02",
     "description": "Offshore VPS, dedicated servers and Windows RDP across 8 privacy-first locations, with DMCA-resilient hosting, DDoS protection and a 7-day money-back guarantee.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "my-node-pay": {
     "name": "My Node Pay",
@@ -17578,7 +17594,7 @@
       "reviews": 1
     },
     "added": "2025-05-09",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "nano-pool": {
     "name": "nano pool",
@@ -18635,7 +18651,7 @@
     "founded": "2026-11-25",
     "description": "Linux KVM VPS in 9 cities with root SSH access, dedicated IPv4, routed IPv6 /64, no connection logs and a no-ID signup using a 16-digit account number.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "nymis": {
     "name": "Nymis",
@@ -18652,7 +18668,7 @@
     "founded": "2026-09-09",
     "description": "Swap aggregator comparing live exchange rates, swap times, custody terms and privacy methods across multiple private swap providers, with rate history charts.",
     "added": "2026-12-14",
-    "updated": "2026-12-15"
+    "updated": "2026-12-21"
   },
   "oblako": {
     "name": "OBLAKO",
@@ -18998,7 +19014,7 @@
     "founded": "2026-09-26",
     "description": "KVM VPS hosting with shared-core, dedicated-core, high-frequency and storage plans in 138 locations across 116 countries, with 16 OS templates and custom ISO upload.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "onix": {
     "name": "ONIX",
@@ -19637,6 +19653,20 @@
     "description": "The entertainment & propaganda arm of The Free Republic of P.A.ZNIA. Featuring live shows on privacy, security, music & all topics of self-liberation. Stream the Second Realm.",
     "added": "2025-08-17",
     "updated": "2026-12-20"
+  },
+  "p-cash-wallet": {
+    "name": "P.CASH Wallet",
+    "slug": "p-cash-wallet",
+    "profileUrl": "https://monerica.com/site/p-cash-wallet",
+    "website": "https://p.cash/en",
+    "category": "Wallets",
+    "subcategory": "Mobile Wallets",
+    "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
+    "status": "Admitted",
+    "founded": "2022-01-01",
+    "description": "Open-source, non-custodial multi-currency wallet for Android, macOS, Windows and Linux, with hardware wallet support (Tangem, Ledger, Trezor), swaps and on-device scanning.",
+    "added": "2026-12-21",
+    "updated": "2026-12-21"
   },
   "p1rateproxy": {
     "name": "P1rateProxy",
@@ -21529,7 +21559,7 @@
     "founded": "2026-11-30",
     "description": "Offshore VPS from low monthly prices, plus bare metal, GPU, storage and private cloud servers in eight jurisdictions, with no DMCA regime and 1.2 Tbit/s DDoS protection.",
     "added": "2026-12-14",
-    "updated": "2026-12-14"
+    "updated": "2026-12-21"
   },
   "pwa-cash": {
     "name": "pwa.cash",
@@ -25412,9 +25442,9 @@
     ],
     "country": "US",
     "founded": "2026-05-20",
-    "description": "Non-custodial instant swap: send to a one-time deposit, receive in your wallet. Standard 0.5% / Private 1%.",
+    "description": "Non-custodial instant swap aggregator with live quotes before deposit, 100+ coins across networks and a one-time deposit address, with Standard, Private and THORChain routes.",
     "added": "2026-08-30",
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "swapcabana": {
     "name": "SwapCabana",
@@ -29472,7 +29502,7 @@
     "founded": "2019-09-19",
     "description": "Monero (XMR) payment alias service: register a yourname@xmr.id address that wallets resolve to your Monero address via DNS lookup, with integrity monitoring.",
     "added": "2022-06-30",
-    "updated": "2026-12-13"
+    "updated": "2026-12-21"
   },
   "xmr-irish": {
     "name": "xmr.irish",
