@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T22:22:07Z",
-  "total": 1525,
+  "generated": "2026-12-22T05:22:07Z",
+  "total": 1526,
   "verified": 291,
-  "admitted": 1068,
+  "admitted": 1069,
   "questionable": 92,
   "scam": 74,
   "no_kyc": 429,
-  "tor_enabled": 159,
+  "tor_enabled": 160,
   "active_warnings": [
     {
       "name": "aaprivacy",

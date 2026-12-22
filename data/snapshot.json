@@ -7285,14 +7285,29 @@
     "slug": "disroot",
     "profileUrl": "https://monerica.com/site/disroot",
     "website": "https://disroot.org/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://j4dhkkxfcsvzvh3p5djkmuehhgd6t6l7wmzih6b4ss744hegwkiae7ad.onion/"
+      }
+    ],
     "category": "Non-Profits",
     "subcategory": "Technologies",
     "categoryUrl": "https://monerica.com/non-profits/technologies",
     "status": "Admitted",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Owns Physical Servers"
+    ],
+    "country": "NL",
     "founded": "2015-06-07",
     "description": "A platform providing online services based on principles of freedom, privacy, federation and decentralization. Email and file storage.",
     "added": "2026-05-06",
-    "updated": "2026-12-20"
+    "updated": "2026-12-22"
   },
   "distrowatch": {
     "name": "DistroWatch",
@@ -19654,20 +19669,6 @@
     "added": "2025-08-17",
     "updated": "2026-12-20"
   },
-  "p-cash-wallet": {
-    "name": "P.CASH Wallet",
-    "slug": "p-cash-wallet",
-    "profileUrl": "https://monerica.com/site/p-cash-wallet",
-    "website": "https://p.cash/en",
-    "category": "Wallets",
-    "subcategory": "Mobile Wallets",
-    "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
-    "status": "Admitted",
-    "founded": "2022-01-01",
-    "description": "Open-source, non-custodial multi-currency wallet for Android, macOS, Windows and Linux, with hardware wallet support (Tangem, Ledger, Trezor), swaps and on-device scanning.",
-    "added": "2026-12-21",
-    "updated": "2026-12-21"
-  },
   "p1rateproxy": {
     "name": "P1rateProxy",
     "slug": "p1rateproxy",
@@ -21096,6 +21097,22 @@
     },
     "added": "2022-06-22",
     "updated": "2026-12-20"
+  },
+  "privfort": {
+    "name": "Privfort",
+    "slug": "privfort",
+    "profileUrl": "https://monerica.com/site/privfort",
+    "website": "https://privfort.com",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Third Party",
+    "founded": "2026-12-13",
+    "description": "Swap service for Monero and other privacy coins from USDT, BTC, ETH or LTC, with live quotes, fees included in the rate and payouts sent straight to your own wallet.",
+    "added": "2026-12-22",
+    "updated": "2026-12-22"
   },
   "proekt": {
     "name": "Proekt",
@@ -22749,6 +22766,21 @@
     "description": "Non-custodial instant crypto exchange for swapping Monero (XMR), BTC, ETH, USDT, LTC, DOGE, ZEC and SOL wallet to wallet, with fixed or floating rates. No account needed.",
     "added": "2026-08-13",
     "updated": "2026-12-20"
+  },
+  "satsbid": {
+    "name": "SatsBid",
+    "slug": "satsbid",
+    "profileUrl": "https://monerica.com/site/satsbid",
+    "website": "https://satsbid.com",
+    "category": "Businesses",
+    "subcategory": "Marketplaces",
+    "categoryUrl": "https://monerica.com/businesses/marketplaces",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2026-11-22",
+    "description": "Domain name marketplace with timed auctions and fixed-price listings. Verified domains are held in registrar custody until payment is confirmed, then pushed to the buyer.",
+    "added": "2026-12-22",
+    "updated": "2026-12-22"
   },
   "satsrack": {
     "name": "SatsRack",

@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Mon, 21 Dec 2026 23:58:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:11:37 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Privfort — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/privfort</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">privfort-NEW_LISTING-2026-12-22T06:11:37Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] SatsBid — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/satsbid</link>
+      <description>Category: Businesses › Marketplaces | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">satsbid-NEW_LISTING-2026-12-22T06:11:37Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] P.CASH Wallet — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/p-cash-wallet</link>
+      <description>Category: Wallets › Mobile Wallets | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">p-cash-wallet-REMOVED_LISTING-2026-12-22T06:11:37Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] Azura — Status changed: Admitted → Scam</title>
       <link>https://monerica.com/site/azura</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/monerotalks</link>
       <description>Category: Communities › Forums | Added to directory (Status: Admitted, KYC: Not Stated)</description>
       <guid isPermaLink="false">monerotalks-NEW_LISTING-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] TradeGuard — Added to directory (Status: Scam, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/tradeguard</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Scam, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">tradeguard-NEW_LISTING-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Biscuit Wallet — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/biscuit-wallet</link>
-      <description>Category: Wallets › Desktop Wallets | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">biscuit-wallet-NEW_LISTING-2026-12-17T04:25:17Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MeritSwap — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/meritswap</link>
-      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">meritswap-NEW_LISTING-2026-12-17T04:25:17Z</guid>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-22T06:11:37Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Privfort",
+    "slug": "privfort",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/privfort",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
+    "timestamp": "2026-12-22T06:11:37Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SatsBid",
+    "slug": "satsbid",
+    "category": "Businesses \u203a Marketplaces",
+    "profileUrl": "https://monerica.com/site/satsbid",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-22T06:11:37Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "P.CASH Wallet",
+    "slug": "p-cash-wallet",
+    "category": "Wallets \u203a Mobile Wallets",
+    "profileUrl": "https://monerica.com/site/p-cash-wallet",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-21T23:58:58Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1968,35 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/plataswap",
     "detail": "Status changed: Verified \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-04T12:39:00Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "PlataSwap",
-    "slug": "plataswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/plataswap",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-04T12:39:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Ulvium",
-    "slug": "ulvium",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/ulvium",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-03T19:15:36Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "Beeswax",
-    "slug": "beeswax",
-    "category": "Utilities \u203a Open Source Projects",
-    "profileUrl": "https://monerica.com/site/beeswax",
-    "detail": "KYC policy changed: Not Stated \u2192 Guaranteed No KYC"
   }
 ]
