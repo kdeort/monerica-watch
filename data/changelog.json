@@ -1,5 +1,105 @@
 [
   {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "AnonGiftCards",
+    "slug": "anongiftcards",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/anongiftcards",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "AnonGiftCards",
+    "slug": "anongiftcards",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/anongiftcards",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "DMCALess.ST",
+    "slug": "dmcaless-st",
+    "category": "Web Hosting \u203a Dedicated Servers",
+    "profileUrl": "https://monerica.com/site/dmcaless-st",
+    "detail": "KYC policy changed: Not Stated \u2192 Guaranteed No KYC"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Eco-Libre",
+    "slug": "eco-libre",
+    "category": "Non-Profits \u203a Technologies",
+    "profileUrl": "https://monerica.com/site/eco-libre",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Rackvey",
+    "slug": "rackvey",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/rackvey",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Caller School",
+    "slug": "caller-school",
+    "category": "Non-Profits \u203a Activism",
+    "profileUrl": "https://monerica.com/site/caller-school",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "EagleSwap",
+    "slug": "eagleswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/eagleswap",
+    "detail": "Removed from directory (was Questionable)"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Monero M\u00e9xico",
+    "slug": "monero-mexico",
+    "category": "Media \u203a News (Other Languages)",
+    "profileUrl": "https://monerica.com/site/monero-mexico",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Onyx",
+    "slug": "onyx",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/onyx",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-22T18:40:09Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "PlataSwap",
+    "slug": "plataswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/plataswap",
+    "detail": "Removed from directory (was Scam)"
+  },
+  {
     "timestamp": "2026-12-22T06:11:37Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1898,105 +1998,5 @@
     "category": "Phone & SMS \u203a eSIMs & SIM Cards",
     "profileUrl": "https://monerica.com/site/anonrefill-com",
     "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-05T15:05:50Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Unaligned",
-    "slug": "unaligned",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/unaligned",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Clippsly",
-    "slug": "clippsly",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/clippsly",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ExodusHost",
-    "slug": "exodushost",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/exodushost",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "HavenRacks",
-    "slug": "havenracks",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/havenracks",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "PremiumPostcode",
-    "slug": "premiumpostcode",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/premiumpostcode",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SwapTitan",
-    "slug": "swaptitan",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/swaptitan",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SwapView",
-    "slug": "swapview",
-    "category": "Finance \u203a Charts, Prices & Market Data",
-    "profileUrl": "https://monerica.com/site/swapview",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-05T00:33:23Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ZarzaaShop",
-    "slug": "zarzaashop",
-    "category": "Businesses \u203a Pornography & Adult Products",
-    "profileUrl": "https://monerica.com/site/zarzaashop",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-04T12:39:00Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Infrawire",
-    "slug": "infrawire",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/infrawire",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-04T12:39:00Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "PlataSwap",
-    "slug": "plataswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/plataswap",
-    "detail": "Status changed: Verified \u2192 Scam"
   }
 ]

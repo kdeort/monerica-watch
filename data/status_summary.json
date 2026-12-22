@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-22T05:22:07Z",
-  "total": 1526,
+  "generated": "2026-12-22T17:19:25Z",
+  "total": 1523,
   "verified": 291,
-  "admitted": 1069,
-  "questionable": 92,
+  "admitted": 1067,
+  "questionable": 91,
   "scam": 74,
-  "no_kyc": 429,
+  "no_kyc": 428,
   "tor_enabled": 160,
   "active_warnings": [
+    {
+      "name": "AnonGiftCards",
+      "slug": "anongiftcards",
+      "profileUrl": "https://monerica.com/site/anongiftcards",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "OpenGateway",
+      "slug": "opengateway",
+      "profileUrl": "https://monerica.com/site/opengateway",
+      "category": "Businesses \u203a AI Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-22"
+    },
     {
       "name": "aaprivacy",
       "slug": "aaprivacy",
@@ -479,30 +499,10 @@
       "updated": "2026-12-20"
     },
     {
-      "name": "EagleSwap",
-      "slug": "eagleswap",
-      "profileUrl": "https://monerica.com/site/eagleswap",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
-    },
-    {
       "name": "EasyCCV",
       "slug": "easyccv",
       "profileUrl": "https://monerica.com/site/easyccv",
       "category": "Cards \u203a Prepaid Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "El Capo",
-      "slug": "el-capo",
-      "profileUrl": "https://monerica.com/site/el-capo",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",

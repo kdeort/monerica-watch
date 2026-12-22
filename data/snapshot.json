@@ -1241,16 +1241,20 @@
     "name": "AnonGiftCards",
     "slug": "anongiftcards",
     "profileUrl": "https://monerica.com/site/anongiftcards",
-    "website": "https://anongiftcards.com/",
     "category": "Cards",
     "subcategory": "Gift Cards",
     "categoryUrl": "https://monerica.com/cards/gift-cards",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-12-17",
     "description": "No-KYC gift card shop. 1,400+ gift cards for 39 countries, paid with Bitcoin, Monero, Litecoin, USDT or USDC. No sign-up and no ID at any amount.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2026-12-17",
-    "updated": "2026-12-18"
+    "updated": "2026-12-22"
   },
   "anonkyc": {
     "name": "AnonKyc",
@@ -4231,22 +4235,6 @@
     "founded": "2022-10-11",
     "description": "Russian human rights project helping conscripts, reservists, mobilized and contract soldiers refuse military service, with legal guides, consultations and court defense.",
     "added": "2025-02-07",
-    "updated": "2026-12-20"
-  },
-  "caller-school": {
-    "name": "Caller School",
-    "slug": "caller-school",
-    "profileUrl": "https://monerica.com/site/caller-school",
-    "website": "https://netprizyvu.ru",
-    "category": "Non-Profits",
-    "subcategory": "Activism",
-    "categoryUrl": "https://monerica.com/non-profits/activism",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "country": "RU",
-    "founded": "2012-12-21",
-    "description": "We annually check how military commissariats and draft commissions comply with the draft procedure.",
-    "added": "2025-04-25",
     "updated": "2026-12-20"
   },
   "callie-s-kitchen": {
@@ -7374,9 +7362,10 @@
     "profileUrl": "https://monerica.com/site/dmcaless-st",
     "website": "https://dmcaless.st",
     "category": "Web Hosting",
-    "subcategory": "Offshore & Privacy Hosting",
-    "categoryUrl": "https://monerica.com/web-hosting/offshore",
+    "subcategory": "Dedicated Servers",
+    "categoryUrl": "https://monerica.com/web-hosting/dedicated-servers",
     "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "tags": [
       "Affiliate Program",
@@ -7384,9 +7373,9 @@
       "Email Not Required"
     ],
     "founded": "2026-10-06",
-    "description": "Offshore domains, DMCA-ignored dedicated servers and DMCA-ignored site protection. Privacy focused, with no email required.",
+    "description": "Novogara Dedicated Servers (Novogara Reseller) | NiceNIC Domain Reseller | DMCA Ignored Site Proxying (Protect Origin IP) | No KYC, No Email Required",
     "added": "2026-10-08",
-    "updated": "2026-12-20"
+    "updated": "2026-12-22"
   },
   "dnsproxy": {
     "name": "DNSProxy",
@@ -7662,43 +7651,6 @@
     "added": "2025-05-01",
     "updated": "2026-12-20"
   },
-  "eagleswap": {
-    "name": "EagleSwap",
-    "slug": "eagleswap",
-    "profileUrl": "https://monerica.com/site/eagleswap",
-    "website": "https://eagleswap.net",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Questionable",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
-    "rates": "Float",
-    "javascript": "Required",
-    "restrictions": {
-      "countriesNotServed": [
-        "CA",
-        "CR",
-        "GB",
-        "US"
-      ]
-    },
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "API Available",
-      "Email Not Required"
-    ],
-    "country": "CR",
-    "founded": "2026-01-01",
-    "description": "Instant crypto swap aggregator comparing partner rates across 150+ coins, including Monero (XMR), BTC, ETH and USDT, with fixed or floating rates and no account needed.",
-    "rating": {
-      "average": 1,
-      "reviews": 1
-    },
-    "added": "2026-09-06",
-    "updated": "2026-12-20"
-  },
   "easyccv": {
     "name": "EasyCCV",
     "slug": "easyccv",
@@ -7775,6 +7727,21 @@
     "description": "Dutch Usenet provider operating since 2007 with unlimited speed and traffic, 4,000+ days of retention, 100 connections, TLS/SSL, and servers in the USA and EU.",
     "added": "2026-02-21",
     "updated": "2026-12-20"
+  },
+  "eco-libre": {
+    "name": "Eco-Libre",
+    "slug": "eco-libre",
+    "profileUrl": "https://monerica.com/site/eco-libre",
+    "website": "https://eco-libre.org",
+    "category": "Non-Profits",
+    "subcategory": "Technologies",
+    "categoryUrl": "https://monerica.com/non-profits/technologies",
+    "status": "Admitted",
+    "country": "EC",
+    "founded": "2023-06-25",
+    "description": "Nonprofit researching, building and distributing open-source technology that supports community human rights, with documentation, teaching and field projects.",
+    "added": "2026-12-22",
+    "updated": "2026-12-22"
   },
   "edge": {
     "name": "Edge",
@@ -15598,22 +15565,6 @@
     "added": "2022-06-22",
     "updated": "2026-12-20"
   },
-  "monero-mexico": {
-    "name": "Monero M\u00e9xico",
-    "slug": "monero-mexico",
-    "profileUrl": "https://monerica.com/site/monero-mexico",
-    "website": "https://moneromx.org/",
-    "category": "Media",
-    "subcategory": "News (Other Languages)",
-    "categoryUrl": "https://monerica.com/media/news-other-languages",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "country": "MX",
-    "founded": "2025-07-05",
-    "description": "Spanish-language website for Monero (XMR) users in Mexico, with resources, community links and tools covering privacy and financial freedom for Mexicans.",
-    "added": "2025-09-27",
-    "updated": "2026-12-20"
-  },
   "monero-netherlands": {
     "name": "Monero Netherlands",
     "slug": "monero-netherlands",
@@ -18263,7 +18214,7 @@
     "founded": "2026-08-07",
     "description": "Prepaid data-only travel eSIMs for 240+ destinations with country, regional and global plans. One-off plans with no subscription, delivered by email or a private order key.",
     "added": "2026-12-08",
-    "updated": "2026-12-15"
+    "updated": "2026-12-22"
   },
   "nonease": {
     "name": "Nonease",
@@ -19123,34 +19074,6 @@
     "added": "2026-07-24",
     "updated": "2026-12-20"
   },
-  "onyx": {
-    "name": "Onyx",
-    "slug": "onyx",
-    "profileUrl": "https://monerica.com/site/onyx",
-    "website": "https://onyx.vg/",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
-    "rates": "Fixed & Float",
-    "javascript": "Required",
-    "restrictions": {
-      "countriesNotServed": [
-        "US"
-      ]
-    },
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "country": "GB",
-    "founded": "2024-12-09",
-    "description": "Instant crypto swap aggregator, now branded MoneroDEX, that lets users compare exchanges and trade directly with them at fixed or floating rates and a swap guarantee.",
-    "added": "2025-08-23",
-    "updated": "2026-12-20"
-  },
   "opaquedb": {
     "name": "OpaqueDB",
     "slug": "opaquedb",
@@ -19240,7 +19163,7 @@
     "founded": "2026-11-25",
     "description": "OpenAI-compatible and Anthropic API gateway for GPT and Claude models with one key. Pay-as-you-go usage billing, invite-only registration and no stored prompts or responses.",
     "added": "2026-12-08",
-    "updated": "2026-12-15"
+    "updated": "2026-12-22"
   },
   "opennim": {
     "name": "OpenIM",
@@ -20354,7 +20277,7 @@
     "founded": "2026-12-07",
     "description": "Geo-grid Google Maps rank tracker that shows where a business ranks from every point on a map and which competitors beat it. Prepaid points never expire, API included.",
     "added": "2026-12-08",
-    "updated": "2026-12-15"
+    "updated": "2026-12-22"
   },
   "pinode-xmr": {
     "name": "PiNode XMR",
@@ -20510,31 +20433,6 @@
     "founded": "2022-02-14",
     "description": "Advocacy site for the Plan 9 operating system, explaining its rc shell, per-process namespaces, Factotum auth, Venti versioned storage and other advantages over GNU/Linux.",
     "added": "2026-01-04",
-    "updated": "2026-12-20"
-  },
-  "plataswap": {
-    "name": "PlataSwap",
-    "slug": "plataswap",
-    "profileUrl": "https://monerica.com/site/plataswap",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
-    "rates": "Fixed & Float",
-    "javascript": "Required",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "API Available",
-      "Email Not Required"
-    ],
-    "country": "PA",
-    "founded": "2025-07-28",
-    "description": "Non-custodial instant crypto exchange for swapping a range of coins with fixed or floating rates and no account required, with 24/7 live chat, Telegram and email support.",
-    "added": "2026-07-08",
     "updated": "2026-12-20"
   },
   "platov": {
@@ -21849,6 +21747,21 @@
     "description": "Offshore dedicated servers with unmetered 1 and 10 Gbit/s ports in Reykjavik, Zurich, Bucharest and Amsterdam, with root access, a public plan catalog and online ordering.",
     "added": "2026-12-10",
     "updated": "2026-12-17"
+  },
+  "rackvey": {
+    "name": "Rackvey",
+    "slug": "rackvey",
+    "profileUrl": "https://monerica.com/site/rackvey",
+    "website": "https://rackvey.com/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-21",
+    "description": "KVM VPS, storage VPS and dedicated servers with NVMe SSD, ECC memory, full root SSH access and 21 locations. Orders use a private tracking link instead of an account.",
+    "added": "2026-12-22",
+    "updated": "2026-12-22"
   },
   "rad-web-hosting": {
     "name": "Rad Web Hosting",
@@ -25578,7 +25491,7 @@
     "founded": "2025-04-04",
     "description": "Non-custodial instant crypto swap service for 1000+ coins across 70+ blockchains, with floating and fixed rates, wallet-to-wallet transfers and an affiliate program and API.",
     "added": "2026-12-15",
-    "updated": "2026-12-15"
+    "updated": "2026-12-22"
   },
   "swaplume": {
     "name": "Swaplume",
@@ -26082,11 +25995,20 @@
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
+    "liquidity": "Own & Third-Party",
+    "rates": "Float",
+    "javascript": "Optional",
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "Email Not Required",
+      "Sells Tor Exit Hosting"
+    ],
     "founded": "2026-04-11",
-    "description": "Swap aggregator comparing live rates across 9 instant exchange partners for USDC, USDT, BTC, ETH, SOL and Paysafecard to XMR swaps. Non-custodial with no account needed.",
+    "description": "Non-custodial swaps, Monero privacy routing, UnchainedSwap, integrated UnchainedWallet, RiftBeam DEX aggregation, Solana swaps, cross-chain exchanges, live rate comparison,",
     "added": "2026-12-04",
-    "updated": "2026-12-20"
+    "updated": "2026-12-22"
   },
   "swaptrade": {
     "name": "SwapTrade",

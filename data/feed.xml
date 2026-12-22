@@ -4,7 +4,67 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:11:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:40:09 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] AnonGiftCards — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/anongiftcards</link>
+      <description>Category: Cards › Gift Cards | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">anongiftcards-STATUS_CHANGE-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] AnonGiftCards — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/anongiftcards</link>
+      <description>Category: Cards › Gift Cards | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">anongiftcards-WARNING_ADDED-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] DMCALess.ST — KYC policy changed: Not Stated → Guaranteed No KYC</title>
+      <link>https://monerica.com/site/dmcaless-st</link>
+      <description>Category: Web Hosting › Dedicated Servers | KYC policy changed: Not Stated → Guaranteed No KYC</description>
+      <guid isPermaLink="false">dmcaless-st-KYC_CHANGE-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Eco-Libre — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/eco-libre</link>
+      <description>Category: Non-Profits › Technologies | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">eco-libre-NEW_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Rackvey — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/rackvey</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">rackvey-NEW_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Caller School — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/caller-school</link>
+      <description>Category: Non-Profits › Activism | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">caller-school-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] EagleSwap — Removed from directory (was Questionable)</title>
+      <link>https://monerica.com/site/eagleswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Questionable)</description>
+      <guid isPermaLink="false">eagleswap-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Monero México — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/monero-mexico</link>
+      <description>Category: Media › News (Other Languages) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">monero-mexico-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Onyx — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/onyx</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">onyx-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] PlataSwap — Removed from directory (was Scam)</title>
+      <link>https://monerica.com/site/plataswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Scam)</description>
+      <guid isPermaLink="false">plataswap-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Privfort — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
       <link>https://monerica.com/site/privfort</link>
@@ -184,66 +244,6 @@
       <link>https://monerica.com/site/swapscenter</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
       <guid isPermaLink="false">swapscenter-NEW_LISTING-2026-12-18T17:17:12Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] AnonGiftCards — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/anongiftcards</link>
-      <description>Category: Cards › Gift Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">anongiftcards-NEW_LISTING-2026-12-18T03:43:14Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] CryptoPostage.xyz — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/cryptopostage-xyz</link>
-      <description>Category: Businesses › Postage &amp; Shipping Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">cryptopostage-xyz-NEW_LISTING-2026-12-18T03:43:14Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] eigenwallet — KYC policy changed: Not Stated → Guaranteed No KYC</title>
-      <link>https://monerica.com/site/eigenwallet</link>
-      <description>Category: Exchanges › Atomic Swaps | KYC policy changed: Not Stated → Guaranteed No KYC</description>
-      <guid isPermaLink="false">eigenwallet-KYC_CHANGE-2026-12-18T03:43:14Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] TradeGuard — Status changed: Scam → Verified</title>
-      <link>https://monerica.com/site/tradeguard</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Scam → Verified</description>
-      <guid isPermaLink="false">tradeguard-STATUS_CHANGE-2026-12-18T03:43:14Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Beluga — Status changed: Admitted → Questionable</title>
-      <link>https://monerica.com/site/beluga</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Admitted → Questionable</description>
-      <guid isPermaLink="false">beluga-STATUS_CHANGE-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] BitcoinVN — KYC policy changed: Shotgun KYC → Rare KYC</title>
-      <link>https://monerica.com/site/bitcoinvn</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Shotgun KYC → Rare KYC</description>
-      <guid isPermaLink="false">bitcoinvn-KYC_CHANGE-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Blynex — Status changed: Admitted → Scam</title>
-      <link>https://monerica.com/site/blynex</link>
-      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Admitted → Scam</description>
-      <guid isPermaLink="false">blynex-STATUS_CHANGE-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] Blynex — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/blynex</link>
-      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">blynex-WARNING_ADDED-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] Buttglass — KYC policy changed: Not Stated → Guaranteed No KYC</title>
-      <link>https://monerica.com/site/buttglass</link>
-      <description>Category: Businesses › Pornography &amp; Adult Products | KYC policy changed: Not Stated → Guaranteed No KYC</description>
-      <guid isPermaLink="false">buttglass-KYC_CHANGE-2026-12-17T21:43:47Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MoneroTalks — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/monerotalks</link>
-      <description>Category: Communities › Forums | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">monerotalks-NEW_LISTING-2026-12-17T21:43:47Z</guid>
     </item>
   </channel>
 </rss>
