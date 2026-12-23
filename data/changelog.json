@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-23T04:33:45Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "InterAPI",
+    "slug": "interapi",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/interapi",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-23T04:33:45Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "VeltChat",
+    "slug": "veltchat",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/veltchat",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-22T18:40:09Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1978,25 +1998,5 @@
     "category": "Phone & SMS \u203a eSIMs & SIM Cards",
     "profileUrl": "https://monerica.com/site/anonrefill",
     "detail": "Added to directory (Status: Verified, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T23:45:08Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "priveSIM",
-    "slug": "privesim",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/privesim",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T23:45:08Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "AnonRefill.com",
-    "slug": "anonrefill-com",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/anonrefill-com",
-    "detail": "Removed from directory (was Questionable)"
   }
 ]

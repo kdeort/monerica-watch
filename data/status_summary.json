@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T17:19:25Z",
-  "total": 1523,
+  "generated": "2026-12-23T04:22:03Z",
+  "total": 1525,
   "verified": 291,
-  "admitted": 1067,
+  "admitted": 1069,
   "questionable": 91,
   "scam": 74,
-  "no_kyc": 428,
+  "no_kyc": 429,
   "tor_enabled": 160,
   "active_warnings": [
     {

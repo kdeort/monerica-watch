@@ -1380,7 +1380,7 @@
     "founded": "2026-12-07",
     "description": "Swap Monero without handing over your identity. Compare routes from independent providers, choose your rate and privacy level, and send funds directly to the provider.",
     "added": "2026-12-09",
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "anonymd": {
     "name": "AnonyMD",
@@ -3546,7 +3546,7 @@
     "founded": "2026-12-13",
     "description": "Linux virtual servers with a choice of regions, operating system images and billing periods. Account setup requires an email address.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "breaking-monero": {
     "name": "Breaking Monero",
@@ -7486,7 +7486,7 @@
     "founded": "2026-12-08",
     "description": "Transfer a domain to a new provider while keeping its existing nameservers. Transfer rates are listed by extension.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "dotwee": {
     "name": "DotWee",
@@ -8731,7 +8731,7 @@
     "founded": "2026-12-14",
     "description": "Offshore KVM VPS with NVMe storage and root SSH in the Netherlands, Romania and Moldova, built within an hour, with DMCA notices not acted on and a 12-month term.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "forgeswap": {
     "name": "ForgeSwap",
@@ -10779,6 +10779,10 @@
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-12-10",
     "description": "Gift cards from 465+ brands including Amazon, Steam, Apple, Netflix and Uber Eats in 39 countries, with delivery on a private order page and optional email.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-12-10",
     "updated": "2026-12-17"
   },
@@ -11578,6 +11582,24 @@
     "description": "IntelTechniques by Michael Bazzell sells print and digital books on OSINT and privacy, the quarterly UNREDACTED magazine and online OSINT video training.",
     "added": "2025-10-15",
     "updated": "2026-12-20"
+  },
+  "interapi": {
+    "name": "InterAPI",
+    "slug": "interapi",
+    "profileUrl": "https://monerica.com/site/interapi",
+    "website": "https://interapi.net",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "tags": [
+      "API Available"
+    ],
+    "founded": "2026-08-31",
+    "description": "Pay-as-you-go API gateway for Claude, GPT, Gemini, GLM, DeepSeek and other AI models, with one key, prepaid balance and OpenAI, Anthropic and Gemini-compatible endpoints.",
+    "added": "2026-12-22",
+    "updated": "2026-12-22"
   },
   "internet-archive": {
     "name": "Internet Archive",
@@ -12516,7 +12538,7 @@
     "founded": "2026-10-05",
     "description": "Instant crypto swap service covering 1500+ coins and trading pairs, wallet to wallet with no account. Live rate estimates and optional refund address before you confirm.",
     "added": "2026-12-09",
-    "updated": "2026-12-16"
+    "updated": "2026-12-22"
   },
   "kryptex": {
     "name": "Kryptex",
@@ -12715,7 +12737,7 @@
     "founded": "2026-08-14",
     "description": "No-KYC crypto swap aggregator comparing live rates from 16 providers, with a $10,000 cover reserve, human support chat and Tor access. Works without JavaScript.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "kyc-rip": {
     "name": "KYC.RIP",
@@ -19875,7 +19897,7 @@
     "founded": "2024-11-01",
     "description": "Payment gateway and crypto processor for WooCommerce and WHMCS stores, with hosted checkout, payouts straight to the merchant's own wallet and API documentation.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "paykassa": {
     "name": "PayKassa",
@@ -21647,7 +21669,7 @@
     "founded": "2026-12-08",
     "description": "Private domain registration with WHOIS privacy included, domain search, price comparison across extensions and domain management from one account.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "quiverflow-crm": {
     "name": "Quiverflow CRM",
@@ -22855,7 +22877,7 @@
     "founded": "2026-07-11",
     "description": "Daily SEC EDGAR and US IPO data: 6 CSV datasets covering pre-IPO companies, venture fund holdings and IPO lock-up dates, plus a REST API and hosted MCP server.",
     "added": "2026-12-09",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "selhorst-services-inc-cpa": {
     "name": "Selhorst Services Inc. - CPA",
@@ -25989,7 +26011,7 @@
     "name": "SwapTitan",
     "slug": "swaptitan",
     "profileUrl": "https://monerica.com/site/swaptitan",
-    "website": "https://swaptitan.net/buy-monero",
+    "website": "https://swaptitan.net",
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
@@ -26006,9 +26028,9 @@
       "Sells Tor Exit Hosting"
     ],
     "founded": "2026-04-11",
-    "description": "Non-custodial swaps, Monero privacy routing, UnchainedSwap, integrated UnchainedWallet, RiftBeam DEX aggregation, Solana swaps, cross-chain exchanges, live rate comparison,",
+    "description": "Non-custodial swaps, Monero privacy routing, UnchainedSwap, integrated UnchainedWallet, RiftBeam DEX aggregation, Solana swaps, cross-chain,live,comparison, Paysafe to XMR",
     "added": "2026-12-04",
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "swaptrade": {
     "name": "SwapTrade",
@@ -27938,6 +27960,30 @@
     },
     "added": "2026-06-06",
     "updated": "2026-12-20"
+  },
+  "veltchat": {
+    "name": "VeltChat",
+    "slug": "veltchat",
+    "profileUrl": "https://monerica.com/site/veltchat",
+    "website": "https://veltchat.com/",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "None",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Affiliate Program",
+      "API Available"
+    ],
+    "founded": "2026-12-16",
+    "description": "Uncensored AI chat and OpenAI- and Anthropic-compatible API for writing, roleplay, image understanding, live web search and full-project coding builds.",
+    "added": "2026-12-23",
+    "updated": "2026-12-23"
   },
   "veritasproxy": {
     "name": "VeritasProxy",
