@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Bearly",
+    "slug": "bearly",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/bearly",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Host4Fun",
+    "slug": "host4fun",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/host4fun",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SwapKing.io",
+    "slug": "swapking-io",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/swapking-io",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "TXs",
+    "slug": "txs",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/txs",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "WorldSimGo",
+    "slug": "worldsimgo",
+    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
+    "profileUrl": "https://monerica.com/site/worldsimgo",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "XMRLiquid",
+    "slug": "xmrliquid",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/xmrliquid",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-23T22:30:12Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "SwapKing",
+    "slug": "swapking",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/swapking",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-23T04:33:45Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1928,75 +1998,5 @@
     "category": "Businesses \u203a AI Services",
     "profileUrl": "https://monerica.com/site/rawroute",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SwapoMonero Bot",
-    "slug": "swapomonero-bot",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/swapomonero-bot",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "XMRS",
-    "slug": "xmrs",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/xmrs",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "YiFi",
-    "slug": "yifi",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/yifi",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T05:29:40Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ByFiswap",
-    "slug": "byfiswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/byfiswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-12-06T05:29:40Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Comcash",
-    "slug": "comcash",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/comcash",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T05:29:40Z",
-    "type": "NEW_LISTING",
-    "severity": "high",
-    "name": "StackGift",
-    "slug": "stackgift",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/stackgift",
-    "detail": "Added to directory (Status: Scam, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-12-05T23:45:08Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "AnonRefill",
-    "slug": "anonrefill",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/anonrefill",
-    "detail": "Added to directory (Status: Verified, KYC: Guaranteed No KYC)"
   }
 ]

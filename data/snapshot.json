@@ -2200,6 +2200,20 @@
     "added": "2026-11-13",
     "updated": "2026-12-20"
   },
+  "bearly": {
+    "name": "Bearly",
+    "slug": "bearly",
+    "profileUrl": "https://monerica.com/site/bearly",
+    "website": "https://bearly.ai/dashboard/crypto?from=list-monerica",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "founded": "2022-10-10",
+    "description": "AI app giving access to Claude, GPT, Gemini and Grok in one place, with Pro, Analyst and Research plans, a developer API and enterprise options.",
+    "added": "2026-12-23",
+    "updated": "2026-12-23"
+  },
   "beauty-abounded": {
     "name": "Beauty Abounded",
     "slug": "beauty-abounded",
@@ -2585,7 +2599,7 @@
     "description": "Swap BTC, XMR, ETH, LTC, ZEC, SOL, AVAX, TRX and USDT with no account and no KYC. Floating or fixed rate, non-custodial, paid straight to your wallet.",
     "rating": {
       "average": 5,
-      "reviews": 4
+      "reviews": 5
     },
     "added": "2025-03-09",
     "updated": "2026-12-20"
@@ -3486,7 +3500,7 @@
     "founded": "2026-12-15",
     "description": "Non-custodial instant crypto swap across 156 pairs on Bitcoin, Lightning, Ethereum, Solana, Tron and Litecoin, with fixed and floating rates and wallet-to-wallet settlement.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "bonsai-web-design": {
     "name": "Bonsai Web Design",
@@ -3913,7 +3927,7 @@
     "founded": "2022-03-17",
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-12-20"
+    "updated": "2026-12-23"
   },
   "buyagedredditaccounts": {
     "name": "BuyAgedRedditAccounts",
@@ -4402,7 +4416,7 @@
     "description": "Gift cards and mobile top-ups: over 2,300 brands and 9,500 products, from groceries and games to prepaid Visa cards. No account, just an email address.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-06-16",
     "updated": "2026-12-20"
@@ -4766,13 +4780,13 @@
     ],
     "country": "VC",
     "founded": "2017-09-26",
-    "description": "Buy Monero with fiat or sell. Exchange Monero with different crypto currencies with an average 5 minute transaction time.",
+    "description": "Instant swaps for Monero and more than 1,000 other assets at fixed or floating rates. Standard swaps need no account, and fees are built into the rate shown before you swap.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2022-06-22",
-    "updated": "2026-12-20"
+    "updated": "2026-12-23"
   },
   "changer-man": {
     "name": "Changer-man",
@@ -9404,7 +9418,7 @@
     "founded": "2026-08-25",
     "description": "Instant crypto exchange covering 2000+ coins and trading pairs, with wallet-to-wallet swaps, live rate estimates, fixed and floating rates, and an API for partners.",
     "added": "2026-12-09",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "ghostbox": {
     "name": "ghostBox",
@@ -10817,6 +10831,22 @@
     "description": "VPS, dedicated servers, digital services, DevOps, AI and machine learning and more.",
     "added": "2025-09-14",
     "updated": "2026-12-20"
+  },
+  "host4fun": {
+    "name": "Host4Fun",
+    "slug": "host4fun",
+    "profileUrl": "https://monerica.com/site/host4fun",
+    "website": "https://www.host4fun.com/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "AE",
+    "founded": "2014-09-06",
+    "description": "Linux and Windows VPS hosting on AMD Ryzen servers with NVMe storage and 10Gbps ports across 35+ locations in Asia, Europe and the USA, plus shared hosting.",
+    "added": "2026-12-23",
+    "updated": "2026-12-23"
   },
   "hostcay": {
     "name": "HostCay",
@@ -14299,7 +14329,7 @@
     "founded": "2026-11-28",
     "description": "Swap aggregator comparing live quotes from several routes with no fee added, plus a private mode that routes swaps through two separate exchanges.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "meshcore-open": {
     "name": "MeshCore Open",
@@ -19850,7 +19880,7 @@
     "founded": "2021-05-20",
     "description": "Open-source password manager with end-to-end encrypted vaults for logins, passkeys and SSH keys, apps for desktop, mobile and browsers, and a self-hosting option.",
     "added": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-23"
   },
   "paxwolfswap": {
     "name": "Paxwolfswap",
@@ -20092,7 +20122,7 @@
     "description": "Instant crypto swap service supporting 1000+ coins, with fixed and floating rates, own liquidity and an optional-JavaScript site, plus a Tor onion mirror.",
     "rating": {
       "average": 4.9,
-      "reviews": 8
+      "reviews": 9
     },
     "added": "2025-01-22",
     "updated": "2026-12-20"
@@ -25499,21 +25529,21 @@
     "added": "2026-11-10",
     "updated": "2026-12-20"
   },
-  "swapking": {
-    "name": "SwapKing",
-    "slug": "swapking",
-    "profileUrl": "https://monerica.com/site/swapking",
-    "website": "https://swapking.io/",
+  "swapking-io": {
+    "name": "SwapKing.io",
+    "slug": "swapking-io",
+    "profileUrl": "https://monerica.com/site/swapking-io",
+    "website": "https://swapking.io",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Rare KYC",
     "rates": "Fixed & Float",
     "founded": "2025-04-04",
-    "description": "Non-custodial instant crypto swap service for 1000+ coins across 70+ blockchains, with floating and fixed rates, wallet-to-wallet transfers and an affiliate program and API.",
+    "description": "Non-custodial instant crypto swaps for 1000+ coins across 70+ blockchains, wallet-to-wallet, with floating and fixed rates, an affiliate program and an API.",
     "added": "2026-12-15",
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "swaplume": {
     "name": "Swaplume",
@@ -27273,6 +27303,35 @@
     "added": "2025-12-17",
     "updated": "2026-12-20"
   },
+  "txs": {
+    "name": "TXs",
+    "slug": "txs",
+    "profileUrl": "https://monerica.com/site/txs",
+    "website": "https://txs.pro/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://txszqqodey553vmpimlnc6ko4amydlivxuljararutz5ovfojwwda6ad.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Mixed",
+    "rates": "Float",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Letter of Guarantee",
+      "Owns Physical Servers"
+    ],
+    "founded": "2026-11-16",
+    "description": "Instant crypto swap service for BTC, XMR, USDT, ETH and more, with floating rates, a 0.5% fee included in the quote and AML pre-checks on addresses before each order.",
+    "added": "2026-12-23",
+    "updated": "2026-12-23"
+  },
   "uex-us": {
     "name": "UEX.US",
     "slug": "uex-us",
@@ -28812,6 +28871,21 @@
     "added": "2026-11-17",
     "updated": "2026-12-20"
   },
+  "worldsimgo": {
+    "name": "WorldSimGo",
+    "slug": "worldsimgo",
+    "profileUrl": "https://monerica.com/site/worldsimgo",
+    "website": "https://worldsimgo.com/en/",
+    "category": "Phone & SMS",
+    "subcategory": "eSIMs & SIM Cards",
+    "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2026-09-23",
+    "description": "Prepaid travel eSIMs for mobile data abroad. Compare plans by country, data allowance and duration, then check device compatibility and QR setup instructions.",
+    "added": "2026-12-23",
+    "updated": "2026-12-23"
+  },
   "wormgpt": {
     "name": "WormGPT",
     "slug": "wormgpt",
@@ -29901,6 +29975,38 @@
     "description": "Extremely high-performance CryptoNote stratum protocol proxy. Works with any pool and any miner with NiceHash support.",
     "added": "2022-06-22",
     "updated": "2026-12-20"
+  },
+  "xmrliquid": {
+    "name": "XMRLiquid",
+    "slug": "xmrliquid",
+    "profileUrl": "https://monerica.com/site/xmrliquid",
+    "website": "http://xmrliquid.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://xmrl73aicnr2pzen7ldxd2gbcfcjjveinrhpbm3kyrle6olynoj3e3ad.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-20",
+    "description": "Swap XMR through Hyperliquid's decentralized order book and a XMR bridge aggregator. No account, no KYC, no IP logs. Available via Tor, without JavaScript.",
+    "added": "2026-12-23",
+    "updated": "2026-12-23"
   },
   "xmrlottery": {
     "name": "XMRLottery",
