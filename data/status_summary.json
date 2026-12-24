@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-23T22:23:45Z",
-  "total": 1530,
+  "generated": "2026-12-24T04:22:03Z",
+  "total": 1532,
   "verified": 291,
-  "admitted": 1074,
+  "admitted": 1076,
   "questionable": 91,
   "scam": 74,
-  "no_kyc": 430,
+  "no_kyc": 432,
   "tor_enabled": 162,
   "active_warnings": [
+    {
+      "name": "Bitfares",
+      "slug": "bitfares",
+      "profileUrl": "https://monerica.com/site/bitfares",
+      "category": "Businesses \u203a Travel & Accommodation",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-23"
+    },
     {
       "name": "AnonGiftCards",
       "slug": "anongiftcards",
@@ -495,16 +505,6 @@
       "category": "Businesses \u203a Blockchain Services",
       "status": "Scam",
       "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "EasyCCV",
-      "slug": "easyccv",
-      "profileUrl": "https://monerica.com/site/easyccv",
-      "category": "Cards \u203a Prepaid Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-20"
     }

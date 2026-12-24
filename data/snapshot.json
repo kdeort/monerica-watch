@@ -1256,6 +1256,35 @@
     "added": "2026-12-17",
     "updated": "2026-12-22"
   },
+  "anongpt": {
+    "name": "AnonGPT",
+    "slug": "anongpt",
+    "profileUrl": "https://monerica.com/site/anongpt",
+    "website": "https://anongpt.chat/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://ktdadgon7h5tza2rfxqcfeuijm2pbawg4apvcrrlyi63mvulxj5nbead.onion/"
+      }
+    ],
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "restrictions": {
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-23",
+    "description": "Uncensored AI chat on Tor and clearnet with a no-JavaScript mode, no email or KYC, zero server logs, free starter credit and pay-as-you-go model pricing.",
+    "added": "2026-12-24",
+    "updated": "2026-12-24"
+  },
   "anonkyc": {
     "name": "AnonKyc",
     "slug": "anonkyc",
@@ -2540,7 +2569,7 @@
     "founded": "2026-09-27",
     "description": "Private, open-source desktop wallet for Monero, Bitcoin and other coins, forked from Feather Wallet. Built-in Tor, no-KYC swaps and atomic swaps, with no account.",
     "added": "2026-10-10",
-    "updated": "2026-12-19"
+    "updated": "2026-12-23"
   },
   "bisq": {
     "name": "Bisq",
@@ -2824,7 +2853,7 @@
     "founded": "2026-07-05",
     "description": "Book flights and hotels worldwide and pay in Monero, Bitcoin, USDT or USDC from your own wallet. USD prices with taxes included. No account needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-23"
   },
   "bitfinex": {
     "name": "BitFinex",
@@ -5092,7 +5121,7 @@
     "founded": "2026-12-08",
     "description": "No-KYC VPS hosting with signup by random order ID, plans for Tor relays, Monero nodes, WireGuard VPN, seedboxes and trading bots, and Iceland servers.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "cloud-climax": {
     "name": "Cloud Climax",
@@ -7280,7 +7309,7 @@
     "founded": "2026-12-08",
     "description": "Storage dedicated servers with 24 TB to 160 TB of hard drives in Amsterdam, Bucharest and Chisinau. Monthly plans, online order management and multilingual documentation.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "disroot": {
     "name": "Disroot",
@@ -17704,6 +17733,21 @@
     "added": "2025-09-21",
     "updated": "2026-12-20"
   },
+  "nativexmr": {
+    "name": "nativexmr",
+    "slug": "nativexmr",
+    "profileUrl": "https://monerica.com/site/nativexmr",
+    "website": "https://nativexmr.com",
+    "category": "Businesses",
+    "subcategory": "Gambling",
+    "categoryUrl": "https://monerica.com/businesses/gambling",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-19",
+    "description": "A Monero-native casino. Seven provably fair games with up to 99.60% RTP. Monero in, Monero out.",
+    "added": "2026-12-24",
+    "updated": "2026-12-24"
+  },
   "natural-ether": {
     "name": "Natural Ether",
     "slug": "natural-ether",
@@ -18187,12 +18231,6 @@
     "slug": "noidesim",
     "profileUrl": "https://monerica.com/site/noidesim",
     "website": "https://www.noidesim.com",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://pn6cgq3ea32ojfaycdtd6ulzxhyqqrmg6fobj6dyha44gcyviuwxsqid.onion"
-      }
-    ],
     "category": "Phone & SMS",
     "subcategory": "eSIMs & SIM Cards",
     "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
@@ -18204,9 +18242,9 @@
       "tor": "Allowed"
     },
     "founded": "2026-09-05",
-    "description": "Prepaid travel data eSIMs for 199 countries and 26 regions. No ID, email or account; the QR code is delivered on the order page within minutes.",
+    "description": "Prepaid data-only travel eSIMs for 180+ countries with instant QR delivery. Buy on the website or through a Telegram bot, with no passport, selfie or ID number needed.",
     "added": "2026-11-17",
-    "updated": "2026-12-20"
+    "updated": "2026-12-24"
   },
   "noirtrade": {
     "name": "NoirTrade",
@@ -21226,7 +21264,7 @@
     "founded": "2024-11-18",
     "description": "Residential proxies in 200+ countries at a flat $1 per GB. Country, city and ASN targeting, rotating or sticky sessions, HTTP and SOCKS5. Sign up with email or Telegram.",
     "added": "2026-12-17",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "proxmint": {
     "name": "Proxmint",
@@ -21798,7 +21836,7 @@
     "founded": "2026-12-08",
     "description": "Offshore dedicated servers with unmetered 1 and 10 Gbit/s ports in Reykjavik, Zurich, Bucharest and Amsterdam, with root access, a public plan catalog and online ordering.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "rackvey": {
     "name": "Rackvey",
@@ -22761,7 +22799,7 @@
     "founded": "2026-12-08",
     "description": "Linux VPS hosting in the US and Europe with six city locations, five plans, one price across cities and a 12-month term. Instant provisioning, no ID document needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "sauce-nao": {
     "name": "Sauce Nao",
@@ -24676,7 +24714,7 @@
     "founded": "2026-07-01",
     "description": "Open-source, self-custody light wallet for Monero, Bitcoin, Ethereum and DAI on mobile and desktop. One seed for every asset, with Tor built in.",
     "added": "2026-12-16",
-    "updated": "2026-12-18"
+    "updated": "2026-12-23"
   },
   "spinatoshi": {
     "name": "Spinatoshi",
@@ -26865,7 +26903,7 @@
     "founded": "2026-12-09",
     "description": "Virtual private server hosting with online plan ordering, customer account and invoice management, and service information in 24 languages.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "tiekoetter": {
     "name": "Tiekoetter",
@@ -26932,7 +26970,7 @@
     "founded": "2026-12-08",
     "description": "No-KYC domain registrar and extension guide comparing 225 extensions with first-year and renewal prices side by side, WHOIS privacy info and 25 languages.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "tlfhost": {
     "name": "TLFHost",
