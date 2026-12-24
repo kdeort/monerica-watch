@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-24T12:22:56Z",
-  "total": 1533,
-  "verified": 290,
-  "admitted": 1077,
+  "generated": "2026-12-24T21:22:20Z",
+  "total": 1535,
+  "verified": 289,
+  "admitted": 1081,
   "questionable": 92,
-  "scam": 74,
-  "no_kyc": 432,
-  "tor_enabled": 162,
+  "scam": 73,
+  "no_kyc": 431,
+  "tor_enabled": 163,
   "active_warnings": [
+    {
+      "name": "HodlCards",
+      "slug": "hodlcards",
+      "profileUrl": "https://monerica.com/site/hodlcards",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-24"
+    },
     {
       "name": "Nanswap",
       "slug": "nanswap",
@@ -493,16 +503,6 @@
       "slug": "dohost",
       "profileUrl": "https://monerica.com/site/dohost",
       "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "DotWee",
-      "slug": "dotwee",
-      "profileUrl": "https://monerica.com/site/dotwee",
-      "category": "Web Hosting \u203a Domains & DNS",
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",

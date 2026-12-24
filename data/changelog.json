@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-24T22:26:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "BlindVault",
+    "slug": "blindvault",
+    "category": "Web Hosting \u203a Storage & Seedboxes",
+    "profileUrl": "https://monerica.com/site/blindvault",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-24T22:26:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Genghis",
+    "slug": "genghis",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/genghis",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-24T22:26:35Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "her.st",
+    "slug": "her-st",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/her-st",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-24T22:26:35Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Shadowswap",
+    "slug": "shadowswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/shadowswap",
+    "detail": "Status changed: Scam \u2192 Admitted"
+  },
+  {
+    "timestamp": "2026-12-24T22:26:35Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "BetKarma",
+    "slug": "betkarma",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/betkarma",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
     "timestamp": "2026-12-24T13:07:43Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1948,55 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/anonchange",
     "detail": "Status changed: Verified \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-12-07T05:52:33Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Outpost",
-    "slug": "outpost",
-    "category": "Exchanges \u203a Atomic Swaps",
-    "profileUrl": "https://monerica.com/site/outpost",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-07T05:52:33Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Ownbit",
-    "slug": "ownbit",
-    "category": "Wallets \u203a Mobile Wallets",
-    "profileUrl": "https://monerica.com/site/ownbit",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Allswaps",
-    "slug": "allswaps",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/allswaps",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "ClearSwap",
-    "slug": "clearswap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/clearswap",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Dualcoin",
-    "slug": "dualcoin",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/dualcoin",
-    "detail": "Status changed: Admitted \u2192 Verified"
   }
 ]

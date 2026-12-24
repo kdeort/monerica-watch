@@ -2353,39 +2353,6 @@
     "added": "2026-06-01",
     "updated": "2026-12-20"
   },
-  "betkarma": {
-    "name": "BetKarma",
-    "slug": "betkarma",
-    "profileUrl": "https://monerica.com/site/betkarma",
-    "website": "https://betkarma.art/en",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://betkarmaf7h5ubytt73ealijl7fiquooiysklmcbuk66zdux6x6musid.onion/"
-      }
-    ],
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Own",
-    "rates": "Fixed & Float",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "Email Not Required"
-    ],
-    "country": "CW",
-    "founded": "2026-03-26",
-    "description": "Two tools in one service: a privacy crypto exchange and a provably fair casino. Swap BTC or USDT (TRON) into XMR.",
-    "rating": {
-      "average": 4.7,
-      "reviews": 12
-    },
-    "added": "2026-06-08",
-    "updated": "2026-12-20"
-  },
   "big-cat-botanics": {
     "name": "Big Cat Botanics",
     "slug": "big-cat-botanics",
@@ -3320,6 +3287,31 @@
     "description": "Hosting provider offering DDoS-protected cloud NVMe VPS, dedicated servers, web hosting, domain names, SSL certificates and cPanel licenses, headquartered in Macau.",
     "added": "2025-09-07",
     "updated": "2026-12-20"
+  },
+  "blindvault": {
+    "name": "BlindVault",
+    "slug": "blindvault",
+    "profileUrl": "https://monerica.com/site/blindvault",
+    "website": "https://blindvault.extrovertednerd.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://bvault75uifw6itj7jnvxv6qvhd4rhbd6oyoyrhk4swkgaodywrqqnid.onion/api"
+      },
+      {
+        "label": "I2P",
+        "url": "http://zjaujrf2ugxhxryf4cqchi4dxmaoguhnepx6gvz5dozqlh2u65da.b32.i2p/api"
+      }
+    ],
+    "category": "Web Hosting",
+    "subcategory": "Storage & Seedboxes",
+    "categoryUrl": "https://monerica.com/web-hosting/storage-and-seedboxes",
+    "status": "Admitted",
+    "country": "US",
+    "founded": "2014-10-02",
+    "description": "Zero-knowledge encrypted storage suite with files, passwords, notes and contacts in desktop apps for Linux and Windows, plus a CLI, a 14-day free trial and Tor and I2P access.",
+    "added": "2026-12-24",
+    "updated": "2026-12-24"
   },
   "blinkcodes": {
     "name": "BlinkCodes",
@@ -9276,7 +9268,7 @@
     "founded": "2025-08-27",
     "description": "Arcade machines, pinball, pool tables, air hockey, shuffleboards, golf simulators and sports game equipment, with free shipping on many products and international delivery.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "gamegram-com": {
     "name": "Gamegram.com",
@@ -9364,6 +9356,47 @@
     "description": "Protect your privacy with our premium proxy and VPN services. No logs, maximum speed, complete anonymity.",
     "added": "2026-01-27",
     "updated": "2026-12-20"
+  },
+  "genghis": {
+    "name": "Genghis",
+    "slug": "genghis",
+    "profileUrl": "https://monerica.com/site/genghis",
+    "website": "https://www.genghis.pro",
+    "category": "Cards",
+    "subcategory": "Gift Cards",
+    "categoryUrl": "https://monerica.com/cards/gift-cards",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "restrictions": {
+      "countriesNotServed": [
+        "BY",
+        "CD",
+        "CF",
+        "CU",
+        "HT",
+        "IR",
+        "KP",
+        "LY",
+        "ML",
+        "MM",
+        "NI",
+        "RU",
+        "SD",
+        "SO",
+        "SS",
+        "SY",
+        "VE",
+        "YE"
+      ]
+    },
+    "tags": [
+      "Account Not Required"
+    ],
+    "country": "GB",
+    "founded": "2025-02-03",
+    "description": "Online marketplace for gift cards, prepaid cards, game keys, mobile top-ups and travel eSIMs covering 80+ countries, with instant on-screen code delivery and a large catalog.",
+    "added": "2026-12-24",
+    "updated": "2026-12-24"
   },
   "get-privacy-freedom": {
     "name": "Get Privacy Freedom",
@@ -10549,6 +10582,32 @@
     "added": "2025-08-02",
     "updated": "2026-12-20"
   },
+  "her-st": {
+    "name": "her.st",
+    "slug": "her-st",
+    "profileUrl": "https://monerica.com/site/her-st",
+    "website": "https://her.st/hosting/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Owns Physical Servers"
+    ],
+    "country": "DE",
+    "founded": "2018-12-18",
+    "description": "KVM and LXC virtual servers, managed Docker and SFTP web hosting on AMD Zen4 hardware with NVMe storage, DDoS protection and per-unit monthly pricing, run by one person.",
+    "added": "2026-12-24",
+    "updated": "2026-12-24"
+  },
   "herbal-realm": {
     "name": "Herbal Realm",
     "slug": "herbal-realm",
@@ -10827,7 +10886,7 @@
       "reviews": 1
     },
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "honest-people": {
     "name": "Honest People",
@@ -17009,7 +17068,7 @@
     "founded": "2026-08-28",
     "description": "Independent privacy-first forum and live feed on Monero and financial privacy, with group chat, a Tor mirror, optional PGP and no ads, trackers or IP logs.",
     "added": "2026-12-17",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "monerotopia": {
     "name": "MoneroTopia",
@@ -22189,7 +22248,7 @@
     "founded": "2026-09-18",
     "description": "Account-free crypto exchange for USDT, USDC, BTC, ETH, XMR, ZEC, SOL and TRX, with fee-inclusive quoted rates, a 30-minute locked rate and cash payout in Moscow.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "regxa": {
     "name": "Regxa",
@@ -23385,11 +23444,17 @@
     "name": "Shadowswap",
     "slug": "shadowswap",
     "profileUrl": "https://monerica.com/site/shadowswap",
+    "website": "https://shadowswap.pro/en/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://nwzrxjp756tu2ujirjjjlpzi6sb3fnl6zi3fe4xpikhmuzvh5hnfvrad.onion/en/"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Third Party",
     "rates": "Float",
@@ -23402,7 +23467,7 @@
     "founded": "2026-07-10",
     "description": "Instant crypto swap service for BTC, ETH, BNB, XMR and other coins with fixed or floating rates, payouts from separate liquidity pools and a Tor mirror.",
     "added": "2026-07-24",
-    "updated": "2026-12-20"
+    "updated": "2026-12-24"
   },
   "shellfire": {
     "name": "shellfire",
@@ -27192,7 +27257,7 @@
     "founded": "2026-08-05",
     "description": "Private XMR escrow and anonymous crypto swaps.",
     "added": "2026-12-17",
-    "updated": "2026-12-18"
+    "updated": "2026-12-24"
   },
   "tradingview-monero-u-s-dollar": {
     "name": "TradingView - MONERO / U.S. DOLLAR",
@@ -27573,7 +27638,7 @@
     "founded": "2026-12-02",
     "description": "Uncensored open-weight AI models via chat or an OpenAI-compatible API, with pay-per-token usage and no subscription.",
     "added": "2026-12-10",
-    "updated": "2026-12-17"
+    "updated": "2026-12-24"
   },
   "unredacted": {
     "name": "Unredacted",

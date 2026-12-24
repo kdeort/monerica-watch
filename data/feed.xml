@@ -4,7 +4,37 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 24 Dec 2026 13:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:26:35 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] BlindVault — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/blindvault</link>
+      <description>Category: Web Hosting › Storage &amp; Seedboxes | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">blindvault-NEW_LISTING-2026-12-24T22:26:35Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Genghis — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/genghis</link>
+      <description>Category: Cards › Gift Cards | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">genghis-NEW_LISTING-2026-12-24T22:26:35Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] her.st — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/her-st</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">her-st-NEW_LISTING-2026-12-24T22:26:35Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Shadowswap — Status changed: Scam → Admitted</title>
+      <link>https://monerica.com/site/shadowswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Scam → Admitted</description>
+      <guid isPermaLink="false">shadowswap-STATUS_CHANGE-2026-12-24T22:26:35Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] BetKarma — Removed from directory (was Verified)</title>
+      <link>https://monerica.com/site/betkarma</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Verified)</description>
+      <guid isPermaLink="false">betkarma-REMOVED_LISTING-2026-12-24T22:26:35Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] Nanswap — Status changed: Verified → Questionable</title>
       <link>https://monerica.com/site/nanswap</link>
@@ -214,36 +244,6 @@
       <link>https://monerica.com/site/alibitress</link>
       <description>Category: Businesses › Proxy Shopping | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">alibitress-NEW_LISTING-2026-12-20T21:00:24Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] KOVX — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/kovx</link>
-      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">kovx-NEW_LISTING-2026-12-20T16:43:10Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MoneroHaven — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/monerohaven</link>
-      <description>Category: Exchanges › Peer-to-Peer Exchanges | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">monerohaven-NEW_LISTING-2026-12-20T16:43:10Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Haul Ledger — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/haul-ledger</link>
-      <description>Category: Businesses › Digital Goods/ Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">haul-ledger-NEW_LISTING-2026-12-20T03:23:12Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] StableDomains — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/stabledomains</link>
-      <description>Category: Web Hosting › Domains &amp; DNS | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">stabledomains-NEW_LISTING-2026-12-20T03:23:12Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] xmrhop — KYC policy changed: Rare KYC → Guaranteed No KYC</title>
-      <link>https://monerica.com/site/xmrhop</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Rare KYC → Guaranteed No KYC</description>
-      <guid isPermaLink="false">xmrhop-KYC_CHANGE-2026-12-20T03:23:12Z</guid>
     </item>
   </channel>
 </rss>
