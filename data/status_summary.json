@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-24T04:22:03Z",
-  "total": 1532,
-  "verified": 291,
-  "admitted": 1076,
-  "questionable": 91,
+  "generated": "2026-12-24T12:22:56Z",
+  "total": 1533,
+  "verified": 290,
+  "admitted": 1077,
+  "questionable": 92,
   "scam": 74,
   "no_kyc": 432,
   "tor_enabled": 162,
   "active_warnings": [
+    {
+      "name": "Nanswap",
+      "slug": "nanswap",
+      "profileUrl": "https://monerica.com/site/nanswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Shotgun KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-24"
+    },
     {
       "name": "Bitfares",
       "slug": "bitfares",
@@ -496,16 +506,6 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "Duino-Coin",
-      "slug": "duino-coin",
-      "profileUrl": "https://monerica.com/site/duino-coin",
-      "category": "Businesses \u203a Blockchain Services",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-20"
     }
   ]

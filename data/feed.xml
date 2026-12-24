@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 24 Dec 2026 04:39:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:07:43 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] Nanswap — Status changed: Verified → Questionable</title>
+      <link>https://monerica.com/site/nanswap</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Verified → Questionable</description>
+      <guid isPermaLink="false">nanswap-STATUS_CHANGE-2026-12-24T13:07:43Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] XMRPort — Added to directory (Status: Admitted, KYC: Varies By Provider)</title>
+      <link>https://monerica.com/site/xmrport</link>
+      <description>Category: Exchanges › Aggregators | Added to directory (Status: Admitted, KYC: Varies By Provider)</description>
+      <guid isPermaLink="false">xmrport-NEW_LISTING-2026-12-24T13:07:43Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonGPT — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/anongpt</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/xmrhop</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Rare KYC → Guaranteed No KYC</description>
       <guid isPermaLink="false">xmrhop-KYC_CHANGE-2026-12-20T03:23:12Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] LedgerSim — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/ledgersim</link>
-      <description>Category: Phone &amp; SMS › eSIMs &amp; SIM Cards | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">ledgersim-NEW_LISTING-2026-12-19T20:49:23Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Morphit — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/morphit</link>
-      <description>Category: Exchanges › Peer-to-Peer Exchanges | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">morphit-NEW_LISTING-2026-12-19T20:49:23Z</guid>
     </item>
   </channel>
 </rss>

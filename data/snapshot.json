@@ -17700,7 +17700,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
+    "status": "Questionable",
     "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "javascript": "Optional",
@@ -17730,8 +17730,12 @@
     "country": "NL",
     "founded": "2021-12-13",
     "description": "Instant crypto exchange focused on Nano (XNO), Banano and DogeNano, with swaps to and from Monero (XMR), BTC, ETH and USDT. Also sells gift cards payable in Monero.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2025-09-21",
-    "updated": "2026-12-20"
+    "updated": "2026-12-24"
   },
   "nativexmr": {
     "name": "nativexmr",
@@ -30126,6 +30130,31 @@
     "description": "Lightweight non custodial toolkit for accepting Monero. Includes embeddable checkout widget, serverless proof verification, optional watch agent, and more.",
     "added": "2026-07-02",
     "updated": "2026-12-20"
+  },
+  "xmrport": {
+    "name": "XMRPort",
+    "slug": "xmrport",
+    "profileUrl": "https://monerica.com/site/xmrport",
+    "website": "https://xmrport.com/en",
+    "category": "Exchanges",
+    "subcategory": "Aggregators",
+    "categoryUrl": "https://monerica.com/exchanges/aggregators",
+    "status": "Admitted",
+    "kycPolicy": "Varies By Provider",
+    "liquidity": "Varies By Provider",
+    "rates": "Float",
+    "javascript": "Required",
+    "restrictions": {
+      "other": "Availability of some providers depends on your country."
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-23",
+    "description": "Compares live XMR swap quotes from several providers for BTC, LTC, ETH and USDT, and places the order on the same page, with no wallet connection needed.",
+    "added": "2026-12-24",
+    "updated": "2026-12-24"
   },
   "xmrprice-live": {
     "name": "XMRPrice.live",

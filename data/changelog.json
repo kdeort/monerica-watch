@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-24T13:07:43Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Nanswap",
+    "slug": "nanswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/nanswap",
+    "detail": "Status changed: Verified \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-24T13:07:43Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "XMRPort",
+    "slug": "xmrport",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/xmrport",
+    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
+  },
+  {
     "timestamp": "2026-12-24T04:39:51Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1977,26 +1997,6 @@
     "slug": "dualcoin",
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/dualcoin",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "omenswap",
-    "slug": "omenswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/omenswap",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-06T23:51:02Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Poloniex",
-    "slug": "poloniex",
-    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-    "profileUrl": "https://monerica.com/site/poloniex",
     "detail": "Status changed: Admitted \u2192 Verified"
   }
 ]
