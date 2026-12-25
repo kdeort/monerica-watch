@@ -597,6 +597,32 @@
     "added": "2023-09-12",
     "updated": "2026-12-20"
   },
+  "adilon": {
+    "name": "Adilon",
+    "slug": "adilon",
+    "profileUrl": "https://monerica.com/site/adilon",
+    "website": "https://adilon.io",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://yve74qcxfycsfd7azrqpqp4ighpwn2lyqxtip35b7kpmidy5g5umbjid.onion"
+      }
+    ],
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "None",
+    "restrictions": {
+      "tor": "Allowed",
+      "other": "No Tor exit nodes."
+    },
+    "founded": "2026-12-21",
+    "description": "No-KYC VPS hosting in the Netherlands with KVM, NVMe storage and full root access. Email-only signup, Monero payments and a JavaScript-free Tor onion site.",
+    "added": "2026-12-25",
+    "updated": "2026-12-25"
+  },
   "advin-servers": {
     "name": "Advin Servers",
     "slug": "advin-servers",
@@ -1254,7 +1280,7 @@
       "reviews": 1
     },
     "added": "2026-12-17",
-    "updated": "2026-12-22"
+    "updated": "2026-12-25"
   },
   "anongpt": {
     "name": "AnonGPT",
@@ -4849,6 +4875,28 @@
     "added": "2025-08-05",
     "updated": "2026-12-20"
   },
+  "changoo": {
+    "name": "Changoo",
+    "slug": "changoo",
+    "profileUrl": "https://monerica.com/site/changoo",
+    "website": "https://changoo.io",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Third Party",
+    "rates": "Fixed & Float",
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "Email Not Required"
+    ],
+    "founded": "2026-10-29",
+    "description": "Crypto swap service with a live order page that tracks each step from deposit to payout. Floating and fixed rates, fees included in the quote, and a Telegram Mini App.",
+    "added": "2026-12-25",
+    "updated": "2026-12-25"
+  },
   "charityhost-org": {
     "name": "CharityHost.org",
     "slug": "charityhost-org",
@@ -6467,7 +6515,7 @@
     "founded": "2024-10-09",
     "description": "Compare live USPS, UPS, FedEx, DHL and Canada Post rates and buy printable shipping labels online, with bulk label upload, package tracking and an API.",
     "added": "2026-12-18",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "cryptostamps": {
     "name": "Cryptostamps",
@@ -6718,6 +6766,12 @@
     "slug": "cypher-esim",
     "profileUrl": "https://monerica.com/site/cypher-esim",
     "website": "https://cypheresim.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://cypherd27lrn7bs25dd347zj7kyzfilpcjetbllh64odroqjyoi2mxad.onion/"
+      }
+    ],
     "category": "Phone & SMS",
     "subcategory": "eSIMs & SIM Cards",
     "categoryUrl": "https://monerica.com/phone-and-sms/esims-and-sim-cards",
@@ -6735,11 +6789,11 @@
       "Affiliate Program",
       "Email Not Required"
     ],
-    "country": "US",
+    "country": "PA",
     "founded": "2025-05-22",
-    "description": "No-KYC travel eSIM for 180+ countries. No account, ID, or email required. Instant QR activation. Available on the web and via Telegram.",
+    "description": "No-KYC travel eSIM for 180+ countries with data plans, plus plans with a phone number, calls and SMS. Activate with a QR code on the web or through Telegram.",
     "added": "2026-06-14",
-    "updated": "2026-12-20"
+    "updated": "2026-12-24"
   },
   "cypher-market": {
     "name": "Cypher Market",

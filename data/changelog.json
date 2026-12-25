@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-25T04:21:02Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Adilon",
+    "slug": "adilon",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/adilon",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-25T04:21:02Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Changoo",
+    "slug": "changoo",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/changoo",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
     "timestamp": "2026-12-24T22:26:35Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1978,25 +1998,5 @@
     "category": "Businesses \u203a Medical/ Natural Treatments",
     "profileUrl": "https://monerica.com/site/peptimal-com",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "WebMonero",
-    "slug": "webmonero",
-    "category": "Wallets \u203a Web & Browser Wallets",
-    "profileUrl": "https://monerica.com/site/webmonero",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-07T05:52:33Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "AnonChange",
-    "slug": "anonchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/anonchange",
-    "detail": "Status changed: Verified \u2192 Questionable"
   }
 ]

@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-24T21:22:20Z",
-  "total": 1535,
+  "generated": "2026-12-25T03:28:00Z",
+  "total": 1537,
   "verified": 289,
-  "admitted": 1081,
+  "admitted": 1083,
   "questionable": 92,
   "scam": 73,
-  "no_kyc": 431,
-  "tor_enabled": 163,
+  "no_kyc": 432,
+  "tor_enabled": 165,
   "active_warnings": [
+    {
+      "name": "AnonGiftCards",
+      "slug": "anongiftcards",
+      "profileUrl": "https://monerica.com/site/anongiftcards",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-25"
+    },
     {
       "name": "HodlCards",
       "slug": "hodlcards",
@@ -37,16 +47,6 @@
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-23"
-    },
-    {
-      "name": "AnonGiftCards",
-      "slug": "anongiftcards",
-      "profileUrl": "https://monerica.com/site/anongiftcards",
-      "category": "Cards \u203a Gift Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-22"
     },
     {
       "name": "OpenGateway",

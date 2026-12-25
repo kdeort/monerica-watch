@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:26:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:21:02 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Adilon — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/adilon</link>
+      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">adilon-NEW_LISTING-2026-12-25T04:21:02Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Changoo — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
+      <link>https://monerica.com/site/changoo</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
+      <guid isPermaLink="false">changoo-NEW_LISTING-2026-12-25T04:21:02Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] BlindVault — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/blindvault</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/havenracks</link>
       <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Verified</description>
       <guid isPermaLink="false">havenracks-STATUS_CHANGE-2026-12-21T14:02:51Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] GoWebGet Tor Build &amp; Setup — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/gowebget-tor-build-and-setup</link>
-      <description>Category: Web Hosting › Tor &amp; Onion Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">gowebget-tor-build-and-setup-NEW_LISTING-2026-12-21T03:43:09Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] AliBitress — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/alibitress</link>
-      <description>Category: Businesses › Proxy Shopping | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">alibitress-NEW_LISTING-2026-12-20T21:00:24Z</guid>
     </item>
   </channel>
 </rss>
