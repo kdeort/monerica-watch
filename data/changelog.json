@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-25T12:57:52Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Vramix",
+    "slug": "vramix",
+    "category": "Web Hosting \u203a GPU Servers",
+    "profileUrl": "https://monerica.com/site/vramix",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-25T04:21:02Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1988,15 +1998,5 @@
     "category": "Exchanges \u203a Peer-to-Peer Exchanges",
     "profileUrl": "https://monerica.com/site/openmonero",
     "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Peptimal.com",
-    "slug": "peptimal-com",
-    "category": "Businesses \u203a Medical/ Natural Treatments",
-    "profileUrl": "https://monerica.com/site/peptimal-com",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]

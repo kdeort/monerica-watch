@@ -7215,7 +7215,7 @@
     "description": "Automatic cryptocurrency exchange. Zero KYC, zero registration. No IP collection, no metadata logging.",
     "rating": {
       "average": 4.8,
-      "reviews": 22
+      "reviews": 23
     },
     "added": "2026-04-09",
     "updated": "2026-12-20"
@@ -28532,6 +28532,21 @@
     "description": "Web hosting company offering shared and DMCA-free hosting, KVM and OpenVZ VPS, RDP and dedicated servers in the USA, France, Germany and the Netherlands.",
     "added": "2025-09-07",
     "updated": "2026-12-20"
+  },
+  "vramix": {
+    "name": "Vramix",
+    "slug": "vramix",
+    "profileUrl": "https://monerica.com/site/vramix",
+    "website": "https://vramix.com/",
+    "category": "Web Hosting",
+    "subcategory": "GPU Servers",
+    "categoryUrl": "https://monerica.com/web-hosting/gpu-servers",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-25",
+    "description": "Dedicated GPU servers from RTX 4090 to H200 for LLM inference, ComfyUI and fine-tuning, with root SSH, prepaid hourly rental from 3 hours to 30 days and no auto-renewal.",
+    "added": "2026-12-25",
+    "updated": "2026-12-25"
   },
   "vuto": {
     "name": "Vuto",
