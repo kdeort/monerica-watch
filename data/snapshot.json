@@ -1708,8 +1708,8 @@
       }
     ],
     "category": "Merchant Services",
-    "subcategory": "Open Source Projects",
-    "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
+    "subcategory": "Miscellaneous",
+    "categoryUrl": "https://monerica.com/merchant-services/miscellaneous",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "None",
@@ -1717,9 +1717,9 @@
       "vpn": "Allowed",
       "tor": "Allowed"
     },
-    "description": "Moderated no-JS Monero escrow on Tor for legitimate freelance work, digital goods, and services. Dedicated subaddress per deal, verifiable tx_key payouts, and /sample demo.",
+    "description": "Moderated no-JS escrow on Tor v3 for freelance work, digital goods and services, with non-custodial 2-of-3 multisig, per-deal subaddresses and PGP-signed payout proofs.",
     "added": "2026-12-21",
-    "updated": "2026-12-21"
+    "updated": "2026-12-25"
   },
   "artix-linux": {
     "name": "Artix Linux",
@@ -2621,7 +2621,7 @@
     "description": "Swap BTC, XMR, ETH, LTC, ZEC, SOL, AVAX, TRX and USDT with no account and no KYC. Floating or fixed rate, non-custodial, paid straight to your wallet.",
     "rating": {
       "average": 5,
-      "reviews": 5
+      "reviews": 6
     },
     "added": "2025-03-09",
     "updated": "2026-12-20"
@@ -4885,7 +4885,6 @@
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
     "kycPolicy": "Rare KYC",
-    "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "tags": [
       "Account Not Required",
@@ -5953,7 +5952,7 @@
     "founded": "2026-11-12",
     "description": "Browser-based atomic swaps between Bitcoin, Monero (XMR) and Litecoin on BasicSwap. Non-custodial, no account or ID; swap keys stay on your device.",
     "added": "2026-12-11",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "counseling-practice-r-l-fellner": {
     "name": "Counseling Practice R.L.Fellner",
@@ -12823,7 +12822,7 @@
     "founded": "2026-11-26",
     "description": "Instant crypto swap service with floating and fixed rates, 22 interface languages, many coin pairs, order tracking by status and a partner API with revenue share.",
     "added": "2026-12-11",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "kvantis": {
     "name": "Kvantis",
@@ -18123,7 +18122,7 @@
     "founded": "2026-12-02",
     "description": "Instant crypto swaps between LTC (MWEB), XMR and ZEC with floating rates and Tor and VPN access.",
     "added": "2026-12-11",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "nicevps-net": {
     "name": "NiceVPS.net",
@@ -18988,7 +18987,7 @@
     "description": "Create a Visa card with Apple Pay and Google Pay support, ATM withdrawals, and the ability to send funds directly to your ACH bank account \u2014 all without KYC.",
     "rating": {
       "average": 4.4,
-      "reviews": 16
+      "reviews": 17
     },
     "added": "2026-09-15",
     "updated": "2026-12-20"
@@ -19820,7 +19819,7 @@
     "founded": "2026-09-11",
     "description": "Residential, ISP and mobile proxies with Tor access. Residential Unlimited shows uptime, speed and blacklist records before you rent an IP.",
     "added": "2026-12-18",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "p2p-isp": {
     "name": "P2P ISP",
@@ -25637,7 +25636,7 @@
     "founded": "2025-11-18",
     "description": "Swap aggregator comparing live quotes from 10+ exchange partners side by side, with fixed and floating rates, direct payouts to your own wallet and live swap status tracking.",
     "added": "2026-12-18",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "swapcore": {
     "name": "Swapcore",
@@ -25986,7 +25985,7 @@
     "founded": "2024-02-04",
     "description": "Crypto-to-crypto swap service with floating spot rates, 160+ coins and tokens across chains, and a Private Swap option that pays out from a separate wallet.",
     "added": "2026-12-18",
-    "updated": "2026-12-18"
+    "updated": "2026-12-25"
   },
   "swapscout": {
     "name": "SwapScout",
@@ -28091,7 +28090,7 @@
     "founded": "2026-11-26",
     "description": "Uncensored and abliterated open-weight AI models via chat and an OpenAI/Anthropic-compatible API, with prepaid credit, Tor onion access and no stored prompts.",
     "added": "2026-12-11",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "veilrack": {
     "name": "VeilRack",
