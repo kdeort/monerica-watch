@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T20:22:06Z",
-  "total": 1538,
+  "generated": "2026-12-26T04:00:49Z",
+  "total": 1539,
   "verified": 289,
-  "admitted": 1084,
+  "admitted": 1085,
   "questionable": 92,
   "scam": 73,
   "no_kyc": 433,
-  "tor_enabled": 165,
+  "tor_enabled": 166,
   "active_warnings": [
     {
       "name": "AnonGiftCards",

@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 25 Dec 2026 22:25:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:19:25 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Zero Say — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/zero-say</link>
+      <description>Category: Phone &amp; SMS › VoIP, Calling &amp; Messaging | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">zero-say-NEW_LISTING-2026-12-26T04:19:25Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Vramix — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
       <link>https://monerica.com/site/vramix</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/arrabon-escrow</link>
       <description>Category: Merchant Services › Open Source Projects | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
       <guid isPermaLink="false">arrabon-escrow-NEW_LISTING-2026-12-21T14:02:51Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] HashRidge — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/hashridge</link>
-      <description>Category: Mining › Pools | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">hashridge-NEW_LISTING-2026-12-21T14:02:51Z</guid>
     </item>
   </channel>
 </rss>

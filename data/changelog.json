@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-26T04:19:25Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Zero Say",
+    "slug": "zero-say",
+    "category": "Phone & SMS \u203a VoIP, Calling & Messaging",
+    "profileUrl": "https://monerica.com/site/zero-say",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-25T12:57:52Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1987,16 +1997,6 @@
     "slug": "nordbastion",
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/nordbastion",
-    "detail": "Removed from directory (was Scam)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "OpenMonero",
-    "slug": "openmonero",
-    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
-    "profileUrl": "https://monerica.com/site/openmonero",
     "detail": "Removed from directory (was Scam)"
   }
 ]

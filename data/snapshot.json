@@ -2118,7 +2118,7 @@
     "description": "Private Cross Chain Swaps. Buy and exchange \u2014 fast, secure, no limits or default KYC. Low fees, instant swaps, and free AML verification.",
     "rating": {
       "average": 4.9,
-      "reviews": 16
+      "reviews": 17
     },
     "added": "2025-12-09",
     "updated": "2026-12-20"
@@ -4936,7 +4936,7 @@
     "founded": "2026-12-02",
     "description": "Free XMR price chart built only from peer-to-peer markets (Bisq, Haveno, BasicSwap, eigenwallet) with open-offer depth, no exchange data, a no-JS view and a Tor mirror.",
     "added": "2026-12-12",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "checki2p": {
     "name": "CheckI2P",
@@ -26202,6 +26202,12 @@
     "slug": "swaptitan",
     "profileUrl": "https://monerica.com/site/swaptitan",
     "website": "https://swaptitan.net",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://co476vm6yazusfjfeds7blfgpb5tyjj5e3nrx644emhzroi5gpjugvqd.onion"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
@@ -26214,13 +26220,15 @@
       "Account Not Required",
       "Affiliate Program",
       "API Available",
+      "DMCA Ignored",
       "Email Not Required",
+      "Letter of Guarantee",
       "Sells Tor Exit Hosting"
     ],
     "founded": "2026-04-11",
     "description": "Non-custodial swaps, Monero privacy routing, UnchainedSwap, integrated UnchainedWallet, RiftBeam DEX aggregation, Solana swaps, cross-chain,live,comparison, Paysafe to XMR",
     "added": "2026-12-04",
-    "updated": "2026-12-23"
+    "updated": "2026-12-25"
   },
   "swaptrade": {
     "name": "SwapTrade",
@@ -28564,7 +28572,7 @@
     "founded": "2026-07-12",
     "description": "Uncensored AI chat, coding agent and CLI, API with 524k context, image generation and editing, and an MCP server for developers.",
     "added": "2026-12-12",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "w3bs3c": {
     "name": "W3BS3C",
@@ -30803,6 +30811,21 @@
     "description": "End-to-end encrypted messenger that runs entirely over Tor. Messages travel directly between devices. Nothing in the middle to hack, subpoena, or shut down.",
     "added": "2026-04-06",
     "updated": "2026-12-20"
+  },
+  "zero-say": {
+    "name": "Zero Say",
+    "slug": "zero-say",
+    "profileUrl": "https://monerica.com/site/zero-say",
+    "website": "https://zerosay.com/",
+    "category": "Phone & SMS",
+    "subcategory": "VoIP, Calling & Messaging",
+    "categoryUrl": "https://monerica.com/phone-and-sms/voip-calling-and-messaging",
+    "status": "Admitted",
+    "country": "SE",
+    "founded": "2026-09-08",
+    "description": "End-to-end encrypted messenger with no phone number or email needed to sign up. Creators run paid channels with monthly memberships, paid messages and tips.",
+    "added": "2026-12-25",
+    "updated": "2026-12-25"
   },
   "zero-to-monero-second-edition": {
     "name": "Zero to Monero: Second Edition",
