@@ -4,7 +4,31 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:19:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:18:47 +0000</lastBuildDate>
+    <item>
+      <title>[KYC_CHANGE] acechange.io — KYC policy changed: Shotgun KYC → Varies By Provider</title>
+      <link>https://monerica.com/site/acechange-io</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Shotgun KYC → Varies By Provider</description>
+      <guid isPermaLink="false">acechange-io-KYC_CHANGE-2026-12-26T21:18:47Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] GrineoPay — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/grineopay</link>
+      <description>Category: Merchant Services › Integrations | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">grineopay-NEW_LISTING-2026-12-26T21:18:47Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Strox.pw — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/strox-pw</link>
+      <description>Category: Web Hosting › Offshore &amp; Privacy Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">strox-pw-NEW_LISTING-2026-12-26T21:18:47Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] ZanoX — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/zanox</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">zanox-REMOVED_LISTING-2026-12-26T21:18:47Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Zero Say — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/zero-say</link>
@@ -220,30 +244,6 @@
       <link>https://monerica.com/site/azura</link>
       <description>Category: Cards › Reloadable Cards | Status changed: Admitted → Scam</description>
       <guid isPermaLink="false">azura-STATUS_CHANGE-2026-12-21T23:58:58Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] Azura — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/azura</link>
-      <description>Category: Cards › Reloadable Cards | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">azura-WARNING_ADDED-2026-12-21T23:58:58Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] HULDRA — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/huldra</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">huldra-NEW_LISTING-2026-12-21T23:58:58Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] P.CASH Wallet — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/p-cash-wallet</link>
-      <description>Category: Wallets › Mobile Wallets | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">p-cash-wallet-NEW_LISTING-2026-12-21T23:58:58Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Arrabon Escrow — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/arrabon-escrow</link>
-      <description>Category: Merchant Services › Open Source Projects | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">arrabon-escrow-NEW_LISTING-2026-12-21T14:02:51Z</guid>
     </item>
   </channel>
 </rss>

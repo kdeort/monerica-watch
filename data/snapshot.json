@@ -564,19 +564,20 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Shotgun KYC",
+    "kycPolicy": "Varies By Provider",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "tags": [
       "Account Not Required",
+      "Affiliate Program",
       "API Available",
       "Email Not Required"
     ],
     "country": "CR",
     "founded": "2019-10-23",
-    "description": "Web-based cryptocurrency swaps, including Bitcoin and Monero. Offers fixed and floating exchange rates, order tracking, and cryptocurrency tools.",
+    "description": "Instant crypto swap service with 1,900+ coins on 130+ networks, fixed or floating rates, private order tracking, and use in the browser or Telegram.",
     "added": "2026-04-08",
-    "updated": "2026-12-20"
+    "updated": "2026-12-26"
   },
   "addy-io": {
     "name": "addy.io",
@@ -769,7 +770,7 @@
     "founded": "2026-12-14",
     "description": "Haveno instance for buying and selling XMR P2P.",
     "added": "2026-12-19",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "airvpn": {
     "name": "AirVPN",
@@ -7217,7 +7218,7 @@
       "reviews": 23
     },
     "added": "2026-04-09",
-    "updated": "2026-12-20"
+    "updated": "2026-12-26"
   },
   "dfx-ag": {
     "name": "DFX AG",
@@ -9088,7 +9089,7 @@
     "founded": "2026-05-08",
     "description": "VPN with WireGuard, AmneziaWG, VLESS and Shadowsocks configs delivered in a Telegram bot, with QR codes, DPI-resistant protocols and a free 3-day trial.",
     "added": "2026-12-12",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "freiexchange": {
     "name": "FreiExchange",
@@ -10266,6 +10267,25 @@
     },
     "added": "2026-05-01",
     "updated": "2026-12-20"
+  },
+  "grineopay": {
+    "name": "GrineoPay",
+    "slug": "grineopay",
+    "profileUrl": "https://monerica.com/site/grineopay",
+    "website": "https://grineopay.com",
+    "category": "Merchant Services",
+    "subcategory": "Integrations",
+    "categoryUrl": "https://monerica.com/merchant-services/integrations",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "tags": [
+      "API Available"
+    ],
+    "country": "US",
+    "founded": "2022-10-06",
+    "description": "Non-custodial crypto payment gateway with checkout, payment links, invoices, plugins and an API for merchants, instant payouts and a flat per-transaction fee.",
+    "added": "2026-12-26",
+    "updated": "2026-12-26"
   },
   "groza": {
     "name": "Groza",
@@ -12622,9 +12642,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-13",
-    "description": "Noncustodial swap aggregator comparing live quotes from several liquidity providers, with fixed and floating rates, 860+ coins and direct payouts to your own wallet.",
+    "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes. No registration, no KYC. Fixed, floating or exact-receive. 1% fee included in the quote.",
     "added": "2026-12-20",
-    "updated": "2026-12-20"
+    "updated": "2026-12-26"
   },
   "kpowbit-exchange": {
     "name": "KpowBIT Exchange",
@@ -13205,7 +13225,7 @@
     "founded": "2026-11-27",
     "description": "Prepaid travel eSIMs for countries, regions and worldwide, delivered by email in minutes. Data plans for 150+ destinations, no account or ID needed.",
     "added": "2026-12-19",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "legionbox": {
     "name": "Legionbox",
@@ -17495,7 +17515,7 @@
     },
     "description": "Open-source peer-to-peer board for buying and selling Monero, Bitcoin and more. Non-custodial with no escrow; trades are arranged in end-to-end encrypted chat.",
     "added": "2026-12-19",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "motiv-ngo": {
     "name": "Motiv NGO",
@@ -20361,7 +20381,7 @@
     "founded": "2018-12-03",
     "description": "PHP source code encoder and licensing tool with loader-based and loaderless protection for PHP 5, 7 and 8, on Windows, Linux and macOS.",
     "added": "2026-12-12",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "phreeli": {
     "name": "Phreeli",
@@ -21400,7 +21420,7 @@
     "founded": "2026-06-23",
     "description": "Residential, premium residential, datacenter and 4G/5G mobile proxies billed per GB. No subscription, bandwidth never expires. HTTP + SOCKS5, country/city/ASN targeting.",
     "added": "2026-10-18",
-    "updated": "2026-12-20"
+    "updated": "2026-12-26"
   },
   "proxy-monster": {
     "name": "proxy.monster",
@@ -24128,7 +24148,7 @@
     "founded": "2026-08-24",
     "description": "SimpleX Chat's official name service. Register a short .simplex name that points to your SimpleX channel and contact address, held by a wallet only you control.",
     "added": "2026-12-12",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "simplified-privacy": {
     "name": "Simplified Privacy",
@@ -25481,6 +25501,20 @@
     "description": "VPS hosting on AMD Ryzen servers with NVMe SSD storage and DDoS protection, in Poland, the USA and Singapore.",
     "added": "2025-06-30",
     "updated": "2026-12-20"
+  },
+  "strox-pw": {
+    "name": "Strox.pw",
+    "slug": "strox-pw",
+    "profileUrl": "https://monerica.com/site/strox-pw",
+    "website": "https://strox.pw",
+    "category": "Web Hosting",
+    "subcategory": "Offshore & Privacy Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/offshore",
+    "status": "Admitted",
+    "founded": "2026-11-28",
+    "description": "Offshore cPanel shared hosting, KVM Linux VPS servers in Romania and US Windows 10 RDP with instant deployment.",
+    "added": "2026-12-26",
+    "updated": "2026-12-26"
   },
   "suisse-gold": {
     "name": "Suisse Gold",
@@ -27115,7 +27149,7 @@
     "founded": "2026-04-16",
     "description": "NVMe cloud VPS hosting in the UK, Germany, France and the USA, plus bare-metal dedicated servers across 16 hubs, with full root access and no ID documents on standard orders.",
     "added": "2026-12-12",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "tokensfund": {
     "name": "Tokensfund",
@@ -29196,7 +29230,7 @@
     "founded": "2026-10-27",
     "description": "Spot crypto exchange with an order book, AMM liquidity pools, one-step swaps, fixed savings, on-chain staking, an API and a proof of reserves page.",
     "added": "2026-12-19",
-    "updated": "2026-12-19"
+    "updated": "2026-12-26"
   },
   "xeovo": {
     "name": "Xeovo",
@@ -30686,33 +30720,6 @@
     "added": "2026-12-14",
     "updated": "2026-12-21"
   },
-  "zanox": {
-    "name": "ZanoX",
-    "slug": "zanox",
-    "profileUrl": "https://monerica.com/site/zanox",
-    "website": "https://zanox.io",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "liquidity": "Third Party",
-    "rates": "Fixed & Float",
-    "javascript": "Required",
-    "restrictions": {
-      "countriesNotServed": [
-        "US"
-      ]
-    },
-    "tags": [
-      "Account Not Required",
-      "API Available",
-      "Email Not Required"
-    ],
-    "founded": "2024-11-11",
-    "description": "Non-custodial instant crypto swaps with no traditional KYC and no signup \u2014 swap the privacy coin Zano (ZANO) and other assets directly from your own wallet.",
-    "added": "2026-06-05",
-    "updated": "2026-12-20"
-  },
   "zaperia": {
     "name": "Zaperia",
     "slug": "zaperia",
@@ -30825,7 +30832,7 @@
     "founded": "2026-09-08",
     "description": "End-to-end encrypted messenger with no phone number or email needed to sign up. Creators run paid channels with monthly memberships, paid messages and tips.",
     "added": "2026-12-25",
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   "zero-to-monero-second-edition": {
     "name": "Zero to Monero: Second Edition",

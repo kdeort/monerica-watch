@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-26T21:18:47Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "acechange.io",
+    "slug": "acechange-io",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/acechange-io",
+    "detail": "KYC policy changed: Shotgun KYC \u2192 Varies By Provider"
+  },
+  {
+    "timestamp": "2026-12-26T21:18:47Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "GrineoPay",
+    "slug": "grineopay",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/grineopay",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-26T21:18:47Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Strox.pw",
+    "slug": "strox-pw",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/strox-pw",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-26T21:18:47Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "ZanoX",
+    "slug": "zanox",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/zanox",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-26T04:19:25Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1958,45 +1998,5 @@
     "category": "Finance \u203a Charts, Prices & Market Data",
     "profileUrl": "https://monerica.com/site/haveno-markets",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Bounties",
-    "slug": "monero-bounties",
-    "category": "Jobs & Freelancers \u203a Funding, Grants & Bounties",
-    "profileUrl": "https://monerica.com/site/monero-bounties",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Web",
-    "slug": "monero-web",
-    "category": "Wallets \u203a Web & Browser Wallets",
-    "profileUrl": "https://monerica.com/site/monero-web",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Nitro Eggs",
-    "slug": "nitro-eggs",
-    "category": "Businesses \u203a Miscellaneous",
-    "profileUrl": "https://monerica.com/site/nitro-eggs",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "NordBastion",
-    "slug": "nordbastion",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/nordbastion",
-    "detail": "Removed from directory (was Scam)"
   }
 ]
