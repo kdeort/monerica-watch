@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-27T21:49:42Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "NoctVPN",
+    "slug": "noctvpn",
+    "category": "VPNs & Proxies \u203a Outside the 14 Eyes",
+    "profileUrl": "https://monerica.com/site/noctvpn",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-27T21:49:42Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "OpenBazaar",
+    "slug": "openbazaar",
+    "category": "Merchant Services \u203a Open Source Projects",
+    "profileUrl": "https://monerica.com/site/openbazaar",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-27T21:49:42Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Sekuron",
+    "slug": "sekuron",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/sekuron",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-27T21:49:42Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "xmrchain.net",
+    "slug": "xmrchain-net",
+    "category": "Utilities \u203a Blockchain Explorers",
+    "profileUrl": "https://monerica.com/site/xmrchain-net",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
     "timestamp": "2026-12-27T12:33:39Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1958,45 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/kryex",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-09T09:13:57Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Segmara",
-    "slug": "segmara",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/segmara",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "LowCostServ",
-    "slug": "lowcostserv",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/lowcostserv",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "LowCostServ",
-    "slug": "lowcostserv",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/lowcostserv",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Neko Swap",
-    "slug": "neko-swap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/neko-swap",
-    "detail": "Status changed: Admitted \u2192 Verified"
   }
 ]

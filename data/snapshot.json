@@ -949,7 +949,7 @@
     "founded": "2022-07-17",
     "description": "Proxy buyer for AliExpress, eBay and Amazon. Paste a product link, see the price with shipping and import tax, and the item is bought and sent to you. Guest checkout.",
     "added": "2026-12-20",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "alkaline": {
     "name": "Alkaline",
@@ -14506,7 +14506,7 @@
     "founded": "2026-09-21",
     "description": "Instant exchange for Monero, Bitcoin and other coins across networks at a fixed or floating rate. No account needed, and every order can be tracked.",
     "added": "2026-12-13",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "mentality-cloud-services": {
     "name": "Mentality Cloud Services",
@@ -17077,7 +17077,7 @@
     "founded": "2026-12-08",
     "description": "Private marketplace for goods, services and digital products with automatic escrow and buyer and seller protection.",
     "added": "2026-12-13",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "moneropostage": {
     "name": "Moneropostage",
@@ -18333,6 +18333,24 @@
     "added": "2026-10-14",
     "updated": "2026-12-27"
   },
+  "noctvpn": {
+    "name": "NoctVPN",
+    "slug": "noctvpn",
+    "profileUrl": "https://monerica.com/site/noctvpn",
+    "website": "https://noctvpn.com",
+    "category": "VPNs & Proxies",
+    "subcategory": "Outside the 14 Eyes",
+    "categoryUrl": "https://monerica.com/vpns/outside-14-eyes",
+    "status": "Admitted",
+    "restrictions": {
+      "vpn": "Allowed"
+    },
+    "country": "EE",
+    "founded": "2026-12-12",
+    "description": "European RAM-only privacy VPN (TLS 1.3, VLESS+Reality, open-source clients, zero logs, 5 devices, 500 GB/mo, 3-day test $0.99, crypto & Telegram Stars).",
+    "added": "2026-12-27",
+    "updated": "2026-12-27"
+  },
   "nodata-hosting-solutions": {
     "name": "NoData Hosting Solutions",
     "slug": "nodata-hosting-solutions",
@@ -19440,6 +19458,20 @@
     "founded": "2014-08-30",
     "description": "Simplifying aliasing in a shifting tech world\u2014helping users move to private, secure systems, even if they\u2019re just now memorizing email addresses.",
     "added": "2025-04-15",
+    "updated": "2026-12-27"
+  },
+  "openbazaar": {
+    "name": "OpenBazaar",
+    "slug": "openbazaar",
+    "profileUrl": "https://monerica.com/site/openbazaar",
+    "website": "https://www.openbazaar.org/",
+    "category": "Merchant Services",
+    "subcategory": "Open Source Projects",
+    "categoryUrl": "https://monerica.com/merchant-services/open-source-projects",
+    "status": "Admitted",
+    "founded": "2014-04-25",
+    "description": "Open-source app for running your own storefront and buying directly from independent sellers, with no platform fees, coupon codes, shipping options and verified reviews.",
+    "added": "2026-12-27",
     "updated": "2026-12-27"
   },
   "opengateway": {
@@ -21501,7 +21533,7 @@
     "founded": "2026-02-17",
     "description": "Residential, static ISP, datacenter and rotating IPv6 proxies in 195 countries over HTTP(S) and SOCKS5, with sub-users and a reseller API.",
     "added": "2026-12-13",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "proxypagos": {
     "name": "ProxyPagos",
@@ -22541,7 +22573,7 @@
     "founded": "2026-12-10",
     "description": "Residential, mobile, ISP and datacenter proxies in 200+ countries, sold per GB with credit that never expires, plus speed and day based datacenter, ISP and IPv6 plans.",
     "added": "2026-12-13",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "rimgo": {
     "name": "Rimgo",
@@ -22927,7 +22959,7 @@
     "description": "Private crypto swaps. No KYC, no accounts, no data stored. Every trade secured by escrow, with fees built into the rate.",
     "rating": {
       "average": 4.8,
-      "reviews": 29
+      "reviews": 30
     },
     "added": "2025-12-04",
     "updated": "2026-12-27"
@@ -23162,7 +23194,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Fixed & Float",
@@ -25912,7 +25944,7 @@
     "founded": "2026-12-06",
     "description": "Non-custodial Telegram bot comparing live swap routes from Trocador and ChangeNOW for XMR, BTC, ETH, LTC, SOL, ZEC, USDT and USDC. Shows provider KYC ratings.",
     "added": "2026-12-06",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "swapped": {
     "name": "Swapped",
@@ -27268,7 +27300,7 @@
     ],
     "country": "AE",
     "founded": "2026-05-16",
-    "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps, and 0% TokensFund fee.",
+    "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps.",
     "rating": {
       "average": 4.7,
       "reviews": 19
@@ -30149,7 +30181,7 @@
     "category": "Utilities",
     "subcategory": "Blockchain Explorers",
     "categoryUrl": "https://monerica.com/utilities/blockchain-explorers",
-    "status": "Admitted",
+    "status": "Verified",
     "javascript": "None",
     "founded": "2016-09-22",
     "description": "Open-source Monero (XMR) blockchain explorer with no JavaScript, cookies or trackers. Look up blocks, transactions and the mempool; testnet and stagenet explorers linked.",
