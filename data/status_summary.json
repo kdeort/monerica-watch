@@ -1,83 +1,13 @@
 {
-  "generated": "2026-12-26T20:09:44Z",
-  "total": 1540,
-  "verified": 289,
-  "admitted": 1086,
+  "generated": "2026-12-27T03:32:06Z",
+  "total": 1543,
+  "verified": 290,
+  "admitted": 1087,
   "questionable": 92,
-  "scam": 73,
-  "no_kyc": 434,
+  "scam": 74,
+  "no_kyc": 436,
   "tor_enabled": 166,
   "active_warnings": [
-    {
-      "name": "AnonGiftCards",
-      "slug": "anongiftcards",
-      "profileUrl": "https://monerica.com/site/anongiftcards",
-      "category": "Cards \u203a Gift Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-25"
-    },
-    {
-      "name": "HodlCards",
-      "slug": "hodlcards",
-      "profileUrl": "https://monerica.com/site/hodlcards",
-      "category": "Cards \u203a Gift Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-24"
-    },
-    {
-      "name": "Nanswap",
-      "slug": "nanswap",
-      "profileUrl": "https://monerica.com/site/nanswap",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Shotgun KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-24"
-    },
-    {
-      "name": "Bitfares",
-      "slug": "bitfares",
-      "profileUrl": "https://monerica.com/site/bitfares",
-      "category": "Businesses \u203a Travel & Accommodation",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-23"
-    },
-    {
-      "name": "OpenGateway",
-      "slug": "opengateway",
-      "profileUrl": "https://monerica.com/site/opengateway",
-      "category": "Businesses \u203a AI Services",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-22"
-    },
-    {
-      "name": "aaprivacy",
-      "slug": "aaprivacy",
-      "profileUrl": "https://monerica.com/site/aaprivacy",
-      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-21"
-    },
-    {
-      "name": "Azura",
-      "slug": "azura",
-      "profileUrl": "https://monerica.com/site/azura",
-      "category": "Cards \u203a Reloadable Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-21"
-    },
     {
       "name": "0x01",
       "slug": "0x01",
@@ -86,7 +16,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "0xnull",
@@ -96,7 +26,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "1xmr",
@@ -106,7 +36,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "404.cash",
@@ -116,7 +46,7 @@
       "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "67.tax",
@@ -126,7 +56,7 @@
       "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Aeronnect",
@@ -136,7 +66,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Anon Shop",
@@ -146,7 +76,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "AnonRDP",
@@ -156,7 +86,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Apple Bitcoins",
@@ -166,7 +96,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "ARZ Host",
@@ -176,7 +106,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "AVA Hosting",
@@ -186,7 +116,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Axon",
@@ -196,7 +126,17 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "Azura",
+      "slug": "azura",
+      "profileUrl": "https://monerica.com/site/azura",
+      "category": "Cards \u203a Reloadable Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-27"
     },
     {
       "name": "Beluga",
@@ -206,7 +146,7 @@
       "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "BigONE",
@@ -216,7 +156,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "BIM Exchange",
@@ -226,7 +166,7 @@
       "status": "Questionable",
       "kycPolicy": "Varies By Provider",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Bitgolder",
@@ -236,7 +176,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Bitpapa",
@@ -246,7 +186,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "BloomSMS",
@@ -256,7 +196,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Blynex",
@@ -266,7 +206,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Btc Bullions",
@@ -276,7 +216,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "BTC Mints",
@@ -286,7 +226,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Bull Miners",
@@ -296,7 +236,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "ByFiswap",
@@ -306,7 +246,7 @@
       "status": "Scam",
       "kycPolicy": "Rare KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "ChangeHero",
@@ -316,7 +256,7 @@
       "status": "Questionable",
       "kycPolicy": "Rare KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Changelly",
@@ -326,7 +266,7 @@
       "status": "Questionable",
       "kycPolicy": "Shotgun KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Changer-man",
@@ -336,7 +276,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CharityHost.org",
@@ -346,7 +286,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CJS CDKeys",
@@ -356,7 +296,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Cloudarion",
@@ -366,7 +306,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CloudSat",
@@ -376,7 +316,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CoinCraddle",
@@ -386,7 +326,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Cointivo.com",
@@ -396,7 +336,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Crypto Bitmart",
@@ -406,7 +346,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CryptoCard",
@@ -416,7 +356,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Crypton.sh",
@@ -426,7 +366,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CryptoPostage",
@@ -436,7 +376,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Cryptostamps",
@@ -446,7 +386,7 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Crystal Trade",
@@ -456,7 +396,7 @@
       "status": "Questionable",
       "kycPolicy": "Shotgun KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "CyberFear",
@@ -466,7 +406,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "DarkVps",
@@ -476,7 +416,7 @@
       "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "Dex.CR",
@@ -486,7 +426,7 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "disapeer",
@@ -496,7 +436,7 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
     },
     {
       "name": "DoHost",
@@ -506,7 +446,67 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-20"
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "DotWee",
+      "slug": "dotwee",
+      "profileUrl": "https://monerica.com/site/dotwee",
+      "category": "Web Hosting \u203a Domains & DNS",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "Duino-Coin",
+      "slug": "duino-coin",
+      "profileUrl": "https://monerica.com/site/duino-coin",
+      "category": "Businesses \u203a Blockchain Services",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "EasyCCV",
+      "slug": "easyccv",
+      "profileUrl": "https://monerica.com/site/easyccv",
+      "category": "Cards \u203a Prepaid Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "El Capo",
+      "slug": "el-capo",
+      "profileUrl": "https://monerica.com/site/el-capo",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "Exchange XMR",
+      "slug": "exchange-xmr",
+      "profileUrl": "https://monerica.com/site/exchange-xmr",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "Exodia",
+      "slug": "exodia",
+      "profileUrl": "https://monerica.com/site/exodia",
+      "category": "Web Hosting \u203a Cloud Resellers",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-27"
     }
   ]
 }

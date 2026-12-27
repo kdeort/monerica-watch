@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-27T03:58:24Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "AnonRouter",
+    "slug": "anonrouter",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/anonrouter",
+    "detail": "Added to directory (Status: Verified, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-27T03:58:24Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "BuyDomainsCrypto",
+    "slug": "buydomainscrypto",
+    "category": "Web Hosting \u203a Domains & DNS",
+    "profileUrl": "https://monerica.com/site/buydomainscrypto",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-27T03:58:24Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Sekuron",
+    "slug": "sekuron",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/sekuron",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-27T03:58:24Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "sms.lease",
+    "slug": "sms-lease",
+    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
+    "profileUrl": "https://monerica.com/site/sms-lease",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-27T03:58:24Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "sms.lease",
+    "slug": "sms-lease",
+    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
+    "profileUrl": "https://monerica.com/site/sms-lease",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
     "timestamp": "2026-12-26T21:18:47Z",
     "type": "KYC_CHANGE",
     "severity": "medium",
@@ -1948,55 +1998,5 @@
     "category": "Businesses \u203a AI Services",
     "profileUrl": "https://monerica.com/site/opengateway",
     "detail": "Added to directory (Status: Questionable, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "PinHeat",
-    "slug": "pinheat",
-    "category": "Businesses \u203a Marketing",
-    "profileUrl": "https://monerica.com/site/pinheat",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Skytelecom.io",
-    "slug": "skytelecom-io",
-    "category": "Phone & SMS \u203a VoIP, Calling & Messaging",
-    "profileUrl": "https://monerica.com/site/skytelecom-io",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Andreas M. Antonopoulos - Shop",
-    "slug": "andreas-m-antonopoulos-shop",
-    "category": "Businesses \u203a Monero Merchandise & Hardware",
-    "profileUrl": "https://monerica.com/site/andreas-m-antonopoulos-shop",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Best Wallet",
-    "slug": "best-wallet",
-    "category": "Wallets \u203a Desktop Wallets",
-    "profileUrl": "https://monerica.com/site/best-wallet",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "haveno.markets",
-    "slug": "haveno-markets",
-    "category": "Finance \u203a Charts, Prices & Market Data",
-    "profileUrl": "https://monerica.com/site/haveno-markets",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]
