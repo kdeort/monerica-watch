@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-27T12:33:39Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Ceruleus",
+    "slug": "ceruleus",
+    "category": "Businesses \u203a Artwork",
+    "profileUrl": "https://monerica.com/site/ceruleus",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-27T12:33:39Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "NoIDVoIP",
+    "slug": "noidvoip",
+    "category": "Phone & SMS \u203a VoIP, Calling & Messaging",
+    "profileUrl": "https://monerica.com/site/noidvoip",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-27T03:58:24Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1978,25 +1998,5 @@
     "category": "Exchanges \u203a Aggregators",
     "profileUrl": "https://monerica.com/site/neko-swap",
     "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "NoKYCsim",
-    "slug": "nokycsim",
-    "category": "Phone & SMS \u203a eSIMs & SIM Cards",
-    "profileUrl": "https://monerica.com/site/nokycsim",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-08T22:58:25Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "OpenGateway",
-    "slug": "opengateway",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/opengateway",
-    "detail": "Added to directory (Status: Questionable, KYC: Not Stated)"
   }
 ]

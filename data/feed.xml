@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sun, 27 Dec 2026 03:58:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:33:39 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Ceruleus — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/ceruleus</link>
+      <description>Category: Businesses › Artwork | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">ceruleus-NEW_LISTING-2026-12-27T12:33:39Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] NoIDVoIP — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/noidvoip</link>
+      <description>Category: Phone &amp; SMS › VoIP, Calling &amp; Messaging | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">noidvoip-NEW_LISTING-2026-12-27T12:33:39Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] AnonRouter — Added to directory (Status: Verified, KYC: Not Stated)</title>
       <link>https://monerica.com/site/anonrouter</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/eagleswap</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Questionable)</description>
       <guid isPermaLink="false">eagleswap-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Monero México — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/monero-mexico</link>
-      <description>Category: Media › News (Other Languages) | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">monero-mexico-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Onyx — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/onyx</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">onyx-REMOVED_LISTING-2026-12-22T18:40:09Z</guid>
     </item>
   </channel>
 </rss>

@@ -4633,6 +4633,22 @@
     "added": "2025-08-27",
     "updated": "2026-12-27"
   },
+  "ceruleus": {
+    "name": "Ceruleus",
+    "slug": "ceruleus",
+    "profileUrl": "https://monerica.com/site/ceruleus",
+    "website": "https://ceruleus0.com/about/commissions",
+    "category": "Businesses",
+    "subcategory": "Artwork",
+    "categoryUrl": "https://monerica.com/businesses/artwork",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "US",
+    "founded": "2022-12-23",
+    "description": "Commission artist offering portrait and full-body drawings and digital paintings, plus graphic novels on industrialization, the ethics of technology and war theory.",
+    "added": "2026-12-27",
+    "updated": "2026-12-27"
+  },
   "cexswap": {
     "name": "CEXSwap",
     "slug": "cexswap",
@@ -12678,7 +12694,7 @@
     "founded": "2026-12-13",
     "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes. No registration, no KYC. Fixed, floating or exact-receive. 1% fee included in the quote.",
     "added": "2026-12-20",
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   "kpowbit-exchange": {
     "name": "KpowBIT Exchange",
@@ -16878,7 +16894,7 @@
     "founded": "2026-12-14",
     "description": "P2P marketplace to buy and sell Monero with escrow, listings by country and payment method, 0% maker fee promotions, a Tor mirror, an API and no logs or analytics.",
     "added": "2026-12-20",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "monerokon": {
     "name": "MoneroKon",
@@ -18414,6 +18430,21 @@
     "founded": "2026-09-05",
     "description": "Prepaid data-only travel eSIMs for 180+ countries with instant QR delivery. Buy on the website or through a Telegram bot, with no passport, selfie or ID number needed.",
     "added": "2026-11-17",
+    "updated": "2026-12-27"
+  },
+  "noidvoip": {
+    "name": "NoIDVoIP",
+    "slug": "noidvoip",
+    "profileUrl": "https://monerica.com/site/noidvoip",
+    "website": "https://noidvoip.com/",
+    "category": "Phone & SMS",
+    "subcategory": "VoIP, Calling & Messaging",
+    "categoryUrl": "https://monerica.com/phone-and-sms/voip-calling-and-messaging",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-23",
+    "description": "No-KYC SIP trunks with pass-through caller ID for PBX operators, call centers and AI voice agents, with DID numbers in 190+ destinations and a 48-hour trial.",
+    "added": "2026-12-27",
     "updated": "2026-12-27"
   },
   "noirtrade": {
