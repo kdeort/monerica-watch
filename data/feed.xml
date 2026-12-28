@@ -4,7 +4,37 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Sun, 27 Dec 2026 21:49:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:26:50 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] ishosting — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/ishosting</link>
+      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">ishosting-STATUS_CHANGE-2026-12-28T04:26:50Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] ishosting — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/ishosting</link>
+      <description>Category: Web Hosting › VPS Hosting | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">ishosting-WARNING_ADDED-2026-12-28T04:26:50Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] See the Layer — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/see-the-layer</link>
+      <description>Category: Businesses › Books, Courses &amp; Education | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">see-the-layer-NEW_LISTING-2026-12-28T04:26:50Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Solar Communications — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/solar-communications</link>
+      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">solar-communications-STATUS_CHANGE-2026-12-28T04:26:50Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] Solar Communications — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/solar-communications</link>
+      <description>Category: Web Hosting › VPS Hosting | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">solar-communications-WARNING_ADDED-2026-12-28T04:26:50Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] NoctVPN — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/noctvpn</link>
@@ -214,36 +244,6 @@
       <link>https://monerica.com/site/swapking</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">swapking-REMOVED_LISTING-2026-12-23T22:30:12Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] InterAPI — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/interapi</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">interapi-NEW_LISTING-2026-12-23T04:33:45Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] VeltChat — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/veltchat</link>
-      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">veltchat-NEW_LISTING-2026-12-23T04:33:45Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] AnonGiftCards — Status changed: Admitted → Scam</title>
-      <link>https://monerica.com/site/anongiftcards</link>
-      <description>Category: Cards › Gift Cards | Status changed: Admitted → Scam</description>
-      <guid isPermaLink="false">anongiftcards-STATUS_CHANGE-2026-12-22T18:40:09Z</guid>
-    </item>
-    <item>
-      <title>[WARNING_ADDED] AnonGiftCards — Warning added: Listed as a scam: do not use.</title>
-      <link>https://monerica.com/site/anongiftcards</link>
-      <description>Category: Cards › Gift Cards | Warning added: Listed as a scam: do not use.</description>
-      <guid isPermaLink="false">anongiftcards-WARNING_ADDED-2026-12-22T18:40:09Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] DMCALess.ST — KYC policy changed: Not Stated → Guaranteed No KYC</title>
-      <link>https://monerica.com/site/dmcaless-st</link>
-      <description>Category: Web Hosting › Dedicated Servers | KYC policy changed: Not Stated → Guaranteed No KYC</description>
-      <guid isPermaLink="false">dmcaless-st-KYC_CHANGE-2026-12-22T18:40:09Z</guid>
     </item>
   </channel>
 </rss>

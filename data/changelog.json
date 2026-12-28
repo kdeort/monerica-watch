@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-28T04:26:50Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "ishosting",
+    "slug": "ishosting",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/ishosting",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-28T04:26:50Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "ishosting",
+    "slug": "ishosting",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/ishosting",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
+    "timestamp": "2026-12-28T04:26:50Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "See the Layer",
+    "slug": "see-the-layer",
+    "category": "Businesses \u203a Books, Courses & Education",
+    "profileUrl": "https://monerica.com/site/see-the-layer",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T04:26:50Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Solar Communications",
+    "slug": "solar-communications",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/solar-communications",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-28T04:26:50Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "Solar Communications",
+    "slug": "solar-communications",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/solar-communications",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
     "timestamp": "2026-12-27T21:49:42Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1947,56 +1997,6 @@
     "slug": "tidekvm",
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/tidekvm",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "AnonChange",
-    "slug": "anonchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/anonchange",
-    "detail": "Removed from directory (was Questionable)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "NoSINT",
-    "slug": "nosint",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/nosint",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Quickex",
-    "slug": "quickex",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/quickex",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-09T09:13:57Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "AnonRoute Private Swap",
-    "slug": "anonroute-private-swap",
-    "category": "Exchanges \u203a Aggregators",
-    "profileUrl": "https://monerica.com/site/anonroute-private-swap",
-    "detail": "Added to directory (Status: Admitted, KYC: Varies By Provider)"
-  },
-  {
-    "timestamp": "2026-12-09T09:13:57Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Kryex",
-    "slug": "kryex",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/kryex",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]

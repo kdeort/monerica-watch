@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-27T21:22:05Z",
-  "total": 1547,
+  "generated": "2026-12-28T03:22:08Z",
+  "total": 1548,
   "verified": 292,
-  "admitted": 1089,
+  "admitted": 1088,
   "questionable": 92,
-  "scam": 74,
-  "no_kyc": 437,
+  "scam": 76,
+  "no_kyc": 438,
   "tor_enabled": 166,
   "active_warnings": [
+    {
+      "name": "ishosting",
+      "slug": "ishosting",
+      "profileUrl": "https://monerica.com/site/ishosting",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-28"
+    },
+    {
+      "name": "Solar Communications",
+      "slug": "solar-communications",
+      "profileUrl": "https://monerica.com/site/solar-communications",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Scam",
+      "kycPolicy": "Not Stated",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-28"
+    },
     {
       "name": "0x01",
       "slug": "0x01",
@@ -486,26 +506,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Exchange XMR",
-      "slug": "exchange-xmr",
-      "profileUrl": "https://monerica.com/site/exchange-xmr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Exodia",
-      "slug": "exodia",
-      "profileUrl": "https://monerica.com/site/exodia",
-      "category": "Web Hosting \u203a Cloud Resellers",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-27"
     }
   ]

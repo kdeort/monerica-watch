@@ -1454,6 +1454,10 @@
     "country": "US",
     "founded": "2026-07-06",
     "description": "Private AI chat, image generation and an OpenAI-compatible API routing 400+ models, including uncensored options, with prepaid credits and a no-logs privacy policy.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-12-27",
     "updated": "2026-12-27"
   },
@@ -1951,7 +1955,7 @@
     "description": "Moldova-based hosting company with shared, VPS/VDS, Windows VPS and dedicated servers, plus offshore DMCA-ignored, adult, email, CMS and domain registration services.",
     "rating": {
       "average": 1,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2025-09-06",
     "updated": "2026-12-27"
@@ -2640,8 +2644,8 @@
     "founded": "2024-12-01",
     "description": "Swap BTC, XMR, ETH, LTC, ZEC, SOL, AVAX, TRX and USDT with no account and no KYC. Floating or fixed rate, non-custodial, paid straight to your wallet.",
     "rating": {
-      "average": 5,
-      "reviews": 6
+      "average": 4.9,
+      "reviews": 7
     },
     "added": "2025-03-09",
     "updated": "2026-12-27"
@@ -4519,6 +4523,10 @@
     "country": "SG",
     "founded": "2011-11-09",
     "description": "IT and hosting: cloud, dedicated, virtual and co-located servers; web/email hosting; domains, SSL, backup/DR, WAF/anti-DDoS, IP transit in Singapore and Malaysia.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2025-09-05",
     "updated": "2026-12-27"
   },
@@ -4944,6 +4952,10 @@
     ],
     "founded": "2026-10-29",
     "description": "Crypto swap service with a live order page that tracks each step from deposit to payout. Floating and fixed rates, fees included in the quote, and a Telegram Mini App.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-12-25",
     "updated": "2026-12-25"
   },
@@ -10170,7 +10182,7 @@
     "founded": "2026-12-15",
     "description": "Custom Tor .onion sites built and deployed for you, with full server and key handover. 36 zero-JavaScript templates and a hardened Nginx/Tor setup.",
     "added": "2026-12-20",
-    "updated": "2026-12-21"
+    "updated": "2026-12-27"
   },
   "goymail": {
     "name": "GoyMail",
@@ -11982,11 +11994,11 @@
     "name": "ishosting",
     "slug": "ishosting",
     "profileUrl": "https://monerica.com/site/ishosting",
-    "website": "https://ishosting.com",
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "javascript": "Optional",
     "tags": [
       "Affiliate Program"
@@ -11994,8 +12006,12 @@
     "country": "EE",
     "founded": "2004-12-19",
     "description": "Hosting provider offering VPS, dedicated servers, data storage and dedicated VPN with its own IP, across 42 data centers in 40 countries on 5 continents.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2025-09-07",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "iskra-foundation": {
     "name": "Iskra Foundation",
@@ -13975,7 +13991,7 @@
     "founded": "2026-10-25",
     "description": "Uncensored DeepSeek V4.1 Flash API on US GPUs with OpenAI and Anthropic SDK support, a 1M-token context, a browser playground and no prompt or reply logging.",
     "added": "2026-12-13",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "lupibit": {
     "name": "Lupibit",
@@ -14046,6 +14062,10 @@
     "country": "PH",
     "founded": "2019-07-22",
     "description": "Offshore hosting provider offering shared web hosting, Linux and Windows VPS, dedicated and 10Gbps servers, anti-DDoS, VPN, domains, colocation and managed services.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2025-09-07",
     "updated": "2026-12-27"
   },
@@ -19766,7 +19786,7 @@
     "founded": "2026-11-15",
     "description": "Open source, non-custodial P2P desktop app for Bitcoin-to-Monero atomic swaps over Tor, with a built-in seller (ASB). Runs on Linux, macOS and Windows.",
     "added": "2026-12-07",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "ovd-info": {
     "name": "OVD.info",
@@ -19801,7 +19821,7 @@
     "founded": "2018-12-21",
     "description": "Self-custody mobile wallet for iOS and Android with a Monero watch wallet and QR-based offline signing on an air-gapped phone. Keys stay encrypted on your device.",
     "added": "2026-12-07",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "ownblock": {
     "name": "OwnBlock",
@@ -20441,6 +20461,10 @@
     "country": "CL",
     "founded": "2020-08-31",
     "description": "Web hosting company in Chile running its own data centers in Vitacura and La Florida, offering cPanel and DirectAdmin shared hosting on NVMe SSD and KVM VPS servers.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-10-19",
     "updated": "2026-12-27"
   },
@@ -22150,7 +22174,7 @@
     "founded": "2026-11-25",
     "description": "Multi-provider AI API gateway with 39 chat, image, video and speech models on one API key, with automatic failover across providers and a local MCP server.",
     "added": "2026-12-06",
-    "updated": "2026-12-20"
+    "updated": "2026-12-27"
   },
   "rdctd-covert-operative-guide": {
     "name": "RDCTD: Covert Operative Guide",
@@ -23164,6 +23188,24 @@
     },
     "added": "2024-08-11",
     "updated": "2026-12-27"
+  },
+  "see-the-layer": {
+    "name": "See the Layer",
+    "slug": "see-the-layer",
+    "profileUrl": "https://monerica.com/site/see-the-layer",
+    "website": "https://seethelayer.com",
+    "category": "Businesses",
+    "subcategory": "Books, Courses & Education",
+    "categoryUrl": "https://monerica.com/businesses/books-courses-and-education",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "tags": [
+      "Email Not Required"
+    ],
+    "founded": "2026-10-06",
+    "description": "Online privacy and OPSEC training covering threat modeling, Whonix, leak testing and the habits that give you away, taught in a web classroom with a free first lesson.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
   },
   "segmara": {
     "name": "Segmara",
@@ -24711,11 +24753,11 @@
     "name": "Solar Communications",
     "slug": "solar-communications",
     "profileUrl": "https://monerica.com/site/solar-communications",
-    "website": "https://solarcom.ch/",
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "javascript": "Required",
     "restrictions": {
       "countriesNotServed": [
@@ -24725,8 +24767,12 @@
     },
     "country": "CH",
     "description": "Dedicated servers, cloud hosting, VPS, DDoS protection, colocation, CDN, object storage s3, dedicated VPN, WordPress, Drupal, Joomla.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2025-09-05",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "solar-swap": {
     "name": "Solar Swap",
