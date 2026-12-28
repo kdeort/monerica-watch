@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Freedom Wallet",
+    "slug": "freedom-wallet",
+    "category": "Wallets \u203a Mobile Wallets",
+    "profileUrl": "https://monerica.com/site/freedom-wallet",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "GPUPier",
+    "slug": "gpupier",
+    "category": "Web Hosting \u203a GPU Servers",
+    "profileUrl": "https://monerica.com/site/gpupier",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "JSON Exchange",
+    "slug": "json-exchange",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/json-exchange",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "LanternPay",
+    "slug": "lanternpay",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/lanternpay",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "RackTrek",
+    "slug": "racktrek",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/racktrek",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "RackVela",
+    "slug": "rackvela",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/rackvela",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Sekuron",
+    "slug": "sekuron",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/sekuron",
+    "detail": "Status changed: Verified \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-28T15:25:40Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "VMCove",
+    "slug": "vmcove",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/vmcove",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
     "timestamp": "2026-12-28T04:26:50Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1918,85 +1998,5 @@
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/ghostvps",
     "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Memorial Center",
-    "slug": "memorial-center",
-    "category": "Non-Profits \u203a Institutes",
-    "profileUrl": "https://monerica.com/site/memorial-center",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Bitfares",
-    "slug": "bitfares",
-    "category": "Businesses \u203a Travel & Accommodation",
-    "profileUrl": "https://monerica.com/site/bitfares",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "KYC_CHANGE",
-    "severity": "high",
-    "name": "Buttglass",
-    "slug": "buttglass",
-    "category": "Businesses \u203a Pornography & Adult Products",
-    "profileUrl": "https://monerica.com/site/buttglass",
-    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Not Stated"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "GetSwap",
-    "slug": "getswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/getswap",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "MAXKO Hosting",
-    "slug": "maxko-hosting",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/maxko-hosting",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "Nonease",
-    "slug": "nonease",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/nonease",
-    "detail": "KYC policy changed: Shotgun KYC \u2192 Rare KYC"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SatsRack",
-    "slug": "satsrack",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/satsrack",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T02:13:54Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "TideKVM",
-    "slug": "tidekvm",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/tidekvm",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]

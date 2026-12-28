@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-28T03:22:08Z",
-  "total": 1548,
-  "verified": 292,
-  "admitted": 1088,
-  "questionable": 92,
+  "generated": "2026-12-28T15:22:08Z",
+  "total": 1555,
+  "verified": 291,
+  "admitted": 1095,
+  "questionable": 93,
   "scam": 76,
-  "no_kyc": 438,
-  "tor_enabled": 166,
+  "no_kyc": 445,
+  "tor_enabled": 167,
   "active_warnings": [
+    {
+      "name": "aaprivacy",
+      "slug": "aaprivacy",
+      "profileUrl": "https://monerica.com/site/aaprivacy",
+      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-28"
+    },
+    {
+      "name": "Beluga",
+      "slug": "beluga",
+      "profileUrl": "https://monerica.com/site/beluga",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-28"
+    },
     {
       "name": "ishosting",
       "slug": "ishosting",
@@ -16,6 +36,16 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-28"
+    },
+    {
+      "name": "Sekuron",
+      "slug": "sekuron",
+      "profileUrl": "https://monerica.com/site/sekuron",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
       "updated": "2026-12-28"
     },
     {
@@ -156,16 +186,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Beluga",
-      "slug": "beluga",
-      "profileUrl": "https://monerica.com/site/beluga",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-27"
     },
     {
@@ -485,26 +505,6 @@
       "category": "Businesses \u203a Blockchain Services",
       "status": "Scam",
       "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "EasyCCV",
-      "slug": "easyccv",
-      "profileUrl": "https://monerica.com/site/easyccv",
-      "category": "Cards \u203a Prepaid Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "El Capo",
-      "slug": "el-capo",
-      "profileUrl": "https://monerica.com/site/el-capo",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-27"
     }

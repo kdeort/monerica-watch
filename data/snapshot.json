@@ -446,7 +446,7 @@
       "reviews": 1
     },
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "abdullah-khan": {
     "name": "Abdullah Khan",
@@ -1743,7 +1743,7 @@
     },
     "description": "Moderated no-JS escrow on Tor v3 for freelance work, digital goods and services, with non-custodial 2-of-3 multisig, per-deal subaddresses and PGP-signed payout proofs.",
     "added": "2026-12-21",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "artix-linux": {
     "name": "Artix Linux",
@@ -2365,7 +2365,7 @@
     "founded": "2026-11-05",
     "description": "No-account swaps between Monero, Bitcoin, Ethereum, TRX, USDC, USDT, DAI & Solana, plus a 1:1 XMR to XMR2 bridge on Hyperliquid with a standing USDC bid & live reserve proofs.",
     "added": "2026-11-15",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "berggold": {
     "name": "Berggold",
@@ -3411,7 +3411,7 @@
     "founded": "2026-12-12",
     "description": "Zero-knowledge encrypted restic (REST v2) backup storage in the EU with no accounts, email, JS or IP logs. Prepaid from $3/mo ($0.50 trial), append-only mode, and Tor.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "blockchain-legal": {
     "name": "Blockchain Legal",
@@ -5851,6 +5851,10 @@
     "country": "DE",
     "founded": "2019-05-24",
     "description": "Gift cards to iTunes, Amazon, Walmart, Spotify, Netflix, eBay and dozens of other companies.",
+    "rating": {
+      "average": 4,
+      "reviews": 1
+    },
     "added": "2022-06-22",
     "updated": "2026-12-27"
   },
@@ -6746,7 +6750,7 @@
     "country": "AU",
     "description": "Australian numismatic coin dealer selling decimal and predecimal coins, mint and proof sets, PCGS-graded and error coins, coin rolls, and gold and silver coins.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "custodial-fail": {
     "name": "custodial.fail",
@@ -7277,7 +7281,7 @@
     "description": "Automatic cryptocurrency exchange. Zero KYC, zero registration. No IP collection, no metadata logging.",
     "rating": {
       "average": 4.8,
-      "reviews": 23
+      "reviews": 24
     },
     "added": "2026-04-09",
     "updated": "2026-12-27"
@@ -7524,9 +7528,9 @@
       "Email Not Required"
     ],
     "founded": "2026-10-06",
-    "description": "Novogara Dedicated Servers (Novogara Reseller) | NiceNIC Domain Reseller | DMCA Ignored Site Proxying (Protect Origin IP) | No KYC, No Email Required",
+    "description": "Resells Novogara dedicated servers and NiceNIC domains, and offers DMCA ignored site proxying that protects the origin IP. No KYC or email is required.",
     "added": "2026-10-08",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "dnsproxy": {
     "name": "DNSProxy",
@@ -9067,6 +9071,21 @@
     "added": "2026-03-29",
     "updated": "2026-12-27"
   },
+  "freedom-wallet": {
+    "name": "Freedom Wallet",
+    "slug": "freedom-wallet",
+    "profileUrl": "https://monerica.com/site/freedom-wallet",
+    "website": "https://www.freedomwallet.com/",
+    "category": "Wallets",
+    "subcategory": "Mobile Wallets",
+    "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2010-05-10",
+    "description": "We are a Wallet that lets you hold Monero, swap inside the wallet, and use Private Pay to pay any USDT or USDC invoice with XMR at very low cost. Desktop and mobile.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "freedomia": {
     "name": "Freedomia",
     "slug": "freedomia",
@@ -10254,6 +10273,21 @@
     "added": "2026-06-28",
     "updated": "2026-12-27"
   },
+  "gpupier": {
+    "name": "GPUPier",
+    "slug": "gpupier",
+    "profileUrl": "https://monerica.com/site/gpupier",
+    "website": "https://gpupier.com/",
+    "category": "Web Hosting",
+    "subcategory": "GPU Servers",
+    "categoryUrl": "https://monerica.com/web-hosting/gpu-servers",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-28",
+    "description": "Dedicated NVIDIA GPU servers for AI training, inference and rendering, with full root access, rentals from 3 hours to 30 days and no auto-renewal.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "grapheneos": {
     "name": "GrapheneOS",
     "slug": "grapheneos",
@@ -10516,7 +10550,7 @@
     "founded": "2026-10-02",
     "description": "Public RandomX mining pool for CPU miners with 0.5% PPLNS fee, 0.003 XMR minimum payout, preconfigured XMRig downloads, live pool stats and a miner lookup.",
     "added": "2026-12-21",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "hashvault": {
     "name": "HashVault",
@@ -12213,6 +12247,39 @@
     "added": "2022-06-22",
     "updated": "2026-12-27"
   },
+  "json-exchange": {
+    "name": "JSON Exchange",
+    "slug": "json-exchange",
+    "profileUrl": "https://monerica.com/site/json-exchange",
+    "website": "https://json-ex.org/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://zq325xuu4muqytd544rezau5c5f6cvm5f5dukyoazzscjuikptzrihyd.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Float",
+    "javascript": "None",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Letter of Guarantee"
+    ],
+    "founded": "2026-12-25",
+    "description": "Instant XMR and BTC swap service using its own liquidity, with floating rates, live reserve and minimum deposit limits, no logs and a Tor onion site.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "jt-lindroos": {
     "name": "JT LINDROOS",
     "slug": "jt-lindroos",
@@ -12395,7 +12462,7 @@
     "founded": "2026-11-27",
     "description": "Offshore VPS, dedicated servers, GPU servers and Windows RDP in 15 privacy-first locations, with NVMe storage, DDoS protection and no KYC.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "kevinhq-com": {
     "name": "kevinhq.com",
@@ -13214,6 +13281,25 @@
     "description": "Donation campaign for Lantern, a free VPN-like censorship circumvention app keeping Iranians online. Run by nonprofit Brave New Software.",
     "added": "2026-02-27",
     "updated": "2026-12-27"
+  },
+  "lanternpay": {
+    "name": "LanternPay",
+    "slug": "lanternpay",
+    "profileUrl": "https://monerica.com/site/lanternpay",
+    "website": "https://lanternpay.001.ax/",
+    "category": "Merchant Services",
+    "subcategory": "Integrations",
+    "categoryUrl": "https://monerica.com/merchant-services/integrations",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "description": "Self-custodial payment gateway in one Python file with subaddresses, QR codes and automatic digital delivery. No account required.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
   },
   "latelune": {
     "name": "LateLune",
@@ -17445,7 +17531,7 @@
     "founded": "2026-03-20",
     "description": "Open-source Nostr client for Android with tipping from your own wallet. No Lightning, no custodian and no wallet inside the app. Public beta.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "monovm": {
     "name": "MonoVM",
@@ -17680,7 +17766,7 @@
     "founded": "2026-12-02",
     "description": "Offshore VPS, dedicated servers and Windows RDP across 8 privacy-first locations, with DMCA-resilient hosting, DDoS protection and a 7-day money-back guarantee.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "my-node-pay": {
     "name": "My Node Pay",
@@ -18946,7 +19032,7 @@
     "founded": "2026-11-25",
     "description": "Linux KVM VPS in 9 cities with root SSH access, dedicated IPv4, routed IPv6 /64, no connection logs and a no-ID signup using a 16-digit account number.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "nymis": {
     "name": "Nymis",
@@ -21821,7 +21907,7 @@
     "founded": "2026-11-30",
     "description": "Offshore VPS from low monthly prices, plus bare metal, GPU, storage and private cloud servers in eight jurisdictions, with no DMCA regime and 1.2 Tbit/s DDoS protection.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "pwa-cash": {
     "name": "pwa.cash",
@@ -22095,6 +22181,36 @@
     "added": "2026-12-10",
     "updated": "2026-12-24"
   },
+  "racktrek": {
+    "name": "RackTrek",
+    "slug": "racktrek",
+    "profileUrl": "https://monerica.com/site/racktrek",
+    "website": "https://racktrek.com/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-28",
+    "description": "No-KYC KVM VPS hosting with root access in 27 cities, plans with 2 vCPU, 4 GB ECC RAM, 60 GB NVMe and a dedicated IPv4, ordered without an account or email.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  "rackvela": {
+    "name": "RackVela",
+    "slug": "rackvela",
+    "profileUrl": "https://monerica.com/site/rackvela",
+    "website": "https://rackvela.com/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-28",
+    "description": "No-KYC KVM VPS hosting in 18 cities on AMD EPYC with NVMe storage and ECC memory, ordered without an account, plus storage and dedicated servers.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "rackvey": {
     "name": "Rackvey",
     "slug": "rackvey",
@@ -22105,10 +22221,14 @@
     "categoryUrl": "https://monerica.com/web-hosting/vps",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
     "founded": "2026-12-21",
-    "description": "KVM VPS, storage VPS and dedicated servers with NVMe SSD, ECC memory, full root SSH access and 21 locations. Orders use a private tracking link instead of an account.",
+    "description": "No-KYC KVM VPS hosting with NVMe SSD, ECC memory, IPv4 and IPv6, DDoS protection and full root access in 21 cities, plus storage VPS and dedicated servers.",
     "added": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-28"
   },
   "rad-web-hosting": {
     "name": "Rad Web Hosting",
@@ -22986,7 +23106,7 @@
       "reviews": 30
     },
     "added": "2025-12-04",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "saketo": {
     "name": "Saketo",
@@ -23236,7 +23356,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Fixed & Float",
@@ -23250,7 +23370,7 @@
     "founded": "2026-09-30",
     "description": "Instant crypto swap service using its own reserves, with fixed and floating rates, live exchange reserves, order tracking, an API and a Tor onion site.",
     "added": "2026-12-27",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "selhorst-services-inc-cpa": {
     "name": "Selhorst Services Inc. - CPA",
@@ -23810,7 +23930,7 @@
     "founded": "2015-12-12",
     "description": "VPN service with 15+ server locations in the US, Europe, Asia, Australia, Brazil and South Africa; sign up with a random account code, no personal info, from $3/month.",
     "added": "2025-07-14",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "shopinbit": {
     "name": "ShopinBit",
@@ -28580,6 +28700,21 @@
     "added": "2026-11-21",
     "updated": "2026-12-27"
   },
+  "vmcove": {
+    "name": "VMCove",
+    "slug": "vmcove",
+    "profileUrl": "https://monerica.com/site/vmcove",
+    "website": "https://vmcove.com/",
+    "category": "Web Hosting",
+    "subcategory": "VPS Hosting",
+    "categoryUrl": "https://monerica.com/web-hosting/vps",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "founded": "2026-12-28",
+    "description": "KVM VPS hosting in 18 locations with AMD EPYC CPUs, NVMe storage, DDoS filtering, IPv4 and IPv6, root access and port speeds up to 10 Gbps, ordered without ID verification.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "voidmob": {
     "name": "VoidMob",
     "slug": "voidmob",
@@ -30889,7 +31024,7 @@
     "founded": "2026-11-28",
     "description": "Instant swaps between Monero and Bitcoin, Ethereum, Solana, TRON, Litecoin, USDT or USDC, with a clear rate and fee breakdown before you confirm.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "zaperia": {
     "name": "Zaperia",
