@@ -577,7 +577,7 @@
     "founded": "2019-10-23",
     "description": "Instant crypto swap service with 1,900+ coins on 130+ networks, fixed or floating rates, private order tracking, and use in the browser or Telegram.",
     "added": "2026-04-08",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "addy-io": {
     "name": "addy.io",
@@ -1030,7 +1030,7 @@
     "founded": "2026-09-27",
     "description": "Offshore VPS, dedicated bare metal, GPU compute and S3-compatible storage across eight jurisdictions, with DMCA-ignored hosting and an API for provisioning.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "altcoin-trader": {
     "name": "Altcoin Trader",
@@ -2091,25 +2091,6 @@
     "added": "2026-06-14",
     "updated": "2026-12-27"
   },
-  "bacloud": {
-    "name": "Bacloud",
-    "slug": "bacloud",
-    "profileUrl": "https://monerica.com/site/bacloud",
-    "website": "https://www.bacloud.com/en",
-    "category": "Web Hosting",
-    "subcategory": "VPS Hosting",
-    "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "tags": [
-      "Affiliate Program"
-    ],
-    "country": "LT",
-    "founded": "2010-04-22",
-    "description": "Dedicated servers, Linux and Windows VPS, SSD hosting, cloud backup, domains registration, SSL certificates.",
-    "added": "2025-09-05",
-    "updated": "2026-12-27"
-  },
   "baltex": {
     "name": "Baltex",
     "slug": "baltex",
@@ -2364,6 +2345,10 @@
     ],
     "founded": "2026-11-05",
     "description": "No-account swaps between Monero, Bitcoin, Ethereum, TRX, USDC, USDT, DAI & Solana, plus a 1:1 XMR to XMR2 bridge on Hyperliquid with a standing USDC bid & live reserve proofs.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-11-15",
     "updated": "2026-12-28"
   },
@@ -2414,13 +2399,13 @@
     "status": "Admitted",
     "javascript": "Optional",
     "restrictions": {
-      "other": "18+"
+      "other": "21+"
     },
     "country": "US",
     "founded": "2023-09-01",
-    "description": "Colorado maker of small-batch hemp products: CBD, CBN and CBG gummies, tinctures, hard candy and Kanna formulations.",
+    "description": "Colorado maker of small-batch botanical hard candy, vegan gummies and tinctures, with a hemp line of CBD, CBN, CBG and CBC products.",
     "added": "2026-10-06",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "biglybit": {
     "name": "BiglyBT",
@@ -4085,17 +4070,18 @@
       "Account Not Required",
       "Affiliate Program",
       "API Available",
-      "Email Not Required"
+      "Email Not Required",
+      "Letter of Guarantee"
     ],
     "country": "GB",
     "founded": "2025-12-20",
-    "description": "Real carrier UK +44 eSIM number for SMS and calls, not VoIP or rented, plus travel data eSIMs for 190+ countries and a private VPN with a Tor mirror.",
+    "description": "Real UK +44 line on eSIM, not VoIP: receives SMS codes and calls. Also US +1 numbers, travel data in 190+ countries and a VPN. No ID or account, email optional with XMR.",
     "rating": {
       "average": 5,
       "reviews": 3
     },
     "added": "2026-07-10",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "buyvm": {
     "name": "BuyVM",
@@ -11200,7 +11186,7 @@
     "founded": "1995-11-04",
     "description": "Ryzen and EPYC VPS and dedicated servers, plus NVMe storage VPS in Warsaw and Stockholm. 10 Gbps network, hourly billing, modern control panel and API.",
     "added": "2024-09-26",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "hostry": {
     "name": "Hostry",
@@ -11410,7 +11396,7 @@
     "founded": "2026-12-14",
     "description": "Hosting for developers and small teams: KVM VPS, shared hosting, dedicated servers, NVMe storage, seedboxes, hourly GPU cloud, backup and TLS certificates.",
     "added": "2026-12-21",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "husher": {
     "name": "Husher",
@@ -13704,7 +13690,7 @@
     "founded": "2026-11-19",
     "description": "Crypto payment gateway for websites and merchants with a no-signup Payment API, a Merchant API with plugins, invoices and developer documentation.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "live-xmr-wishlist-as-a-service": {
     "name": "Live XMR wishlist as a service",
@@ -14187,7 +14173,7 @@
     "founded": "2026-07-11",
     "description": "Monero mining pool in Prague, Czech Republic with P2Pool-Mini PPLNS, direct mainchain PPLNS and non-custodial solo modes, 0% fee and auto-payout at 0.005 XMR.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "madaidans": {
     "name": "Madaidans",
@@ -14342,7 +14328,7 @@
     "founded": "2026-12-02",
     "description": "Offshore VPS, dedicated servers and Windows VPS, paid in crypto including Monero. No KYC signup.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "mastering-monero": {
     "name": "Mastering Monero",
@@ -18707,7 +18693,7 @@
     "name": "NordSwap",
     "slug": "nordswap",
     "profileUrl": "https://monerica.com/site/nordswap",
-    "website": "https://nordswap.io",
+    "website": "https://nordswap.io/",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -18722,9 +18708,9 @@
       "Email Not Required"
     ],
     "founded": "2026-11-25",
-    "description": "Instant crypto swaps across 1,000+ assets with fixed or floating rates, with the network fee and limits shown before you send. Public API available.",
+    "description": "Instant crypto swap desk with 496 assets on 61 networks, fixed or floating rates, and limits and fees shown before you send. Public API available.",
     "added": "2026-11-26",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "northhost": {
     "name": "NorthHost",
@@ -19049,7 +19035,7 @@
     "founded": "2026-09-09",
     "description": "Swap aggregator comparing live exchange rates, swap times, custody terms and privacy methods across multiple private swap providers, with rate history charts.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "oblako": {
     "name": "OBLAKO",
@@ -19395,7 +19381,7 @@
     "founded": "2026-09-26",
     "description": "KVM VPS hosting with shared-core, dedicated-core, high-frequency and storage plans in 138 locations across 116 countries, with 16 OS templates and custom ISO upload.",
     "added": "2026-12-14",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "onix": {
     "name": "ONIX",
@@ -20499,7 +20485,7 @@
     "description": "Instant crypto swap service supporting 1000+ coins, with fixed and floating rates, own liquidity and an optional-JavaScript site, plus a Tor onion mirror.",
     "rating": {
       "average": 4.9,
-      "reviews": 9
+      "reviews": 10
     },
     "added": "2025-01-22",
     "updated": "2026-12-27"
@@ -21192,6 +21178,22 @@
     "description": "Open-source general purpose web search engine based in the EU with its own independent index, written in Rust, run on renewable energy and without user tracking.",
     "added": "2026-04-27",
     "updated": "2026-12-27"
+  },
+  "priv": {
+    "name": "Priv",
+    "slug": "priv",
+    "profileUrl": "https://monerica.com/site/priv",
+    "website": "https://priv.trade/",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Rare KYC",
+    "liquidity": "Third Party",
+    "founded": "2026-12-17",
+    "description": "Instant swaps between Monero and USDC on Arbitrum with no account, address checks, order tracking by ID and an API for apps and exchanges.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
   },
   "privacy-academy": {
     "name": "Privacy Academy",
@@ -23160,7 +23162,7 @@
     "founded": "2026-11-22",
     "description": "Domain name marketplace with timed auctions and fixed-price listings. Verified domains are held in registrar custody until payment is confirmed, then pushed to the buyer.",
     "added": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "satsrack": {
     "name": "SatsRack",
@@ -24617,7 +24619,7 @@
     "description": "SMS and VoIP infrastructure for global teams. Allow customers to make international calls and send global sms freely with no restrictions.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-05-19",
     "updated": "2026-12-27"
@@ -27645,6 +27647,24 @@
     "added": "2026-12-17",
     "updated": "2026-12-24"
   },
+  "tradewallet": {
+    "name": "TradeWallet",
+    "slug": "tradewallet",
+    "profileUrl": "https://monerica.com/site/tradewallet",
+    "website": "https://tradewallet.io",
+    "category": "Exchanges",
+    "subcategory": "Centralized Exchanges (Account Required)",
+    "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Own",
+    "rates": "Float",
+    "javascript": "Required",
+    "founded": "2026-09-27",
+    "description": "Spot exchange with XMR/USDT and XMR/BTC order books plus an escrow-protected P2P marketplace, with email sign-up and Monero withdrawals to your own wallet.",
+    "added": "2026-12-28",
+    "updated": "2026-12-28"
+  },
   "tradingview-monero-u-s-dollar": {
     "name": "TradingView - MONERO / U.S. DOLLAR",
     "slug": "tradingview-monero-u-s-dollar",
@@ -27810,7 +27830,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Mixed",
     "rates": "Float",
@@ -27822,8 +27842,12 @@
     ],
     "founded": "2026-11-16",
     "description": "Instant crypto swap service for BTC, XMR, USDT, ETH and more, with floating rates, a 0.5% fee included in the quote and AML pre-checks on addresses before each order.",
+    "rating": {
+      "average": 5,
+      "reviews": 1
+    },
     "added": "2026-12-23",
-    "updated": "2026-12-23"
+    "updated": "2026-12-28"
   },
   "uex-us": {
     "name": "UEX.US",
@@ -28521,7 +28545,7 @@
     "category": "Businesses",
     "subcategory": "AI Services",
     "categoryUrl": "https://monerica.com/businesses/ai-services",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "None",
     "restrictions": {
@@ -28535,7 +28559,7 @@
     "founded": "2026-12-16",
     "description": "Uncensored AI chat and OpenAI- and Anthropic-compatible API for writing, roleplay, image understanding, live web search and full-project coding builds.",
     "added": "2026-12-23",
-    "updated": "2026-12-23"
+    "updated": "2026-12-28"
   },
   "veritasproxy": {
     "name": "VeritasProxy",
@@ -30099,7 +30123,7 @@
     "founded": "2019-09-19",
     "description": "Monero (XMR) payment alias service: register a yourname@xmr.id address that wallets resolve to your Monero address via DNS lookup, with integrity monitoring.",
     "added": "2022-06-30",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
   },
   "xmr-irish": {
     "name": "xmr.irish",

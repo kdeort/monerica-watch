@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-29T01:26:25Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Priv",
+    "slug": "priv",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/priv",
+    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
+  },
+  {
+    "timestamp": "2026-12-29T01:26:25Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "TradeWallet",
+    "slug": "tradewallet",
+    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+    "profileUrl": "https://monerica.com/site/tradewallet",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-29T01:26:25Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "TXs",
+    "slug": "txs",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/txs",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-29T01:26:25Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "VeltChat",
+    "slug": "veltchat",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/veltchat",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-29T01:26:25Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Bacloud",
+    "slug": "bacloud",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/bacloud",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-28T15:25:40Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1948,55 +1998,5 @@
     "category": "Non-Profits \u203a Institutes",
     "profileUrl": "https://monerica.com/site/memorial-pzk",
     "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "RackSurge",
-    "slug": "racksurge",
-    "category": "Web Hosting \u203a Dedicated Servers",
-    "profileUrl": "https://monerica.com/site/racksurge",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "reg46 exchange",
-    "slug": "reg46-exchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/reg46-exchange",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "TLDCompass",
-    "slug": "tldcompass",
-    "category": "Web Hosting \u203a Domains & DNS",
-    "profileUrl": "https://monerica.com/site/tldcompass",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "unmuzzled",
-    "slug": "unmuzzled",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/unmuzzled",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "GhostVPS",
-    "slug": "ghostvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/ghostvps",
-    "detail": "Removed from directory (was Verified)"
   }
 ]
