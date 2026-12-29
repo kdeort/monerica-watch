@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "phetch.app",
+    "slug": "phetch-app",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/phetch-app",
+    "detail": "Added to directory (Status: Admitted, KYC: Shotgun KYC)"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Alkaline",
+    "slug": "alkaline",
+    "category": "Businesses \u203a Electronics/ Computer Hardware",
+    "profileUrl": "https://monerica.com/site/alkaline",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Bitrica",
+    "slug": "bitrica",
+    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
+    "profileUrl": "https://monerica.com/site/bitrica",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Pablo.Cash",
+    "slug": "pablo-cash",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/pablo-cash",
+    "detail": "Removed from directory (was Scam)"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Privacy Sexy",
+    "slug": "privacy-sexy",
+    "category": "Non-Profits \u203a Technologies",
+    "profileUrl": "https://monerica.com/site/privacy-sexy",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "PrivCart",
+    "slug": "privcart",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/privcart",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:07Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "server-factory.com",
+    "slug": "server-factory-com",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/server-factory-com",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-29T01:26:25Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1928,75 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/byfiswap",
     "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "ByFiswap",
-    "slug": "byfiswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/byfiswap",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "CloakVPS",
-    "slug": "cloakvps",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/cloakvps",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "DiskHarbor",
-    "slug": "diskharbor",
-    "category": "Web Hosting \u203a Dedicated Servers",
-    "profileUrl": "https://monerica.com/site/diskharbor",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Game Room Supplier",
-    "slug": "game-room-supplier",
-    "category": "Businesses \u203a General Stores",
-    "profileUrl": "https://monerica.com/site/game-room-supplier",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "GhostVPS.SHOP",
-    "slug": "ghostvps-shop",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/ghostvps-shop",
-    "detail": "Added to directory (Status: Verified, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "HodlCards",
-    "slug": "hodlcards",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/hodlcards",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Memorial PZK",
-    "slug": "memorial-pzk",
-    "category": "Non-Profits \u203a Institutes",
-    "profileUrl": "https://monerica.com/site/memorial-pzk",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]

@@ -951,21 +951,6 @@
     "added": "2026-12-20",
     "updated": "2026-12-27"
   },
-  "alkaline": {
-    "name": "Alkaline",
-    "slug": "alkaline",
-    "profileUrl": "https://monerica.com/site/alkaline",
-    "website": "Https://alkalinetech.net",
-    "category": "Businesses",
-    "subcategory": "Electronics/ Computer Hardware",
-    "categoryUrl": "https://monerica.com/businesses/electronics-computer-hardware",
-    "status": "Admitted",
-    "country": "US",
-    "founded": "2025-11-12",
-    "description": "Online shop for tech, gaming gear and home essentials, with fast and private shopping.",
-    "added": "2025-11-16",
-    "updated": "2026-12-20"
-  },
   "all-computers-are-brilliant-inc": {
     "name": "All Computers Are Brilliant, Inc.",
     "slug": "all-computers-are-brilliant-inc",
@@ -3010,22 +2995,6 @@
     "added": "2022-11-15",
     "updated": "2026-12-27"
   },
-  "bitrica": {
-    "name": "Bitrica",
-    "slug": "bitrica",
-    "profileUrl": "https://monerica.com/site/bitrica",
-    "website": "https://bitrica.com",
-    "category": "Exchanges",
-    "subcategory": "Peer-to-Peer Exchanges",
-    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "founded": "2020-04-23",
-    "description": "A P2P crypto exchange that allows you to buy and sell BTC/XMR with FIAT currencies.",
-    "added": "2024-12-15",
-    "updated": "2026-12-27"
-  },
   "bitrue": {
     "name": "Bitrue",
     "slug": "bitrue",
@@ -3330,10 +3299,6 @@
     "website": "https://blindvault.extrovertednerd.com/",
     "otherLinks": [
       {
-        "label": "Tor",
-        "url": "http://bvault75uifw6itj7jnvxv6qvhd4rhbd6oyoyrhk4swkgaodywrqqnid.onion/api"
-      },
-      {
         "label": "I2P",
         "url": "http://zjaujrf2ugxhxryf4cqchi4dxmaoguhnepx6gvz5dozqlh2u65da.b32.i2p/api"
       }
@@ -3346,7 +3311,7 @@
     "founded": "2014-10-02",
     "description": "Zero-knowledge encrypted storage suite with files, passwords, notes and contacts in desktop apps for Linux and Windows, plus a CLI, a 14-day free trial and Tor and I2P access.",
     "added": "2026-12-24",
-    "updated": "2026-12-24"
+    "updated": "2026-12-29"
   },
   "blinkcodes": {
     "name": "BlinkCodes",
@@ -4488,7 +4453,7 @@
     "description": "Gift cards and mobile top-ups: over 2,300 brands and 9,500 products, from groceries and games to prepaid Visa cards. No account, just an email address.",
     "rating": {
       "average": 5,
-      "reviews": 2
+      "reviews": 3
     },
     "added": "2026-06-16",
     "updated": "2026-12-27"
@@ -7882,7 +7847,7 @@
     "founded": "2023-06-25",
     "description": "Nonprofit researching, building and distributing open-source technology that supports community human rights, with documentation, teaching and field projects.",
     "added": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "edge": {
     "name": "Edge",
@@ -9676,12 +9641,6 @@
     "slug": "ghostswap",
     "profileUrl": "https://monerica.com/site/ghostswap",
     "website": "https://ghostswap.io/?utm_source=monerica",
-    "otherLinks": [
-      {
-        "label": "Tor",
-        "url": "http://2auqkgbsfr5pt7q5tkztr6qoq3oarukvycqpjjscvhjbxer625z6wjyd.onion/?utm_source=monerica"
-      }
-    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -9732,7 +9691,7 @@
       "reviews": 14
     },
     "added": "2026-01-06",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "ghostswap-app": {
     "name": "GhostSwap.app",
@@ -20059,35 +20018,6 @@
     "added": "2022-06-22",
     "updated": "2026-12-27"
   },
-  "pablo-cash": {
-    "name": "Pablo.Cash",
-    "slug": "pablo-cash",
-    "profileUrl": "https://monerica.com/site/pablo-cash",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
-    "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Mixed",
-    "rates": "Float",
-    "javascript": "None",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "Email Not Required",
-      "Letter of Guarantee"
-    ],
-    "country": "RU",
-    "founded": "2026-08-29",
-    "description": "Instant crypto exchange for BTC, XMR, ETH, LTC, SOL, XRP, USDT, USDC and more, with no account, Tor and no-JS access, PGP, and guarantee deposits listed publicly.",
-    "rating": {
-      "average": 4.2,
-      "reviews": 9
-    },
-    "added": "2026-09-03",
-    "updated": "2026-12-20"
-  },
   "packetra": {
     "name": "Packetra",
     "slug": "packetra",
@@ -20561,6 +20491,36 @@
     "description": "VPS and dedicated servers with root access, NVMe and bare-metal plans, IPMI, test IPs and a status page. Sign up with an access key, email or GitHub; no ID or phone number.",
     "added": "2026-11-06",
     "updated": "2026-12-27"
+  },
+  "phetch-app": {
+    "name": "phetch.app",
+    "slug": "phetch-app",
+    "profileUrl": "https://monerica.com/site/phetch-app",
+    "website": "https://phetch.app/",
+    "category": "Exchanges",
+    "subcategory": "Instant Swaps (No Account)",
+    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
+    "status": "Admitted",
+    "kycPolicy": "Shotgun KYC",
+    "liquidity": "Third Party",
+    "rates": "Float",
+    "javascript": "Required",
+    "restrictions": {
+      "countriesNotServed": [
+        "CU",
+        "IR",
+        "KP"
+      ],
+      "other": "Not available in Crimea, Donetsk, Luhansk, Kherson or Zaporizhzhia. Using a VPN or any other means to get around these restrictions is a breach of the Compliance Policy."
+    },
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-24",
+    "description": "Non-custodial instant swap from USDT across 4 chains into native XMR, ZEC and others. No account, no email.",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
   },
   "phpdefender": {
     "name": "PHPDEFENDER",
@@ -21233,21 +21193,6 @@
     "added": "2026-01-05",
     "updated": "2026-12-27"
   },
-  "privacy-sexy": {
-    "name": "Privacy Sexy",
-    "slug": "privacy-sexy",
-    "profileUrl": "https://monerica.com/site/privacy-sexy",
-    "website": "https://undergroundwires.dev/donate/?project=privacy.sexy",
-    "category": "Non-Profits",
-    "subcategory": "Technologies",
-    "categoryUrl": "https://monerica.com/non-profits/technologies",
-    "status": "Admitted",
-    "javascript": "None",
-    "founded": "2020-12-26",
-    "description": "privacy.sexy is a free, open-source tool that applies privacy and security settings on Windows, macOS and Linux.",
-    "added": "2025-01-09",
-    "updated": "2026-12-20"
-  },
   "privacygateway-io": {
     "name": "PrivacyGateway.io",
     "slug": "privacygateway-io",
@@ -21356,25 +21301,6 @@
     "added": "2024-10-14",
     "updated": "2026-12-27"
   },
-  "privcart": {
-    "name": "PrivCart",
-    "slug": "privcart",
-    "profileUrl": "https://monerica.com/site/privcart",
-    "website": "https://privcart.com/",
-    "category": "Merchant Services",
-    "subcategory": "Integrations",
-    "categoryUrl": "https://monerica.com/merchant-services/integrations",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "API Available"
-    ],
-    "founded": "2025-12-23",
-    "description": "Accept 12 cryptocurrencies including Monero. No KYC. Flat 1% at withdrawal. Each order gets its own deposit address, withdraw to your own wallet anytime. Set up in minutes.",
-    "added": "2026-08-05",
-    "updated": "2026-12-20"
-  },
   "privesim": {
     "name": "priveSIM",
     "slug": "privesim",
@@ -21445,7 +21371,7 @@
     "founded": "2026-12-13",
     "description": "Swap service for Monero and other privacy coins from USDT, BTC, ETH or LTC, with live quotes, fees included in the rate and payouts sent straight to your own wallet.",
     "added": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "proekt": {
     "name": "Proekt",
@@ -22230,7 +22156,7 @@
     "founded": "2026-12-21",
     "description": "No-KYC KVM VPS hosting with NVMe SSD, ECC memory, IPv4 and IPv6, DDoS protection and full root access in 21 cities, plus storage VPS and dedicated servers.",
     "added": "2026-12-22",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "rad-web-hosting": {
     "name": "Rad Web Hosting",
@@ -23477,24 +23403,6 @@
     "founded": "2014-04-22",
     "description": "Malaysia-based hosting provider offering VPS, dedicated and GPU servers, residential IP VPS, Mac mini cloud, Minecraft VPS, RDP and colocation.",
     "added": "2025-09-07",
-    "updated": "2026-12-27"
-  },
-  "server-factory-com": {
-    "name": "server-factory.com",
-    "slug": "server-factory-com",
-    "profileUrl": "https://monerica.com/site/server-factory-com",
-    "website": "https://server-factory.com",
-    "category": "Web Hosting",
-    "subcategory": "VPS Hosting",
-    "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
-    "tags": [
-      "Affiliate Program"
-    ],
-    "country": "DE",
-    "founded": "2007-08-03",
-    "description": "VPS hosting provider offering virtual private servers on AMD EPYC hardware, managed through its my.server-factory.com client portal.",
-    "added": "2022-06-22",
     "updated": "2026-12-27"
   },
   "serverexpress": {
@@ -26030,7 +25938,7 @@
     "founded": "2025-04-04",
     "description": "Non-custodial instant crypto swaps for 1000+ coins across 70+ blockchains, wallet-to-wallet, with floating and fixed rates, an affiliate program and an API.",
     "added": "2026-12-15",
-    "updated": "2026-12-23"
+    "updated": "2026-12-29"
   },
   "swaplume": {
     "name": "Swaplume",

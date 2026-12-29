@@ -4,7 +4,49 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:27:07 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] phetch.app — Added to directory (Status: Admitted, KYC: Shotgun KYC)</title>
+      <link>https://monerica.com/site/phetch-app</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Shotgun KYC)</description>
+      <guid isPermaLink="false">phetch-app-NEW_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Alkaline — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/alkaline</link>
+      <description>Category: Businesses › Electronics/ Computer Hardware | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">alkaline-REMOVED_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Bitrica — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/bitrica</link>
+      <description>Category: Exchanges › Peer-to-Peer Exchanges | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">bitrica-REMOVED_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Pablo.Cash — Removed from directory (was Scam)</title>
+      <link>https://monerica.com/site/pablo-cash</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Scam)</description>
+      <guid isPermaLink="false">pablo-cash-REMOVED_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] Privacy Sexy — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/privacy-sexy</link>
+      <description>Category: Non-Profits › Technologies | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">privacy-sexy-REMOVED_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] PrivCart — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/privcart</link>
+      <description>Category: Merchant Services › Integrations | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">privcart-REMOVED_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] server-factory.com — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/server-factory-com</link>
+      <description>Category: Web Hosting › VPS Hosting | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">server-factory-com-REMOVED_LISTING-2026-12-29T14:27:07Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Priv — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
       <link>https://monerica.com/site/priv</link>
@@ -202,48 +244,6 @@
       <link>https://monerica.com/site/zanox</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">zanox-REMOVED_LISTING-2026-12-26T21:18:47Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Zero Say — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/zero-say</link>
-      <description>Category: Phone &amp; SMS › VoIP, Calling &amp; Messaging | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">zero-say-NEW_LISTING-2026-12-26T04:19:25Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Vramix — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/vramix</link>
-      <description>Category: Web Hosting › GPU Servers | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">vramix-NEW_LISTING-2026-12-25T12:57:52Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Adilon — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/adilon</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">adilon-NEW_LISTING-2026-12-25T04:21:02Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Changoo — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/changoo</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">changoo-NEW_LISTING-2026-12-25T04:21:02Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] BlindVault — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/blindvault</link>
-      <description>Category: Web Hosting › Storage &amp; Seedboxes | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">blindvault-NEW_LISTING-2026-12-24T22:26:35Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Genghis — Added to directory (Status: Admitted, KYC: Rare KYC)</title>
-      <link>https://monerica.com/site/genghis</link>
-      <description>Category: Cards › Gift Cards | Added to directory (Status: Admitted, KYC: Rare KYC)</description>
-      <guid isPermaLink="false">genghis-NEW_LISTING-2026-12-24T22:26:35Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] her.st — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/her-st</link>
-      <description>Category: Web Hosting › VPS Hosting | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">her-st-NEW_LISTING-2026-12-24T22:26:35Z</guid>
     </item>
   </channel>
 </rss>
