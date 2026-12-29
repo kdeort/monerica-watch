@@ -1,5 +1,445 @@
 [
   {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "0x01",
+    "slug": "0x01",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/0x01",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "1xmr",
+    "slug": "1xmr",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/1xmr",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Apple Bitcoins",
+    "slug": "apple-bitcoins",
+    "category": "Businesses \u203a Electronics/ Computer Hardware",
+    "profileUrl": "https://monerica.com/site/apple-bitcoins",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "BigONE",
+    "slug": "bigone",
+    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+    "profileUrl": "https://monerica.com/site/bigone",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Bitfares",
+    "slug": "bitfares",
+    "category": "Businesses \u203a Travel & Accommodation",
+    "profileUrl": "https://monerica.com/site/bitfares",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Bitgolder",
+    "slug": "bitgolder",
+    "category": "Businesses \u203a Precious Metals",
+    "profileUrl": "https://monerica.com/site/bitgolder",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Btc Bullions",
+    "slug": "btc-bullions",
+    "category": "Businesses \u203a Precious Metals",
+    "profileUrl": "https://monerica.com/site/btc-bullions",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "BTC Mints",
+    "slug": "btc-mints",
+    "category": "Businesses \u203a Precious Metals",
+    "profileUrl": "https://monerica.com/site/btc-mints",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "ChainSwap.io",
+    "slug": "chainswap-io",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/chainswap-io",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "CoinPayMaster",
+    "slug": "coinpaymaster",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/coinpaymaster",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "Cryptomonitor",
+    "slug": "cryptomonitor",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/cryptomonitor",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Cryptostamps",
+    "slug": "cryptostamps",
+    "category": "Businesses \u203a Postage & Shipping Services",
+    "profileUrl": "https://monerica.com/site/cryptostamps",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "Cryptozilla",
+    "slug": "cryptozilla",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/cryptozilla",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Defy The Grid",
+    "slug": "defy-the-grid",
+    "category": "Businesses \u203a Precious Metals",
+    "profileUrl": "https://monerica.com/site/defy-the-grid",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Duino-Coin",
+    "slug": "duino-coin",
+    "category": "Businesses \u203a Blockchain Services",
+    "profileUrl": "https://monerica.com/site/duino-coin",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "FMFW.io",
+    "slug": "fmfw-io",
+    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+    "profileUrl": "https://monerica.com/site/fmfw-io",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Gamegram.com",
+    "slug": "gamegram-com",
+    "category": "Businesses \u203a Gambling",
+    "profileUrl": "https://monerica.com/site/gamegram-com",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "GoExme",
+    "slug": "goexme",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/goexme",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "GPU Rent Hub",
+    "slug": "gpu-rent-hub",
+    "category": "Web Hosting \u203a GPU Servers",
+    "profileUrl": "https://monerica.com/site/gpu-rent-hub",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Haveno Android App",
+    "slug": "haveno-android-app",
+    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
+    "profileUrl": "https://monerica.com/site/haveno-android-app",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "HitBTC",
+    "slug": "hitbtc",
+    "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+    "profileUrl": "https://monerica.com/site/hitbtc",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "KOVX",
+    "slug": "kovx",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/kovx",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Rare KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Kyun",
+    "slug": "kyun",
+    "category": "Web Hosting \u203a Tor & Onion Hosting",
+    "profileUrl": "https://monerica.com/site/kyun",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "MChanger",
+    "slug": "mchanger",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/mchanger",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "MoneroSouk",
+    "slug": "monerosouk",
+    "category": "Exchanges \u203a Peer-to-Peer Exchanges",
+    "profileUrl": "https://monerica.com/site/monerosouk",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "Onlyswaps",
+    "slug": "onlyswaps",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/onlyswaps",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "OrbitSwap",
+    "slug": "orbitswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/orbitswap",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "plowsof LLC",
+    "slug": "plowsof-llc",
+    "category": "Non-Profits \u203a Security",
+    "profileUrl": "https://monerica.com/site/plowsof-llc",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "PrivateAlps",
+    "slug": "privatealps",
+    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+    "profileUrl": "https://monerica.com/site/privatealps",
+    "detail": "Status changed: Verified \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "RowWarden",
+    "slug": "rowwarden",
+    "category": "Businesses \u203a IT Services",
+    "profileUrl": "https://monerica.com/site/rowwarden",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "ShadowEX",
+    "slug": "shadowex",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/shadowex",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "sshwap",
+    "slug": "sshwap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/sshwap",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Varies By Provider"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "Swapcore",
+    "slug": "swapcore",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/swapcore",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Swp.gg",
+    "slug": "swp-gg",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/swp-gg",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Textverified",
+    "slug": "textverified",
+    "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
+    "profileUrl": "https://monerica.com/site/textverified",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "Top Up Balance",
+    "slug": "top-up-balance",
+    "category": "Cards \u203a Gift Cards",
+    "profileUrl": "https://monerica.com/site/top-up-balance",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Voko",
+    "slug": "voko",
+    "category": "Phone & SMS \u203a VoIP, Calling & Messaging",
+    "profileUrl": "https://monerica.com/site/voko",
+    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "XMR.Company",
+    "slug": "xmr-company",
+    "category": "Businesses \u203a Digital Goods/ Services",
+    "profileUrl": "https://monerica.com/site/xmr-company",
+    "detail": "Status changed: Scam \u2192 Questionable"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Amrita Peptides",
+    "slug": "amrita-peptides",
+    "category": "Businesses \u203a Medical/ Natural Treatments",
+    "profileUrl": "https://monerica.com/site/amrita-peptides",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Editable Templates",
+    "slug": "editable-templates",
+    "category": "Businesses \u203a Design Services",
+    "profileUrl": "https://monerica.com/site/editable-templates",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "KuroSwap",
+    "slug": "kuroswap",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/kuroswap",
+    "detail": "Removed from directory (was Verified)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "OzPeps",
+    "slug": "ozpeps",
+    "category": "Businesses \u203a Medical/ Natural Treatments",
+    "profileUrl": "https://monerica.com/site/ozpeps",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "RetaLABS",
+    "slug": "retalabs",
+    "category": "Businesses \u203a Medical/ Natural Treatments",
+    "profileUrl": "https://monerica.com/site/retalabs",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
+    "timestamp": "2026-12-29T22:59:44Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Snowman Research",
+    "slug": "snowman-research",
+    "category": "Businesses \u203a Medical/ Natural Treatments",
+    "profileUrl": "https://monerica.com/site/snowman-research",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2026-12-29T14:27:07Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1558,445 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/orbitswap",
     "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "pvthost",
-    "slug": "pvthost",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/pvthost",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "RowWarden",
-    "slug": "rowwarden",
-    "category": "Businesses \u203a IT Services",
-    "profileUrl": "https://monerica.com/site/rowwarden",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "RowWarden",
-    "slug": "rowwarden",
-    "category": "Businesses \u203a IT Services",
-    "profileUrl": "https://monerica.com/site/rowwarden",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "ShadowEX",
-    "slug": "shadowex",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/shadowex",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "ShadowEX",
-    "slug": "shadowex",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/shadowex",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Shadowswap",
-    "slug": "shadowswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/shadowswap",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "Shadowswap",
-    "slug": "shadowswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/shadowswap",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Swp.gg",
-    "slug": "swp-gg",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/swp-gg",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "Swp.gg",
-    "slug": "swp-gg",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/swp-gg",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "WaldenPay",
-    "slug": "waldenpay",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/waldenpay",
-    "detail": "KYC policy changed: Rare KYC \u2192 Mandatory KYC"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "XMR.Company",
-    "slug": "xmr-company",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/xmr-company",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "XMR.Company",
-    "slug": "xmr-company",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/xmr-company",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Yup",
-    "slug": "yup",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/yup",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "FixedFloat",
-    "slug": "fixedfloat",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/fixedfloat",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-14T12:06:12Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "blobd",
-    "slug": "blobd",
-    "category": "Web Hosting \u203a Storage & Seedboxes",
-    "profileUrl": "https://monerica.com/site/blobd",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-14T12:06:12Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Lunomi",
-    "slug": "lunomi",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/lunomi",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-13T20:48:35Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Bitfares",
-    "slug": "bitfares",
-    "category": "Businesses \u203a Travel & Accommodation",
-    "profileUrl": "https://monerica.com/site/bitfares",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-13T20:48:35Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "Bitfares",
-    "slug": "bitfares",
-    "category": "Businesses \u203a Travel & Accommodation",
-    "profileUrl": "https://monerica.com/site/bitfares",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-13T20:48:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "MenaChange",
-    "slug": "menachange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/menachange",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-13T20:48:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "MoneroPlace",
-    "slug": "moneroplace",
-    "category": "Businesses \u203a Marketplaces",
-    "profileUrl": "https://monerica.com/site/moneroplace",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-13T20:48:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "proxy.monster",
-    "slug": "proxy-monster",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/proxy-monster",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-13T20:48:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "RimeProxies",
-    "slug": "rimeproxies",
-    "category": "VPNs & Proxies \u203a Proxies",
-    "profileUrl": "https://monerica.com/site/rimeproxies",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "0x01",
-    "slug": "0x01",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/0x01",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "0x01",
-    "slug": "0x01",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/0x01",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "BuyAgedRedditAccounts",
-    "slug": "buyagedredditaccounts",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/buyagedredditaccounts",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "FreeWave VPN",
-    "slug": "freewave-vpn",
-    "category": "VPNs & Proxies \u203a Jurisdiction Not Disclosed",
-    "profileUrl": "https://monerica.com/site/freewave-vpn",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "PHPDEFENDER",
-    "slug": "phpdefender",
-    "category": "Businesses \u203a Digital Goods/ Services",
-    "profileUrl": "https://monerica.com/site/phpdefender",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SimpleX Names",
-    "slug": "simplex-names",
-    "category": "Web Hosting \u203a Domains & DNS",
-    "profileUrl": "https://monerica.com/site/simplex-names",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Solar Swap",
-    "slug": "solar-swap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/solar-swap",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "KYC_CHANGE",
-    "severity": "medium",
-    "name": "Solar Swap",
-    "slug": "solar-swap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/solar-swap",
-    "detail": "KYC policy changed: Varies By Provider \u2192 Rare KYC"
-  },
-  {
-    "timestamp": "2026-12-13T03:48:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "TLFHost",
-    "slug": "tlfhost",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/tlfhost",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "STATUS_CHANGE",
-    "severity": "info",
-    "name": "Buttglass",
-    "slug": "buttglass",
-    "category": "Businesses \u203a Pornography & Adult Products",
-    "profileUrl": "https://monerica.com/site/buttglass",
-    "detail": "Status changed: Admitted \u2192 Verified"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "ChartXMR",
-    "slug": "chartxmr",
-    "category": "Finance \u203a Charts, Prices & Market Data",
-    "profileUrl": "https://monerica.com/site/chartxmr",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "CoreSwaps",
-    "slug": "coreswaps",
-    "category": "Exchanges \u203a Atomic Swaps",
-    "profileUrl": "https://monerica.com/site/coreswaps",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "HodlCards",
-    "slug": "hodlcards",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/hodlcards",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "HodlCards",
-    "slug": "hodlcards",
-    "category": "Cards \u203a Gift Cards",
-    "profileUrl": "https://monerica.com/site/hodlcards",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Kvant Swap",
-    "slug": "kvant-swap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/kvant-swap",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "NewTxID",
-    "slug": "newtxid",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/newtxid",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Veil",
-    "slug": "veil",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/veil",
-    "detail": "Added to directory (Status: Admitted, KYC: Rare KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Vuto",
-    "slug": "vuto",
-    "category": "Businesses \u203a AI Services",
-    "profileUrl": "https://monerica.com/site/vuto",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "3Kita Exchange",
-    "slug": "3kita-exchange",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/3kita-exchange",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-12T09:06:32Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "MyCryptoCheckout",
-    "slug": "mycryptocheckout",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/mycryptocheckout",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-11T13:21:40Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "ByFiswap",
-    "slug": "byfiswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/byfiswap",
-    "detail": "Status changed: Scam \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-12-10T21:52:55Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "ByFiswap",
-    "slug": "byfiswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/byfiswap",
-    "detail": "Status changed: Admitted \u2192 Scam"
   }
 ]

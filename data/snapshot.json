@@ -37,11 +37,17 @@
     "name": "0x01",
     "slug": "0x01",
     "profileUrl": "https://monerica.com/site/0x01",
+    "website": "https://0x01.co/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://ooooxxxxlxxx2w22x3id5wblceajsynrufk3oz5luhqziu6ngir32uyd.onion/"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Float",
@@ -58,7 +64,7 @@
     "founded": "2026-11-27",
     "description": "Instant crypto swaps with full privacy and clean coins.",
     "added": "2026-11-29",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "0xesim": {
     "name": "0xEsim",
@@ -182,11 +188,11 @@
     "name": "1xmr",
     "slug": "1xmr",
     "profileUrl": "https://monerica.com/site/1xmr",
+    "website": "https://1xmr.org",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Third Party",
     "javascript": "Required",
@@ -196,7 +202,7 @@
     "founded": "2026-07-29",
     "description": "One-way swap service converting BTC, ETH, LTC, SOL, TRX, USDT, USDC and DAI into Monero (XMR) delivered to your wallet, with no account required.",
     "added": "2026-07-29",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "2fasms": {
     "name": "2FASMS",
@@ -1163,26 +1169,6 @@
     "added": "2025-07-11",
     "updated": "2026-12-27"
   },
-  "amrita-peptides": {
-    "name": "Amrita Peptides",
-    "slug": "amrita-peptides",
-    "profileUrl": "https://monerica.com/site/amrita-peptides",
-    "website": "https://amritapeptides.com",
-    "category": "Businesses",
-    "subcategory": "Medical/ Natural Treatments",
-    "categoryUrl": "https://monerica.com/businesses/medical-natural-treatments",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "restrictions": {
-      "other": "18+"
-    },
-    "country": "TH",
-    "founded": "2026-07-14",
-    "description": "Online shop for research peptides and lab supplies, based in Bangkok. Free delivery across Thailand. For laboratory research use only.",
-    "added": "2026-10-27",
-    "updated": "2026-12-27"
-  },
   "amsterdam-marijuana-seeds": {
     "name": "Amsterdam Marijuana Seeds",
     "slug": "amsterdam-marijuana-seeds",
@@ -1626,17 +1612,17 @@
     "name": "Apple Bitcoins",
     "slug": "apple-bitcoins",
     "profileUrl": "https://monerica.com/site/apple-bitcoins",
+    "website": "https://applebitcoin.co/",
     "category": "Businesses",
     "subcategory": "Electronics/ Computer Hardware",
     "categoryUrl": "https://monerica.com/businesses/electronics-computer-hardware",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "javascript": "Optional",
     "country": "GB",
     "founded": "2021-11-27",
     "description": "Online store selling new, factory-sealed Apple products such as iPhone, Mac, iPad, Apple Watch and AirPods, with free insured worldwide shipping and 30-day returns.",
     "added": "2024-08-18",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "aquarian-metals": {
     "name": "Aquarian Metals",
@@ -2335,7 +2321,7 @@
       "reviews": 1
     },
     "added": "2026-11-15",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "berggold": {
     "name": "Berggold",
@@ -2411,18 +2397,18 @@
     "name": "BigONE",
     "slug": "bigone",
     "profileUrl": "https://monerica.com/site/bigone",
+    "website": "https://bigone.com",
     "category": "Exchanges",
     "subcategory": "Centralized Exchanges (Account Required)",
     "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "liquidity": "Own",
     "javascript": "Required",
     "country": "SG",
     "founded": "2017-01-01",
     "description": "Centralized crypto exchange with spot trading, perpetual futures, leveraged ETFs and tokenized stocks, listing a Monero XMR/USDT spot pair.",
     "added": "2025-08-27",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "bim-exchange": {
     "name": "BIM Exchange",
@@ -2831,16 +2817,16 @@
     "name": "Bitfares",
     "slug": "bitfares",
     "profileUrl": "https://monerica.com/site/bitfares",
+    "website": "https://bitfares.com/",
     "category": "Businesses",
     "subcategory": "Travel & Accommodation",
     "categoryUrl": "https://monerica.com/businesses/travel",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "country": "SG",
     "founded": "2026-07-05",
     "description": "Book flights and hotels worldwide and pay in Monero, Bitcoin, USDT or USDC from your own wallet. USD prices with taxes included. No account needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-23"
+    "updated": "2026-12-29"
   },
   "bitfinex": {
     "name": "BitFinex",
@@ -2878,17 +2864,23 @@
     "name": "Bitgolder",
     "slug": "bitgolder",
     "profileUrl": "https://monerica.com/site/bitgolder",
+    "website": "https://bitgolder.com",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://bitgolcgreoc6ojnsta4zjsoeyhhe23gfc2rtexcvkratwicgqfvexid.onion"
+      }
+    ],
     "category": "Businesses",
     "subcategory": "Precious Metals",
     "categoryUrl": "https://monerica.com/businesses/precious-metals",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "javascript": "Optional",
     "country": "GB",
     "founded": "2022-07-19",
     "description": "Online dealer selling LBMA-certified gold and silver coins and bars, with live spot pricing and insured worldwide delivery.",
     "added": "2024-08-14",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "bithost": {
     "name": "bithost",
@@ -3670,18 +3662,18 @@
     "name": "Btc Bullions",
     "slug": "btc-bullions",
     "profileUrl": "https://monerica.com/site/btc-bullions",
+    "website": "https://btcbullions.com",
     "category": "Businesses",
     "subcategory": "Precious Metals",
     "categoryUrl": "https://monerica.com/businesses/precious-metals",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "country": "GB",
     "founded": "2026-02-25",
     "description": "Marketplace for buying certified physical precious metals \u2014 shipped discreetly to your door worldwide.",
     "added": "2026-05-15",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "btc-burger": {
     "name": "BTC Burger",
@@ -3702,11 +3694,11 @@
     "name": "BTC Mints",
     "slug": "btc-mints",
     "profileUrl": "https://monerica.com/site/btc-mints",
+    "website": "https://btcmints.com/",
     "category": "Businesses",
     "subcategory": "Precious Metals",
     "categoryUrl": "https://monerica.com/businesses/precious-metals",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "tags": [
@@ -3716,7 +3708,7 @@
     "founded": "2026-03-10",
     "description": "Cyprus-based bullion dealer selling LBMA-grade gold, silver and platinum coins and bars at live spot prices, with insured worldwide delivery.",
     "added": "2026-06-28",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "btc-cloud": {
     "name": "Btc-cloud",
@@ -3948,7 +3940,7 @@
     "founded": "2022-03-17",
     "description": "Borosilicate glass toys for adults, from beginner to advanced pieces, shipped in plain packaging with bland emails to the continental US and DC. 18+ only.",
     "added": "2026-10-26",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "buyagedredditaccounts": {
     "name": "BuyAgedRedditAccounts",
@@ -4634,7 +4626,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "javascript": "Optional",
@@ -4647,7 +4639,7 @@
     "founded": "2024-02-22",
     "description": "Swap Bitcoin, Ethereum, USDT, Solana, XRP and 1000+ other coins wallet-to-wallet. No account, transparent all-in rates and delivery in about five minutes \u2014 anytime, anywhere.",
     "added": "2025-03-20",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "changebtc": {
     "name": "ChangeBtc",
@@ -5713,7 +5705,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Float",
     "javascript": "Optional",
@@ -5725,7 +5717,7 @@
     "founded": "2018-05-30",
     "description": "Russian-language exchange service swapping Monero (XMR), Bitcoin, USDT and other crypto with rubles via Sberbank, Alfa Bank and other banks or cash, operating 24/7.",
     "added": "2025-12-08",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "coinrabbit": {
     "name": "Coinrabbit",
@@ -6426,7 +6418,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "javascript": "Optional",
@@ -6450,7 +6442,7 @@
     "founded": "2024-12-18",
     "description": "Non-custodial instant crypto exchange with fixed and floating rates for pairs like XMR/USDT and BTC/XMR, no registration for standard swaps, plus an exchange API.",
     "added": "2025-12-04",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "cryptomus": {
     "name": "Cryptomus",
@@ -6538,16 +6530,22 @@
     "name": "Cryptostamps",
     "slug": "cryptostamps",
     "profileUrl": "https://monerica.com/site/cryptostamps",
+    "website": "https://cryptostamps.biz",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://lgh3eosuqrrtvwx3s4nurujcqrm53ba5vqsbim5k5ntdpo33qkl7buyd.onion/"
+      }
+    ],
     "category": "Businesses",
     "subcategory": "Postage & Shipping Services",
     "categoryUrl": "https://monerica.com/businesses/postage-and-shipping-services",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "javascript": "Optional",
     "founded": "2020-10-02",
     "description": "Online service selling shipping postage and labels, with bulk CSV orders and gift cards. Works without JavaScript.",
     "added": "2022-10-28",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "cryptostorm": {
     "name": "CryptoStorm",
@@ -6622,7 +6620,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Float",
     "javascript": "Optional",
@@ -6634,7 +6632,7 @@
     "founded": "2024-06-27",
     "description": "Instant crypto exchange with 1000+ pairs across 200+ coins, including Bitcoin, Ethereum, USDT and Monero (XMR). Non-custodial swaps with no account needed and 24/7 support.",
     "added": "2025-05-29",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "crystal-trade": {
     "name": "Crystal Trade",
@@ -7144,6 +7142,22 @@
     "description": "Tor relay operator running defcon777, a non-exit guard relay hosted at Hetzner in Germany that carries traffic for the Tor network. Listed on Tor Metrics.",
     "added": "2025-09-11",
     "updated": "2026-12-27"
+  },
+  "defy-the-grid": {
+    "name": "Defy The Grid",
+    "slug": "defy-the-grid",
+    "profileUrl": "https://monerica.com/site/defy-the-grid",
+    "website": "https://defythegrid.com/",
+    "category": "Businesses",
+    "subcategory": "Precious Metals",
+    "categoryUrl": "https://monerica.com/businesses/precious-metals",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "US",
+    "founded": "2019-04-14",
+    "description": "Family-run US bullion dealer in Utah selling gold and silver coins, bars and rounds, Goldbacks, copper, platinum and rare coins, with shipping in the US and abroad.",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
   },
   "deluxhost": {
     "name": "DeluxHost",
@@ -7746,16 +7760,16 @@
     "name": "Duino-Coin",
     "slug": "duino-coin",
     "profileUrl": "https://monerica.com/site/duino-coin",
+    "website": "https://duinocoin.com/donate.html",
     "category": "Businesses",
     "subcategory": "Blockchain Services",
     "categoryUrl": "https://monerica.com/businesses/blockchain-services",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "javascript": "Optional",
     "founded": "2020-05-29",
     "description": "Anti-privacy centralized \u201cCrypto\u201d project with closed server code and a long history of banning users for using VPN and criticizing the project.",
     "added": "2025-05-01",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "easyccv": {
     "name": "EasyCCV",
@@ -7864,26 +7878,6 @@
     "founded": "2014-01-01",
     "description": "Choose Fast Sync for quick access to Monero or Full Sync for on-device verification. Your keys are encrypted on your device. No personal information needed to create a wallet.",
     "added": "2022-06-22",
-    "updated": "2026-12-27"
-  },
-  "editable-templates": {
-    "name": "Editable Templates",
-    "slug": "editable-templates",
-    "profileUrl": "https://monerica.com/site/editable-templates",
-    "website": "https://editable-templates.cc",
-    "category": "Businesses",
-    "subcategory": "Design Services",
-    "categoryUrl": "https://monerica.com/businesses/design-services",
-    "status": "Admitted",
-    "kycPolicy": "Varies By Provider",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "Email Not Required"
-    ],
-    "founded": "2016-01-14",
-    "description": "High-quality passport, ID, DL or driving license, proof of address, & more document editable templates.",
-    "added": "2024-10-21",
     "updated": "2026-12-27"
   },
   "egali-top-anarchist-email": {
@@ -8781,11 +8775,11 @@
     "name": "FMFW.io",
     "slug": "fmfw-io",
     "profileUrl": "https://monerica.com/site/fmfw-io",
+    "website": "https://fmfw.io",
     "category": "Exchanges",
     "subcategory": "Centralized Exchanges (Account Required)",
     "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "liquidity": "Own",
     "tags": [
       "Perpetuals"
@@ -8794,7 +8788,7 @@
     "founded": "2019-05-22",
     "description": "Centralized crypto exchange with 450+ spot pairs, margin and futures trading. Monero (XMR) is listed with XMR/USDT and XMR/BTC markets.",
     "added": "2022-06-22",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "foldoy": {
     "name": "foldoy",
@@ -9360,16 +9354,16 @@
     "name": "Gamegram.com",
     "slug": "gamegram-com",
     "profileUrl": "https://monerica.com/site/gamegram-com",
+    "website": "https://gamegram.com",
     "category": "Businesses",
     "subcategory": "Gambling",
     "categoryUrl": "https://monerica.com/businesses/gambling",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "country": "KM",
     "founded": "2005-05-02",
     "description": "Crypto online casino with slots, live dealer games, blackjack and in-house PvP games.",
     "added": "2025-06-24",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "gate-exchange": {
     "name": "Gate Exchange",
@@ -10055,7 +10049,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Float",
     "tags": [
@@ -10072,7 +10066,7 @@
       "reviews": 1
     },
     "added": "2024-09-20",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "gojira": {
     "name": "Gojira",
@@ -10188,11 +10182,11 @@
     "name": "GPU Rent Hub",
     "slug": "gpu-rent-hub",
     "profileUrl": "https://monerica.com/site/gpu-rent-hub",
+    "website": "https://gpurenthub.com/",
     "category": "Web Hosting",
     "subcategory": "GPU Servers",
     "categoryUrl": "https://monerica.com/web-hosting/gpu-servers",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "tags": [
@@ -10202,7 +10196,7 @@
     "founded": "2026-09-05",
     "description": "Dedicated bare-metal GPU servers (H100, H200, B200, RTX 5090 and more) rented by the week or month from US datacenters.",
     "added": "2026-11-02",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "gpu-screen-recorder": {
     "name": "GPU Screen Recorder",
@@ -10541,6 +10535,26 @@
     "description": "A non-custodial, decentralized exchange platform for crypto and fiat currencies built on Tor and Monero.",
     "added": "2025-09-11",
     "updated": "2026-12-27"
+  },
+  "haveno-android-app": {
+    "name": "Haveno Android App",
+    "slug": "haveno-android-app",
+    "profileUrl": "https://monerica.com/site/haveno-android-app",
+    "website": "https://monerobull.github.io/Haveno-Android-App/",
+    "category": "Exchanges",
+    "subcategory": "Peer-to-Peer Exchanges",
+    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "None",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-27",
+    "description": "Open-source Android app for trading Monero peer to peer on Haveno networks such as RetoSwap, running Haveno on the phone or connecting to your own node over Tor.",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
   },
   "haveno-dawnswap": {
     "name": "Haveno Dawnswap",
@@ -10932,11 +10946,11 @@
     "name": "HitBTC",
     "slug": "hitbtc",
     "profileUrl": "https://monerica.com/site/hitbtc",
+    "website": "https://hitbtc.com",
     "category": "Exchanges",
     "subcategory": "Centralized Exchanges (Account Required)",
     "categoryUrl": "https://monerica.com/exchanges/centralized-exchanges",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "liquidity": "Own",
     "tags": [
       "Perpetuals"
@@ -10945,7 +10959,7 @@
     "founded": "2011-09-28",
     "description": "Centralized crypto exchange offering spot and margin trading, with Monero pairs such as XMR/BTC, XMR/ETH, XMR/USDT, XMR/DAI and XMR/EURS.",
     "added": "2022-06-22",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "hodl-hodl": {
     "name": "Hodl Hodl",
@@ -11831,7 +11845,7 @@
     "founded": "2026-08-31",
     "description": "Pay-as-you-go API gateway for Claude, GPT, Gemini, GLM, DeepSeek and other AI models, with one key, prepaid balance and OpenAI, Anthropic and Gemini-compatible endpoints.",
     "added": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "internet-archive": {
     "name": "Internet Archive",
@@ -12696,14 +12710,20 @@
     "slug": "kovx",
     "profileUrl": "https://monerica.com/site/kovx",
     "website": "https://kovx.cc",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://6t7ppewqeqzdbf7pojihqsopztyosz26m6sfdbgtyorwi5wsk3gcfmad.onion"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Rare KYC",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
-    "javascript": "Required",
+    "javascript": "Optional",
     "restrictions": {
       "countriesNotServed": [
         "CU",
@@ -12720,9 +12740,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-13",
-    "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes. No registration, no KYC. Fixed, floating or exact-receive. 1% fee included in the quote.",
+    "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes, with fixed, floating or exact-receive swaps and a 1% fee included in the quote.",
     "added": "2026-12-20",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "kpowbit-exchange": {
     "name": "KpowBIT Exchange",
@@ -12876,27 +12896,6 @@
     "founded": "2020-05-26",
     "description": "Monero (XMR) crowdfunding site, alternative to GoFundMe and Kickstarter. Start a free fundraiser or donate peer-to-peer in XMR, with zero fees and no bank account required.",
     "added": "2023-08-23",
-    "updated": "2026-12-27"
-  },
-  "kuroswap": {
-    "name": "KuroSwap",
-    "slug": "kuroswap",
-    "profileUrl": "https://monerica.com/site/kuroswap",
-    "website": "https://brewpage.app/public/8CBq2bnUG6",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "tags": [
-      "Account Not Required",
-      "API Available",
-      "Email Not Required"
-    ],
-    "founded": "2026-10-16",
-    "description": "Non-custodial, Tor-native cryptocurrency exchange. Fully functional without JavaScript or registration. Prioritizes user privacy and control.",
-    "added": "2026-10-26",
     "updated": "2026-12-27"
   },
   "kvant-swap": {
@@ -13067,11 +13066,11 @@
     "name": "Kyun",
     "slug": "kyun",
     "profileUrl": "https://monerica.com/site/kyun",
+    "website": "https://kyun.host/",
     "category": "Web Hosting",
     "subcategory": "Tor & Onion Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/tor-hosting",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "tags": [
@@ -13086,7 +13085,7 @@
       "reviews": 2
     },
     "added": "2023-06-12",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "l-epicerie-libre": {
     "name": "L'\u00c9picerie Libre",
@@ -14396,7 +14395,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "tags": [
       "Account Not Required",
@@ -14406,7 +14405,7 @@
     "founded": "2024-10-20",
     "description": "Instant cryptocurrency exchange (exchanger) for swapping Bitcoin, USDT, Monero (XMR) and other coins at fixed or floating rates, with published reserves and an AML check tool.",
     "added": "2025-12-09",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "media-zone": {
     "name": "Media Zone",
@@ -17193,6 +17192,32 @@
     "added": "2026-10-25",
     "updated": "2026-12-27"
   },
+  "monerosouk": {
+    "name": "MoneroSouk",
+    "slug": "monerosouk",
+    "profileUrl": "https://monerica.com/site/monerosouk",
+    "website": "https://monerosouk.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://kkfytyloksrf77iewwwyiwhcnbybvo5uezu5r3wdxtxk5wnnd2cpofad.onion/"
+      }
+    ],
+    "category": "Exchanges",
+    "subcategory": "Peer-to-Peer Exchanges",
+    "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Optional",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-16",
+    "description": "Open-source peer-to-peer market for trading Monero against local currencies, with 2-of-3 multisig escrow. Works in the browser, on Android, over Tor and from a Linux terminal.",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
+  },
   "moneroswap-net": {
     "name": "MoneroSwap.net",
     "slug": "moneroswap-net",
@@ -18574,7 +18599,7 @@
     "founded": "2026-08-07",
     "description": "Prepaid data-only travel eSIMs for 240+ destinations with country, regional and global plans. One-off plans with no subscription, delivered by email or a private order key.",
     "added": "2026-12-08",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "nonease": {
     "name": "Nonease",
@@ -19421,7 +19446,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Own",
     "rates": "Fixed",
     "javascript": "Required",
@@ -19432,7 +19457,7 @@
     "founded": "2026-04-29",
     "description": "A crypto-to-crypto exchange built for people who value privacy and speed. No fiat, no banks, no mandatory registration for standard swaps.",
     "added": "2026-07-24",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "opaquedb": {
     "name": "OpaqueDB",
@@ -19537,7 +19562,7 @@
     "founded": "2026-11-25",
     "description": "OpenAI-compatible and Anthropic API gateway for GPT and Claude models with one key. Pay-as-you-go usage billing, invite-only registration and no stored prompts or responses.",
     "added": "2026-12-08",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "opennim": {
     "name": "OpenIM",
@@ -19701,11 +19726,17 @@
     "name": "OrbitSwap",
     "slug": "orbitswap",
     "profileUrl": "https://monerica.com/site/orbitswap",
+    "website": "https://orbitswap.io",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://4fgthb6e67amjo55x3cd6cwi3vb4bumblsoidhrjylqmq5gmc6xkk6id.onion"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Fixed",
@@ -19721,7 +19752,7 @@
     "founded": "2026-06-12",
     "description": "Non-custodial, no-KYC instant swap service for exchanging into and out of Monero. No account or registration; funds pass straight through with no balance held.",
     "added": "2026-09-08",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "organic-maps": {
     "name": "Organic Maps",
@@ -19925,29 +19956,6 @@
     "founded": "2026-07-13",
     "description": "OpenAI-compatible gateway for private, EU-hosted models. one endpoint, automatic failover, and zero retention.",
     "added": "2026-10-15",
-    "updated": "2026-12-27"
-  },
-  "ozpeps": {
-    "name": "OzPeps",
-    "slug": "ozpeps",
-    "profileUrl": "https://monerica.com/site/ozpeps",
-    "website": "https://www.ozpeps.is",
-    "category": "Businesses",
-    "subcategory": "Medical/ Natural Treatments",
-    "categoryUrl": "https://monerica.com/businesses/medical-natural-treatments",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "javascript": "Optional",
-    "restrictions": {
-      "other": "18+"
-    },
-    "tags": [
-      "Account Not Required"
-    ],
-    "country": "AU",
-    "founded": "2026-03-01",
-    "description": "Research-grade peptides for Australian researchers. COA-verified products including BPC-157, GHK-Cu, MOTS-C and Retatrutide. Express Post shipping.",
-    "added": "2026-05-02",
     "updated": "2026-12-27"
   },
   "p-a-z-nia-radio-network": {
@@ -20656,7 +20664,7 @@
     "founded": "2026-12-07",
     "description": "Geo-grid Google Maps rank tracker that shows where a business ranks from every point on a map and which competitors beat it. Prepaid points never expire, API included.",
     "added": "2026-12-08",
-    "updated": "2026-12-22"
+    "updated": "2026-12-29"
   },
   "pinode-xmr": {
     "name": "PiNode XMR",
@@ -20887,6 +20895,21 @@
     "description": "A privacy-first payment processor for Monero, Zcash, Bitcoin, Litecoin, Ethereum and Solana. One script tag, 0.25% fees, every payment forwarded straight to your wallet.",
     "added": "2026-07-28",
     "updated": "2026-12-27"
+  },
+  "plowsof-llc": {
+    "name": "plowsof LLC",
+    "slug": "plowsof-llc",
+    "profileUrl": "https://monerica.com/site/plowsof-llc",
+    "website": "https://hunt.getwishlisted.xyz/",
+    "category": "Non-Profits",
+    "subcategory": "Security",
+    "categoryUrl": "https://monerica.com/non-profits/security",
+    "status": "Admitted",
+    "javascript": "None",
+    "founded": "2022-01-04",
+    "description": "Anti-phishing and takedown service for crypto wallets, finding fake wallet sites and apps with public case files and a live list of fake Feather Wallet and other wallet sites.",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
   },
   "poloniex": {
     "name": "Poloniex",
@@ -21286,7 +21309,7 @@
     "category": "Web Hosting",
     "subcategory": "Offshore & Privacy Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/offshore",
-    "status": "Verified",
+    "status": "Questionable",
     "javascript": "Optional",
     "tags": [
       "Affiliate Program"
@@ -21299,7 +21322,7 @@
       "reviews": 1
     },
     "added": "2024-10-14",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "privesim": {
     "name": "priveSIM",
@@ -22524,28 +22547,6 @@
     "added": "2025-09-05",
     "updated": "2026-12-27"
   },
-  "retalabs": {
-    "name": "RetaLABS",
-    "slug": "retalabs",
-    "profileUrl": "https://monerica.com/site/retalabs",
-    "website": "https://www.retalabs.is",
-    "category": "Businesses",
-    "subcategory": "Medical/ Natural Treatments",
-    "categoryUrl": "https://monerica.com/businesses/medical-natural-treatments",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
-    "restrictions": {
-      "other": "18+"
-    },
-    "tags": [
-      "Account Not Required"
-    ],
-    "country": "AU",
-    "founded": "2026-04-01",
-    "description": "Australian-owned online store supplying research-grade lyophilized peptides to researchers and laboratories. Ships Australia-wide via Express Post.",
-    "added": "2026-05-02",
-    "updated": "2026-12-27"
-  },
   "reticulum": {
     "name": "Reticulum",
     "slug": "reticulum",
@@ -22719,18 +22720,18 @@
     "name": "RowWarden",
     "slug": "rowwarden",
     "profileUrl": "https://monerica.com/site/rowwarden",
+    "website": "https://www.rowwarden.com/",
     "category": "Businesses",
     "subcategory": "IT Services",
     "categoryUrl": "https://monerica.com/businesses/it-services",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "country": "US",
     "founded": "2026-09-28",
     "description": "Written setup guides and scripts for self-hosting, Monero nodes, WireGuard, XMR payments and small automation jobs. Fixed prices, no signup. Work written by an AI agent.",
     "added": "2026-10-10",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "rs-computers": {
     "name": "RS Computers",
@@ -23669,11 +23670,11 @@
     "name": "ShadowEX",
     "slug": "shadowex",
     "profileUrl": "https://monerica.com/site/shadowex",
+    "website": "https://shadowex.io",
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "javascript": "Optional",
@@ -23685,7 +23686,7 @@
     "founded": "2026-10-04",
     "description": "Private, no-KYC instant crypto exchange. No account, no personal info. Swap BTC, XMR, ETH, LTC, SOL, TRX, USDT, USDC and DAI directly to your own wallet.",
     "added": "2026-10-05",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "shadowrelay": {
     "name": "ShadowRelay",
@@ -24743,25 +24744,6 @@
     "added": "2022-06-22",
     "updated": "2026-12-27"
   },
-  "snowman-research": {
-    "name": "Snowman Research",
-    "slug": "snowman-research",
-    "profileUrl": "https://monerica.com/site/snowman-research",
-    "website": "https://snowmanresearch.com",
-    "category": "Businesses",
-    "subcategory": "Medical/ Natural Treatments",
-    "categoryUrl": "https://monerica.com/businesses/medical-natural-treatments",
-    "status": "Admitted",
-    "javascript": "Optional",
-    "restrictions": {
-      "other": "21+"
-    },
-    "country": "US",
-    "founded": "2026-07-11",
-    "description": "US online shop for lyophilized research peptides in sealed vials, for laboratory research use only. Third-party tested. Free US shipping.",
-    "added": "2026-10-21",
-    "updated": "2026-12-27"
-  },
   "socialwick": {
     "name": "SocialWick",
     "slug": "socialwick",
@@ -25319,7 +25301,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Varies By Provider",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "javascript": "Optional",
@@ -25330,7 +25312,7 @@
     "founded": "2026-05-08",
     "description": "A terminal-UI cryptocurrency swapper accessible over SSH. It works on any device with a terminal emulator, an SSH client and low bandwidth internet.",
     "added": "2026-05-09",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "stabledomains": {
     "name": "StableDomains",
@@ -25882,7 +25864,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Float",
     "javascript": "Optional",
@@ -25894,7 +25876,7 @@
     "founded": "2024-12-29",
     "description": "Instant crypto swap service with 180+ pairs including XMR, BTC, ETH, LTC and USDT on many networks. No account needed, fixed or floating rates, payouts usually under 10 min.",
     "added": "2025-12-15",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "swapdusk": {
     "name": "SwapDusk",
@@ -26681,11 +26663,11 @@
     "name": "Swp.gg",
     "slug": "swp-gg",
     "profileUrl": "https://monerica.com/site/swp-gg",
+    "website": "https://swp.gg",
     "category": "Merchant Services",
     "subcategory": "Integrations",
     "categoryUrl": "https://monerica.com/merchant-services/integrations",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Optional",
     "tags": [
@@ -26695,7 +26677,7 @@
     "founded": "2026-07-01",
     "description": "A custodial crypto payment gateway that lets merchants accept Monero (XMR) alongside BTC, ETH, SOL, TRX, TON, and major stablecoins.",
     "added": "2026-08-17",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "symbiosis": {
     "name": "Symbiosis",
@@ -26967,16 +26949,16 @@
     "name": "Textverified",
     "slug": "textverified",
     "profileUrl": "https://monerica.com/site/textverified",
+    "website": "https://www.textverified.com",
     "category": "Phone & SMS",
     "subcategory": "SMS Verification & Virtual Numbers",
     "categoryUrl": "https://monerica.com/phone-and-sms/sms-verification-and-virtual-numbers",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "javascript": "Optional",
     "founded": "2018-04-17",
     "description": "SMS verification service offering temporary real US non-VoIP mobile numbers to receive SMS and voice codes, plus longer-term number rentals and an API.",
     "added": "2024-12-11",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "tf2cart": {
     "name": "tf2cart",
@@ -27388,17 +27370,17 @@
     "name": "Top Up Balance",
     "slug": "top-up-balance",
     "profileUrl": "https://monerica.com/site/top-up-balance",
+    "website": "https://topup-balance.com",
     "category": "Cards",
     "subcategory": "Gift Cards",
     "categoryUrl": "https://monerica.com/cards/gift-cards",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "javascript": "Optional",
     "country": "EE",
     "founded": "2019-01-07",
     "description": "Online store for mobile top-ups, gift cards, game credits, eSIMs and bill payments in 196+ countries.",
     "added": "2022-09-05",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "tor-project-inc": {
     "name": "Tor Project, Inc",
@@ -28673,6 +28655,31 @@
     "description": "Real 4G/5G mobile proxies, carrier-based SMS verifications and global eSIMs unified into one privacy-focused platform.",
     "added": "2026-06-09",
     "updated": "2026-12-27"
+  },
+  "voko": {
+    "name": "Voko",
+    "slug": "voko",
+    "profileUrl": "https://monerica.com/site/voko",
+    "website": "https://callvoko.com/",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://neh4mp7vuj37wvksx3sav2a6i7bvwksh7tvlexrseraucbxyw3h77pyd.onion/"
+      }
+    ],
+    "category": "Phone & SMS",
+    "subcategory": "VoIP, Calling & Messaging",
+    "categoryUrl": "https://monerica.com/phone-and-sms/voip-calling-and-messaging",
+    "status": "Admitted",
+    "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
+    "tags": [
+      "Email Not Required"
+    ],
+    "founded": "2026-12-05",
+    "description": "Open-source browser calling service for landlines and mobiles worldwide, billed per minute, with passphrase-based accounts that need no email or phone number.",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
   },
   "vormweb-search-engine": {
     "name": "VormWeb - Search Engine",
@@ -29953,16 +29960,16 @@
     "name": "XMR.Company",
     "slug": "xmr-company",
     "profileUrl": "https://monerica.com/site/xmr-company",
+    "website": "https://xmr.company",
     "category": "Businesses",
     "subcategory": "Digital Goods/ Services",
     "categoryUrl": "https://monerica.com/businesses/digital-goods-services",
-    "status": "Scam",
-    "warning": "Listed as a scam: do not use.",
+    "status": "Questionable",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-03-12",
     "description": "No-KYC travel eSIMs for 200+ countries, insured LBMA .9999 gold and silver bullion, non-custodial swap routing and a sandboxed privacy AI assistant billed per session.",
     "added": "2026-11-23",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
   },
   "xmr-fan": {
     "name": "xmr.fan",

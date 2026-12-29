@@ -1,22 +1,42 @@
 {
-  "generated": "2026-12-29T13:43:43Z",
-  "total": 1551,
-  "verified": 293,
+  "generated": "2026-12-29T22:30:55Z",
+  "total": 1550,
+  "verified": 291,
   "admitted": 1090,
-  "questionable": 93,
-  "scam": 75,
-  "no_kyc": 443,
-  "tor_enabled": 165,
+  "questionable": 116,
+  "scam": 53,
+  "no_kyc": 431,
+  "tor_enabled": 172,
   "active_warnings": [
     {
-      "name": "aaprivacy",
-      "slug": "aaprivacy",
-      "profileUrl": "https://monerica.com/site/aaprivacy",
-      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-      "status": "Scam",
+      "name": "0x01",
+      "slug": "0x01",
+      "profileUrl": "https://monerica.com/site/0x01",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-28"
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "1xmr",
+      "slug": "1xmr",
+      "profileUrl": "https://monerica.com/site/1xmr",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Apple Bitcoins",
+      "slug": "apple-bitcoins",
+      "profileUrl": "https://monerica.com/site/apple-bitcoins",
+      "category": "Businesses \u203a Electronics/ Computer Hardware",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
     },
     {
       "name": "Beluga",
@@ -26,6 +46,226 @@
       "status": "Questionable",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "BigONE",
+      "slug": "bigone",
+      "profileUrl": "https://monerica.com/site/bigone",
+      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Bitfares",
+      "slug": "bitfares",
+      "profileUrl": "https://monerica.com/site/bitfares",
+      "category": "Businesses \u203a Travel & Accommodation",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Bitgolder",
+      "slug": "bitgolder",
+      "profileUrl": "https://monerica.com/site/bitgolder",
+      "category": "Businesses \u203a Precious Metals",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Btc Bullions",
+      "slug": "btc-bullions",
+      "profileUrl": "https://monerica.com/site/btc-bullions",
+      "category": "Businesses \u203a Precious Metals",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "BTC Mints",
+      "slug": "btc-mints",
+      "profileUrl": "https://monerica.com/site/btc-mints",
+      "category": "Businesses \u203a Precious Metals",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Cryptostamps",
+      "slug": "cryptostamps",
+      "profileUrl": "https://monerica.com/site/cryptostamps",
+      "category": "Businesses \u203a Postage & Shipping Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Duino-Coin",
+      "slug": "duino-coin",
+      "profileUrl": "https://monerica.com/site/duino-coin",
+      "category": "Businesses \u203a Blockchain Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "FMFW.io",
+      "slug": "fmfw-io",
+      "profileUrl": "https://monerica.com/site/fmfw-io",
+      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Gamegram.com",
+      "slug": "gamegram-com",
+      "profileUrl": "https://monerica.com/site/gamegram-com",
+      "category": "Businesses \u203a Gambling",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "GPU Rent Hub",
+      "slug": "gpu-rent-hub",
+      "profileUrl": "https://monerica.com/site/gpu-rent-hub",
+      "category": "Web Hosting \u203a GPU Servers",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "HitBTC",
+      "slug": "hitbtc",
+      "profileUrl": "https://monerica.com/site/hitbtc",
+      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Kyun",
+      "slug": "kyun",
+      "profileUrl": "https://monerica.com/site/kyun",
+      "category": "Web Hosting \u203a Tor & Onion Hosting",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "OpenGateway",
+      "slug": "opengateway",
+      "profileUrl": "https://monerica.com/site/opengateway",
+      "category": "Businesses \u203a AI Services",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "OrbitSwap",
+      "slug": "orbitswap",
+      "profileUrl": "https://monerica.com/site/orbitswap",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Shotgun KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "PrivateAlps",
+      "slug": "privatealps",
+      "profileUrl": "https://monerica.com/site/privatealps",
+      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "RowWarden",
+      "slug": "rowwarden",
+      "profileUrl": "https://monerica.com/site/rowwarden",
+      "category": "Businesses \u203a IT Services",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "ShadowEX",
+      "slug": "shadowex",
+      "profileUrl": "https://monerica.com/site/shadowex",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Swp.gg",
+      "slug": "swp-gg",
+      "profileUrl": "https://monerica.com/site/swp-gg",
+      "category": "Merchant Services \u203a Integrations",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Textverified",
+      "slug": "textverified",
+      "profileUrl": "https://monerica.com/site/textverified",
+      "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "Top Up Balance",
+      "slug": "top-up-balance",
+      "profileUrl": "https://monerica.com/site/top-up-balance",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "XMR.Company",
+      "slug": "xmr-company",
+      "profileUrl": "https://monerica.com/site/xmr-company",
+      "category": "Businesses \u203a Digital Goods/ Services",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-29"
+    },
+    {
+      "name": "aaprivacy",
+      "slug": "aaprivacy",
+      "profileUrl": "https://monerica.com/site/aaprivacy",
+      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-28"
     },
     {
@@ -59,16 +299,6 @@
       "updated": "2026-12-28"
     },
     {
-      "name": "0x01",
-      "slug": "0x01",
-      "profileUrl": "https://monerica.com/site/0x01",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
       "name": "0xnull",
       "slug": "0xnull",
       "profileUrl": "https://monerica.com/site/0xnull",
@@ -76,16 +306,6 @@
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "1xmr",
-      "slug": "1xmr",
-      "profileUrl": "https://monerica.com/site/1xmr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-27"
     },
     {
@@ -139,16 +359,6 @@
       "updated": "2026-12-27"
     },
     {
-      "name": "Apple Bitcoins",
-      "slug": "apple-bitcoins",
-      "profileUrl": "https://monerica.com/site/apple-bitcoins",
-      "category": "Businesses \u203a Electronics/ Computer Hardware",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
       "name": "ARZ Host",
       "slug": "arz-host",
       "profileUrl": "https://monerica.com/site/arz-host",
@@ -189,16 +399,6 @@
       "updated": "2026-12-27"
     },
     {
-      "name": "BigONE",
-      "slug": "bigone",
-      "profileUrl": "https://monerica.com/site/bigone",
-      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
       "name": "BIM Exchange",
       "slug": "bim-exchange",
       "profileUrl": "https://monerica.com/site/bim-exchange",
@@ -206,16 +406,6 @@
       "status": "Questionable",
       "kycPolicy": "Varies By Provider",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Bitgolder",
-      "slug": "bitgolder",
-      "profileUrl": "https://monerica.com/site/bitgolder",
-      "category": "Businesses \u203a Precious Metals",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-27"
     },
     {
@@ -245,26 +435,6 @@
       "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
       "status": "Scam",
       "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Btc Bullions",
-      "slug": "btc-bullions",
-      "profileUrl": "https://monerica.com/site/btc-bullions",
-      "category": "Businesses \u203a Precious Metals",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "BTC Mints",
-      "slug": "btc-mints",
-      "profileUrl": "https://monerica.com/site/btc-mints",
-      "category": "Businesses \u203a Precious Metals",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-27"
     },
@@ -333,176 +503,6 @@
       "slug": "cjs-cdkeys",
       "profileUrl": "https://monerica.com/site/cjs-cdkeys",
       "category": "Businesses \u203a Digital Goods/ Services",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Cloudarion",
-      "slug": "cloudarion",
-      "profileUrl": "https://monerica.com/site/cloudarion",
-      "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "CloudSat",
-      "slug": "cloudsat",
-      "profileUrl": "https://monerica.com/site/cloudsat",
-      "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "CoinCraddle",
-      "slug": "coincraddle",
-      "profileUrl": "https://monerica.com/site/coincraddle",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Cointivo.com",
-      "slug": "cointivo-com",
-      "profileUrl": "https://monerica.com/site/cointivo-com",
-      "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Crypto Bitmart",
-      "slug": "crypto-bitmart",
-      "profileUrl": "https://monerica.com/site/crypto-bitmart",
-      "category": "Businesses \u203a Electronics/ Computer Hardware",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "CryptoCard",
-      "slug": "cryptocard",
-      "profileUrl": "https://monerica.com/site/cryptocard",
-      "category": "Cards \u203a Prepaid Cards",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Crypton.sh",
-      "slug": "crypton-sh",
-      "profileUrl": "https://monerica.com/site/crypton-sh",
-      "category": "Phone & SMS \u203a SMS Verification & Virtual Numbers",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "CryptoPostage",
-      "slug": "cryptopostage",
-      "profileUrl": "https://monerica.com/site/cryptopostage",
-      "category": "Businesses \u203a Postage & Shipping Services",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Cryptostamps",
-      "slug": "cryptostamps",
-      "profileUrl": "https://monerica.com/site/cryptostamps",
-      "category": "Businesses \u203a Postage & Shipping Services",
-      "status": "Scam",
-      "kycPolicy": "Not Stated",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Crystal Trade",
-      "slug": "crystal-trade",
-      "profileUrl": "https://monerica.com/site/crystal-trade",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Shotgun KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "CyberFear",
-      "slug": "cyberfear",
-      "profileUrl": "https://monerica.com/site/cyberfear",
-      "category": "Businesses \u203a Email Providers/ Forwarders",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "DarkVps",
-      "slug": "darkvps",
-      "profileUrl": "https://monerica.com/site/darkvps",
-      "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Dex.CR",
-      "slug": "dex-cr",
-      "profileUrl": "https://monerica.com/site/dex-cr",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "disapeer",
-      "slug": "disapeer",
-      "profileUrl": "https://monerica.com/site/disapeer",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "DoHost",
-      "slug": "dohost",
-      "profileUrl": "https://monerica.com/site/dohost",
-      "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "DotWee",
-      "slug": "dotwee",
-      "profileUrl": "https://monerica.com/site/dotwee",
-      "category": "Web Hosting \u203a Domains & DNS",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Duino-Coin",
-      "slug": "duino-coin",
-      "profileUrl": "https://monerica.com/site/duino-coin",
-      "category": "Businesses \u203a Blockchain Services",
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
