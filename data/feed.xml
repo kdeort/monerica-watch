@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Tue, 29 Dec 2026 22:59:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:42:26 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] SerpProxies — Added to directory (Status: Admitted, KYC: Shotgun KYC)</title>
+      <link>https://monerica.com/site/serpproxies</link>
+      <description>Category: VPNs &amp; Proxies › Proxies | Added to directory (Status: Admitted, KYC: Shotgun KYC)</description>
+      <guid isPermaLink="false">serpproxies-NEW_LISTING-2026-12-30T04:42:26Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] 0x01 — Status changed: Scam → Questionable</title>
       <link>https://monerica.com/site/0x01</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/amrita-peptides</link>
       <description>Category: Businesses › Medical/ Natural Treatments | Removed from directory (was Admitted)</description>
       <guid isPermaLink="false">amrita-peptides-REMOVED_LISTING-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Editable Templates — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/editable-templates</link>
-      <description>Category: Businesses › Design Services | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">editable-templates-REMOVED_LISTING-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>

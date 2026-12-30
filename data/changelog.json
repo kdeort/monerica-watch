@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-30T04:42:26Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "SerpProxies",
+    "slug": "serpproxies",
+    "category": "VPNs & Proxies \u203a Proxies",
+    "profileUrl": "https://monerica.com/site/serpproxies",
+    "detail": "Added to directory (Status: Admitted, KYC: Shotgun KYC)"
+  },
+  {
     "timestamp": "2026-12-29T22:59:44Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1988,15 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/orbitswap",
     "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "OrbitSwap",
-    "slug": "orbitswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/orbitswap",
-    "detail": "Warning added: Listed as a scam: do not use."
   }
 ]
