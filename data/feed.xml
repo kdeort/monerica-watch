@@ -4,7 +4,49 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Wed, 30 Dec 2026 04:42:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:34:31 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] 666.exchange — Status changed: Verified → Scam</title>
+      <link>https://monerica.com/site/666-exchange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Verified → Scam</description>
+      <guid isPermaLink="false">666-exchange-STATUS_CHANGE-2026-12-30T13:34:31Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] 666.exchange — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/666-exchange</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">666-exchange-WARNING_ADDED-2026-12-30T13:34:31Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] GetNameDot — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/getnamedot</link>
+      <description>Category: Web Hosting › Domains &amp; DNS | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">getnamedot-NEW_LISTING-2026-12-30T13:34:31Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] SelfDossier — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/selfdossier</link>
+      <description>Category: Businesses › Digital Goods/ Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">selfdossier-NEW_LISTING-2026-12-30T13:34:31Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] XMR Hunt — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/xmr-hunt</link>
+      <description>Category: Businesses › Gambling | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">xmr-hunt-NEW_LISTING-2026-12-30T13:34:31Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] xmrwatch — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
+      <link>https://monerica.com/site/xmrwatch</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
+      <guid isPermaLink="false">xmrwatch-NEW_LISTING-2026-12-30T13:34:31Z</guid>
+    </item>
+    <item>
+      <title>[REMOVED_LISTING] B2P Central — Removed from directory (was Verified)</title>
+      <link>https://monerica.com/site/b2p-central</link>
+      <description>Category: Exchanges › Aggregators | Removed from directory (was Verified)</description>
+      <guid isPermaLink="false">b2p-central-REMOVED_LISTING-2026-12-30T13:34:31Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] SerpProxies — Added to directory (Status: Admitted, KYC: Shotgun KYC)</title>
       <link>https://monerica.com/site/serpproxies</link>
@@ -202,48 +244,6 @@
       <link>https://monerica.com/site/sshwap</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Varies By Provider</description>
       <guid isPermaLink="false">sshwap-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] Swapcore — KYC policy changed: Guaranteed No KYC → Shotgun KYC</title>
-      <link>https://monerica.com/site/swapcore</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
-      <guid isPermaLink="false">swapcore-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Swp.gg — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/swp-gg</link>
-      <description>Category: Merchant Services › Integrations | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">swp-gg-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Textverified — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/textverified</link>
-      <description>Category: Phone &amp; SMS › SMS Verification &amp; Virtual Numbers | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">textverified-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Top Up Balance — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/top-up-balance</link>
-      <description>Category: Cards › Gift Cards | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">top-up-balance-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Voko — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/voko</link>
-      <description>Category: Phone &amp; SMS › VoIP, Calling &amp; Messaging | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">voko-NEW_LISTING-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] XMR.Company — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/xmr-company</link>
-      <description>Category: Businesses › Digital Goods/ Services | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">xmr-company-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[REMOVED_LISTING] Amrita Peptides — Removed from directory (was Admitted)</title>
-      <link>https://monerica.com/site/amrita-peptides</link>
-      <description>Category: Businesses › Medical/ Natural Treatments | Removed from directory (was Admitted)</description>
-      <guid isPermaLink="false">amrita-peptides-REMOVED_LISTING-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>
