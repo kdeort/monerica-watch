@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Wed, 30 Dec 2026 13:34:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:13:07 +0000</lastBuildDate>
+    <item>
+      <title>[KYC_CHANGE] Alchimex — KYC policy changed: Guaranteed No KYC → Shotgun KYC</title>
+      <link>https://monerica.com/site/alchimex</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
+      <guid isPermaLink="false">alchimex-KYC_CHANGE-2026-12-30T23:13:07Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] UncensoredTokens — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/uncensoredtokens</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">uncensoredtokens-NEW_LISTING-2026-12-30T23:13:07Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] 666.exchange — Status changed: Verified → Scam</title>
       <link>https://monerica.com/site/666-exchange</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/rowwarden</link>
       <description>Category: Businesses › IT Services | Status changed: Scam → Questionable</description>
       <guid isPermaLink="false">rowwarden-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] ShadowEX — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/shadowex</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">shadowex-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] sshwap — KYC policy changed: Guaranteed No KYC → Varies By Provider</title>
-      <link>https://monerica.com/site/sshwap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Varies By Provider</description>
-      <guid isPermaLink="false">sshwap-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>

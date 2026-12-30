@@ -827,7 +827,7 @@
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
     "status": "Verified",
-    "kycPolicy": "Guaranteed No KYC",
+    "kycPolicy": "Shotgun KYC",
     "liquidity": "Third Party",
     "rates": "Float",
     "javascript": "Optional",
@@ -839,13 +839,13 @@
       "Letter of Guarantee"
     ],
     "founded": "2026-10-24",
-    "description": "Swap Bitcoin, Monero, Ethereum, Zcash, Solana, USDT and USDC with no account and no email. The rate is fixed when you start; a batch number is all you keep.",
+    "description": "Instant swaps between Bitcoin, Monero, Ethereum, Zcash, Solana, USDT and USDC with fees and an estimate shown before you send, plus an API for developers.",
     "rating": {
       "average": 5,
       "reviews": 1
     },
     "added": "2026-10-31",
-    "updated": "2026-12-27"
+    "updated": "2026-12-30"
   },
   "alexhost": {
     "name": "Alexhost",
@@ -2216,7 +2216,7 @@
     "founded": "2022-10-10",
     "description": "AI app giving access to Claude, GPT, Gemini and Grok in one place, with Pro, Analyst and Research plans, a developer API and enterprise options.",
     "added": "2026-12-23",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "beauty-abounded": {
     "name": "Beauty Abounded",
@@ -3486,7 +3486,7 @@
     "founded": "2026-12-15",
     "description": "Non-custodial instant crypto swap across 156 pairs on Bitcoin, Lightning, Ethereum, Solana, Tron and Litecoin, with fixed and floating rates and wallet-to-wallet settlement.",
     "added": "2026-12-16",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "bonsai-web-design": {
     "name": "Bonsai Web Design",
@@ -9553,7 +9553,7 @@
     "founded": "2026-08-25",
     "description": "Instant crypto exchange covering 2000+ coins and trading pairs, with wallet-to-wallet swaps, live rate estimates, fixed and floating rates, and an API for partners.",
     "added": "2026-12-09",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "ghostbox": {
     "name": "ghostBox",
@@ -11055,7 +11055,7 @@
     "founded": "2014-09-06",
     "description": "Linux and Windows VPS hosting on AMD Ryzen servers with NVMe storage and 10Gbps ports across 35+ locations in Asia, Europe and the USA, plus shared hosting.",
     "added": "2026-12-23",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "hostcay": {
     "name": "HostCay",
@@ -12725,6 +12725,7 @@
         "SY"
       ],
       "vpn": "Allowed",
+      "tor": "Allowed",
       "other": "Crypto only; no fiat deposits or payouts."
     },
     "tags": [
@@ -12733,9 +12734,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-13",
-    "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes, with fixed, floating or exact-receive swaps and a 1% fee included in the quote.",
+    "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes, 600+ coins and Lightning corridors, with fixed, floating or exact-receive swaps and Tor access.",
     "added": "2026-12-20",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "kpowbit-exchange": {
     "name": "KpowBIT Exchange",
@@ -14583,7 +14584,7 @@
     "founded": "2026-11-28",
     "description": "Swap aggregator comparing live quotes from several routes with no fee added, plus a private mode that routes swaps through two separate exchanges.",
     "added": "2026-12-16",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "meshcore-open": {
     "name": "MeshCore Open",
@@ -18215,7 +18216,7 @@
     "description": "Anonymous no-KYC exchange with fast, low-cost swaps and its own liquidity. Telegram and SimpleX support 24/7. Free AML check.",
     "rating": {
       "average": 1,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2025-10-08",
     "updated": "2026-12-27"
@@ -20174,7 +20175,7 @@
     "founded": "2021-05-20",
     "description": "Open-source password manager with end-to-end encrypted vaults for logins, passkeys and SSH keys, apps for desktop, mobile and browsers, and a self-hosting option.",
     "added": "2026-12-16",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "paxwolfswap": {
     "name": "Paxwolfswap",
@@ -27922,6 +27923,34 @@
     "added": "2026-10-27",
     "updated": "2026-12-27"
   },
+  "uncensoredtokens": {
+    "name": "UncensoredTokens",
+    "slug": "uncensoredtokens",
+    "profileUrl": "https://monerica.com/site/uncensoredtokens",
+    "website": "https://uncensoredtokens.com",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "Required",
+    "restrictions": {
+      "vpn": "Allowed",
+      "tor": "Allowed"
+    },
+    "tags": [
+      "Account Not Required",
+      "Affiliate Program",
+      "API Available",
+      "DMCA Ignored",
+      "Email Not Required"
+    ],
+    "country": "US",
+    "founded": "2026-12-08",
+    "description": "Privacy-first, text-only AI chat and OpenAI-compatible API gateway with zero-data-retention routing, TEE endpoints, and encrypted local history.",
+    "added": "2026-12-30",
+    "updated": "2026-12-30"
+  },
   "ungovernable-misfits": {
     "name": "Ungovernable Misfits",
     "slug": "ungovernable-misfits",
@@ -30520,7 +30549,7 @@
     "founded": "2026-12-20",
     "description": "Swap XMR through Hyperliquid's decentralized order book and a XMR bridge aggregator. No account, no KYC, no IP logs. Available via Tor, without JavaScript.",
     "added": "2026-12-23",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "xmrlottery": {
     "name": "XMRLottery",
