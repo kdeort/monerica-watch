@@ -2275,6 +2275,12 @@
     "slug": "beluga",
     "profileUrl": "https://monerica.com/site/beluga",
     "website": "https://beluga.to",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://belugawq76mbkot7hxnmgzu3ujjljzyff4zmwxl4mc7vsmldatvnwbad.onion"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
@@ -2284,8 +2290,10 @@
     "rates": "Float",
     "tags": [
       "Account Not Required",
+      "Affiliate Program",
       "API Available",
-      "Email Not Required"
+      "Email Not Required",
+      "Letter of Guarantee"
     ],
     "founded": "2026-11-05",
     "description": "No-account swaps between Monero, Bitcoin, Ethereum, TRX, USDC, USDT, DAI & Solana, plus a 1:1 XMR to XMR2 bridge on Hyperliquid with a standing USDC bid & live reserve proofs.",
@@ -2294,7 +2302,7 @@
       "reviews": 1
     },
     "added": "2026-11-15",
-    "updated": "2026-12-29"
+    "updated": "2026-12-31"
   },
   "berggold": {
     "name": "Berggold",
@@ -5130,14 +5138,18 @@
     "name": "CloakVPS",
     "slug": "cloakvps",
     "profileUrl": "https://monerica.com/site/cloakvps",
-    "website": "https://cloakvps.com/?utm_source=monerica&utm_medium=referral&utm_campaign=network-launch-20261210&utm_content=directory-profile",
     "category": "Web Hosting",
     "subcategory": "VPS Hosting",
     "categoryUrl": "https://monerica.com/web-hosting/vps",
-    "status": "Admitted",
+    "status": "Scam",
+    "warning": "Listed as a scam: do not use.",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-12-08",
     "description": "No-KYC VPS hosting with signup by random order ID, plans for Tor relays, Monero nodes, WireGuard VPN, seedboxes and trading bots, and Iceland servers.",
+    "rating": {
+      "average": 1,
+      "reviews": 1
+    },
     "added": "2026-12-10",
     "updated": "2026-12-31"
   },
@@ -9321,7 +9333,7 @@
     "founded": "2025-08-27",
     "description": "Arcade machines, pinball, pool tables, air hockey, shuffleboards, golf simulators and sports game equipment, with free shipping on many products and international delivery.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "gamegram-com": {
     "name": "Gamegram.com",
@@ -10727,7 +10739,7 @@
     "founded": "2018-12-18",
     "description": "KVM and LXC virtual servers, managed Docker and SFTP web hosting on AMD Zen4 hardware with NVMe storage, DDoS protection and per-unit monthly pricing, run by one person.",
     "added": "2026-12-24",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "herbal-realm": {
     "name": "Herbal Realm",
@@ -11004,7 +11016,7 @@
     "description": "Gift cards from 465+ brands including Amazon, Steam, Apple, Netflix and Uber Eats in 39 countries, with delivery on a private order page and optional email.",
     "rating": {
       "average": 5,
-      "reviews": 1
+      "reviews": 2
     },
     "added": "2026-12-10",
     "updated": "2026-12-24"
@@ -14869,7 +14881,7 @@
       "reviews": 4
     },
     "added": "2026-05-23",
-    "updated": "2026-12-27"
+    "updated": "2026-12-31"
   },
   "mitra": {
     "name": "Mitra",
@@ -17261,7 +17273,7 @@
     "founded": "2026-08-28",
     "description": "Independent privacy-first forum and live feed on Monero and financial privacy, with group chat, a Tor mirror, optional PGP and no ads, trackers or IP logs.",
     "added": "2026-12-17",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "monerotopia": {
     "name": "MoneroTopia",
@@ -22507,7 +22519,7 @@
     "founded": "2026-09-18",
     "description": "Account-free crypto exchange for USDT, USDC, BTC, ETH, XMR, ZEC, SOL and TRX, with fee-inclusive quoted rates, a 30-minute locked rate and cash payout in Moscow.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "regxa": {
     "name": "Regxa",
@@ -30655,7 +30667,7 @@
     "founded": "2026-12-23",
     "description": "Compares live XMR swap quotes from several providers for BTC, LTC, ETH and USDT, and places the order on the same page, with no wallet connection needed.",
     "added": "2026-12-24",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "xmrprice-live": {
     "name": "XMRPrice.live",

@@ -1,13 +1,33 @@
 {
-  "generated": "2026-12-31T04:31:43Z",
+  "generated": "2026-12-31T13:22:08Z",
   "total": 1555,
   "verified": 290,
-  "admitted": 1095,
+  "admitted": 1094,
   "questionable": 116,
-  "scam": 54,
+  "scam": 55,
   "no_kyc": 431,
-  "tor_enabled": 172,
+  "tor_enabled": 173,
   "active_warnings": [
+    {
+      "name": "Beluga",
+      "slug": "beluga",
+      "profileUrl": "https://monerica.com/site/beluga",
+      "category": "Exchanges \u203a Instant Swaps (No Account)",
+      "status": "Questionable",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Marked as Questionable",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "CloakVPS",
+      "slug": "cloakvps",
+      "profileUrl": "https://monerica.com/site/cloakvps",
+      "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-31"
+    },
     {
       "name": "666.exchange",
       "slug": "666-exchange",
@@ -55,16 +75,6 @@
       "category": "Businesses \u203a Electronics/ Computer Hardware",
       "status": "Questionable",
       "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-29"
-    },
-    {
-      "name": "Beluga",
-      "slug": "beluga",
-      "profileUrl": "https://monerica.com/site/beluga",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
       "warning": "Marked as Questionable",
       "updated": "2026-12-29"
     },
@@ -496,16 +506,6 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "CharityHost.org",
-      "slug": "charityhost-org",
-      "profileUrl": "https://monerica.com/site/charityhost-org",
-      "category": "Web Hosting \u203a VPS Hosting",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-27"
     }
   ]

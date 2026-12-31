@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-31T13:49:02Z",
+    "type": "STATUS_CHANGE",
+    "severity": "high",
+    "name": "CloakVPS",
+    "slug": "cloakvps",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/cloakvps",
+    "detail": "Status changed: Admitted \u2192 Scam"
+  },
+  {
+    "timestamp": "2026-12-31T13:49:02Z",
+    "type": "WARNING_ADDED",
+    "severity": "high",
+    "name": "CloakVPS",
+    "slug": "cloakvps",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/cloakvps",
+    "detail": "Warning added: Listed as a scam: do not use."
+  },
+  {
     "timestamp": "2026-12-31T04:48:23Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1977,26 +1997,6 @@
     "slug": "ironbalkans",
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/ironbalkans",
-    "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "KernelVPS",
-    "slug": "kernelvps",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/kernelvps",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "Legionbox",
-    "slug": "legionbox",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/legionbox",
     "detail": "Status changed: Admitted \u2192 Questionable"
   }
 ]

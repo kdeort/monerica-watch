@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 31 Dec 2026 04:48:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:49:02 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] CloakVPS — Status changed: Admitted → Scam</title>
+      <link>https://monerica.com/site/cloakvps</link>
+      <description>Category: Web Hosting › VPS Hosting | Status changed: Admitted → Scam</description>
+      <guid isPermaLink="false">cloakvps-STATUS_CHANGE-2026-12-31T13:49:02Z</guid>
+    </item>
+    <item>
+      <title>[WARNING_ADDED] CloakVPS — Warning added: Listed as a scam: do not use.</title>
+      <link>https://monerica.com/site/cloakvps</link>
+      <description>Category: Web Hosting › VPS Hosting | Warning added: Listed as a scam: do not use.</description>
+      <guid isPermaLink="false">cloakvps-WARNING_ADDED-2026-12-31T13:49:02Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] CoreSwaps — Status changed: Admitted → Verified</title>
       <link>https://monerica.com/site/coreswaps</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/onlyswaps</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
       <guid isPermaLink="false">onlyswaps-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] OrbitSwap — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/orbitswap</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">orbitswap-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] plowsof LLC — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/plowsof-llc</link>
-      <description>Category: Non-Profits › Security | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">plowsof-llc-NEW_LISTING-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>
