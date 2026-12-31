@@ -3284,7 +3284,7 @@
     "founded": "2014-10-02",
     "description": "Zero-knowledge encrypted storage suite with files, passwords, notes and contacts in desktop apps for Linux and Windows, plus a CLI, a 14-day free trial and Tor and I2P access.",
     "added": "2026-12-24",
-    "updated": "2026-12-29"
+    "updated": "2026-12-31"
   },
   "blinkcodes": {
     "name": "BlinkCodes",
@@ -9461,7 +9461,7 @@
     "founded": "2025-02-03",
     "description": "Online marketplace for gift cards, prepaid cards, game keys, mobile top-ups and travel eSIMs covering 80+ countries, with instant on-screen code delivery and a large catalog.",
     "added": "2026-12-24",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "get-privacy-freedom": {
     "name": "Get Privacy Freedom",
@@ -11019,7 +11019,7 @@
       "reviews": 2
     },
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "honest-people": {
     "name": "Honest People",
@@ -16500,22 +16500,27 @@
     "categoryUrl": "https://monerica.com/businesses/gambling",
     "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
+    "javascript": "Required",
     "restrictions": {
+      "countriesNotServed": [
+        "CR"
+      ],
       "other": "18+"
     },
     "tags": [
       "Account Not Required",
+      "Affiliate Program",
       "Email Not Required"
     ],
     "country": "CR",
     "founded": "2023-06-03",
-    "description": "Plinko game. The game's played on the Monero blockchain. There aren't accounts. Just click on a colored row to select your multipliers and send your bet.",
+    "description": "Anonymous Monero casino with Plinko and coin flip games. The games are played with temporary sessions. Instant cashouts. There aren't any accounts.",
     "rating": {
       "average": 4,
       "reviews": 1
     },
     "added": "2022-06-22",
-    "updated": "2026-12-27"
+    "updated": "2026-12-31"
   },
   "monero-vs-bitcoin-fees": {
     "name": "Monero vs. Bitcoin Fees",
@@ -17635,6 +17640,16 @@
     "slug": "morphit",
     "profileUrl": "https://monerica.com/site/morphit",
     "website": "https://morphit.io/en",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://cshiq5xmmkpmvbai5jsueccqbag77tbnnzna5kwoezemziacbqwuh3id.onion/"
+      },
+      {
+        "label": "I2P",
+        "url": "http://eanad5snar27ky2tbqof3v7lw7tjge3hslv3z4ekfyzry5fvrjnq.b32.i2p/"
+      }
+    ],
     "category": "Exchanges",
     "subcategory": "Peer-to-Peer Exchanges",
     "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
@@ -17643,11 +17658,17 @@
     "liquidity": "Third Party",
     "javascript": "Required",
     "restrictions": {
+      "vpn": "Allowed",
       "tor": "Allowed"
     },
+    "tags": [
+      "API Available",
+      "Email Not Required"
+    ],
+    "founded": "2017-08-20",
     "description": "Open-source peer-to-peer board for buying and selling Monero, Bitcoin and more. Non-custodial with no escrow; trades are arranged in end-to-end encrypted chat.",
     "added": "2026-12-19",
-    "updated": "2026-12-26"
+    "updated": "2026-12-31"
   },
   "motiv-ngo": {
     "name": "Motiv NGO",
@@ -21168,6 +21189,26 @@
     "added": "2026-04-27",
     "updated": "2026-12-27"
   },
+  "prisma-dex": {
+    "name": "PRISMA DEX",
+    "slug": "prisma-dex",
+    "profileUrl": "https://monerica.com/site/prisma-dex",
+    "website": "https://prismadex.xyz/trade/xmr-usd",
+    "category": "Exchanges",
+    "subcategory": "Decentralized Exchanges",
+    "categoryUrl": "https://monerica.com/exchanges/decentralized-exchanges",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "tags": [
+      "Account Not Required",
+      "Email Not Required",
+      "Perpetuals"
+    ],
+    "founded": "2026-12-27",
+    "description": "Non-custodial perpetual futures DEX on Arbitrum One with 24/7 XMR-USD perpetuals up to 169x leverage, ZK hidden orders and P2P atomic swap escrow.",
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
   "priv": {
     "name": "Priv",
     "slug": "priv",
@@ -23291,7 +23332,7 @@
     "category": "Exchanges",
     "subcategory": "Instant Swaps (No Account)",
     "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Questionable",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "liquidity": "Own",
     "rates": "Fixed & Float",
@@ -23305,7 +23346,7 @@
     "founded": "2026-09-30",
     "description": "Instant crypto swap service using its own reserves, with fixed and floating rates, live exchange reserves, order tracking, an API and a Tor onion site.",
     "added": "2026-12-27",
-    "updated": "2026-12-28"
+    "updated": "2026-12-31"
   },
   "selfdossier": {
     "name": "SelfDossier",
@@ -26468,8 +26509,8 @@
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
-    "status": "Admitted",
-    "kycPolicy": "Guaranteed No KYC",
+    "status": "Verified",
+    "kycPolicy": "Varies By Provider",
     "liquidity": "Own & Third-Party",
     "rates": "Float",
     "javascript": "Optional",
@@ -26477,15 +26518,17 @@
       "Account Not Required",
       "Affiliate Program",
       "API Available",
-      "DMCA Ignored",
       "Email Not Required",
-      "Letter of Guarantee",
-      "Sells Tor Exit Hosting"
+      "Letter of Guarantee"
     ],
     "founded": "2026-04-11",
     "description": "Non-custodial swaps, Monero privacy routing, UnchainedSwap, integrated UnchainedWallet, RiftBeam DEX aggregation, Solana swaps, cross-chain,live,comparison, Paysafe to XMR",
+    "rating": {
+      "average": 5,
+      "reviews": 2
+    },
     "added": "2026-12-04",
-    "updated": "2026-12-27"
+    "updated": "2026-12-31"
   },
   "swaptrade": {
     "name": "SwapTrade",
@@ -27313,6 +27356,21 @@
     "added": "2026-10-27",
     "updated": "2026-12-27"
   },
+  "tint-wallet": {
+    "name": "Tint Wallet",
+    "slug": "tint-wallet",
+    "profileUrl": "https://monerica.com/site/tint-wallet",
+    "website": "https://tint.top/wallet/",
+    "category": "Wallets",
+    "subcategory": "Mobile Wallets",
+    "categoryUrl": "https://monerica.com/wallets/mobile-wallets",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "founded": "2026-11-12",
+    "description": "Self-custody mobile wallet for iPhone and Android with 23 networks including Monero, Bitcoin and Solana. Keys stay on the device and blocks are scanned locally.",
+    "added": "2026-12-31",
+    "updated": "2026-12-31"
+  },
   "tipxmr-live": {
     "name": "TipXMR.live",
     "slug": "tipxmr-live",
@@ -27575,7 +27633,7 @@
     "founded": "2026-08-05",
     "description": "Private XMR escrow and anonymous crypto swaps.",
     "added": "2026-12-17",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "tradewallet": {
     "name": "TradeWallet",
@@ -28006,7 +28064,7 @@
     "founded": "2026-12-02",
     "description": "Uncensored open-weight AI models via chat or an OpenAI-compatible API, with pay-per-token usage and no subscription.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "unredacted": {
     "name": "Unredacted",

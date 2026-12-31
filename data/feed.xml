@@ -4,7 +4,37 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 31 Dec 2026 13:49:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:04:30 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] PRISMA DEX — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/prisma-dex</link>
+      <description>Category: Exchanges › Decentralized Exchanges | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">prisma-dex-NEW_LISTING-2026-12-31T23:04:30Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] Sekuron — Status changed: Questionable → Verified</title>
+      <link>https://monerica.com/site/sekuron</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Status changed: Questionable → Verified</description>
+      <guid isPermaLink="false">sekuron-STATUS_CHANGE-2026-12-31T23:04:30Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] SwapTitan — Status changed: Admitted → Verified</title>
+      <link>https://monerica.com/site/swaptitan</link>
+      <description>Category: Exchanges › Aggregators | Status changed: Admitted → Verified</description>
+      <guid isPermaLink="false">swaptitan-STATUS_CHANGE-2026-12-31T23:04:30Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] SwapTitan — KYC policy changed: Guaranteed No KYC → Varies By Provider</title>
+      <link>https://monerica.com/site/swaptitan</link>
+      <description>Category: Exchanges › Aggregators | KYC policy changed: Guaranteed No KYC → Varies By Provider</description>
+      <guid isPermaLink="false">swaptitan-KYC_CHANGE-2026-12-31T23:04:30Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] Tint Wallet — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/tint-wallet</link>
+      <description>Category: Wallets › Mobile Wallets | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">tint-wallet-NEW_LISTING-2026-12-31T23:04:30Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] CloakVPS — Status changed: Admitted → Scam</title>
       <link>https://monerica.com/site/cloakvps</link>
@@ -214,36 +244,6 @@
       <link>https://monerica.com/site/hitbtc</link>
       <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Scam → Questionable</description>
       <guid isPermaLink="false">hitbtc-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] KOVX — KYC policy changed: Guaranteed No KYC → Rare KYC</title>
-      <link>https://monerica.com/site/kovx</link>
-      <description>Category: Exchanges › Aggregators | KYC policy changed: Guaranteed No KYC → Rare KYC</description>
-      <guid isPermaLink="false">kovx-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Kyun — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/kyun</link>
-      <description>Category: Web Hosting › Tor &amp; Onion Hosting | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">kyun-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] MChanger — KYC policy changed: Guaranteed No KYC → Shotgun KYC</title>
-      <link>https://monerica.com/site/mchanger</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
-      <guid isPermaLink="false">mchanger-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] MoneroSouk — Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</title>
-      <link>https://monerica.com/site/monerosouk</link>
-      <description>Category: Exchanges › Peer-to-Peer Exchanges | Added to directory (Status: Admitted, KYC: Guaranteed No KYC)</description>
-      <guid isPermaLink="false">monerosouk-NEW_LISTING-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] Onlyswaps — KYC policy changed: Guaranteed No KYC → Shotgun KYC</title>
-      <link>https://monerica.com/site/onlyswaps</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
-      <guid isPermaLink="false">onlyswaps-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>

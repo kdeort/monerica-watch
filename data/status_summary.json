@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-31T13:22:08Z",
-  "total": 1555,
-  "verified": 290,
-  "admitted": 1094,
-  "questionable": 116,
+  "generated": "2026-12-31T22:49:24Z",
+  "total": 1557,
+  "verified": 292,
+  "admitted": 1095,
+  "questionable": 115,
   "scam": 55,
-  "no_kyc": 431,
-  "tor_enabled": 173,
+  "no_kyc": 430,
+  "tor_enabled": 174,
   "active_warnings": [
     {
       "name": "Beluga",
@@ -23,6 +23,16 @@
       "slug": "cloakvps",
       "profileUrl": "https://monerica.com/site/cloakvps",
       "category": "Web Hosting \u203a VPS Hosting",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-31"
+    },
+    {
+      "name": "HodlCards",
+      "slug": "hodlcards",
+      "profileUrl": "https://monerica.com/site/hodlcards",
+      "category": "Cards \u203a Gift Cards",
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
@@ -296,16 +306,6 @@
       "status": "Scam",
       "kycPolicy": "Not Stated",
       "warning": "Listed as a scam: do not use.",
-      "updated": "2026-12-28"
-    },
-    {
-      "name": "Sekuron",
-      "slug": "sekuron",
-      "profileUrl": "https://monerica.com/site/sekuron",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Questionable",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Marked as Questionable",
       "updated": "2026-12-28"
     },
     {

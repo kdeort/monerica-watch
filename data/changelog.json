@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-31T23:04:30Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "PRISMA DEX",
+    "slug": "prisma-dex",
+    "category": "Exchanges \u203a Decentralized Exchanges",
+    "profileUrl": "https://monerica.com/site/prisma-dex",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2026-12-31T23:04:30Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "Sekuron",
+    "slug": "sekuron",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/sekuron",
+    "detail": "Status changed: Questionable \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-31T23:04:30Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "SwapTitan",
+    "slug": "swaptitan",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/swaptitan",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-31T23:04:30Z",
+    "type": "KYC_CHANGE",
+    "severity": "high",
+    "name": "SwapTitan",
+    "slug": "swaptitan",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/swaptitan",
+    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Varies By Provider"
+  },
+  {
+    "timestamp": "2026-12-31T23:04:30Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Tint Wallet",
+    "slug": "tint-wallet",
+    "category": "Wallets \u203a Mobile Wallets",
+    "profileUrl": "https://monerica.com/site/tint-wallet",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2026-12-31T13:49:02Z",
     "type": "STATUS_CHANGE",
     "severity": "high",
@@ -1948,55 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/byfiswap",
     "detail": "Status changed: Questionable \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "ByFiswap",
-    "slug": "byfiswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/byfiswap",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "Currency Australia - CCA",
-    "slug": "currency-australia-cca",
-    "category": "Businesses \u203a Precious Metals",
-    "profileUrl": "https://monerica.com/site/currency-australia-cca",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "GPU Rent Hub",
-    "slug": "gpu-rent-hub",
-    "category": "Web Hosting \u203a GPU Servers",
-    "profileUrl": "https://monerica.com/site/gpu-rent-hub",
-    "detail": "Status changed: Admitted \u2192 Scam"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "WARNING_ADDED",
-    "severity": "high",
-    "name": "GPU Rent Hub",
-    "slug": "gpu-rent-hub",
-    "category": "Web Hosting \u203a GPU Servers",
-    "profileUrl": "https://monerica.com/site/gpu-rent-hub",
-    "detail": "Warning added: Listed as a scam: do not use."
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "IronBalkans",
-    "slug": "ironbalkans",
-    "category": "Web Hosting \u203a VPS Hosting",
-    "profileUrl": "https://monerica.com/site/ironbalkans",
-    "detail": "Status changed: Admitted \u2192 Questionable"
   }
 ]
