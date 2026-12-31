@@ -1275,7 +1275,7 @@
     "founded": "2026-12-23",
     "description": "Uncensored AI chat on Tor and clearnet with a no-JavaScript mode, no email or KYC, zero server logs, free starter credit and pay-as-you-go model pricing.",
     "added": "2026-12-24",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "anonkyc": {
     "name": "AnonKyc",
@@ -2515,7 +2515,7 @@
     "founded": "2026-09-27",
     "description": "Private, open-source desktop wallet for Monero, Bitcoin and other coins, forked from Feather Wallet. Built-in Tor, no-KYC swaps and atomic swaps, with no account.",
     "added": "2026-10-10",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "bisq": {
     "name": "Bisq",
@@ -2799,7 +2799,7 @@
     "founded": "2026-07-05",
     "description": "Book flights and hotels worldwide and pay in Monero, Bitcoin, USDT or USDC from your own wallet. USD prices with taxes included. No account needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "bitfinex": {
     "name": "BitFinex",
@@ -5139,7 +5139,7 @@
     "founded": "2026-12-08",
     "description": "No-KYC VPS hosting with signup by random order ID, plans for Tor relays, Monero nodes, WireGuard VPN, seedboxes and trading bots, and Iceland servers.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "cloud-climax": {
     "name": "Cloud Climax",
@@ -5929,13 +5929,13 @@
     "category": "Exchanges",
     "subcategory": "Atomic Swaps",
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
-    "status": "Admitted",
+    "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
     "javascript": "Required",
     "founded": "2026-11-12",
     "description": "Browser-based atomic swaps between Bitcoin, Monero (XMR) and Litecoin on BasicSwap. Non-custodial, no account or ID; swap keys stay on your device.",
     "added": "2026-12-11",
-    "updated": "2026-12-25"
+    "updated": "2026-12-31"
   },
   "counseling-practice-r-l-fellner": {
     "name": "Counseling Practice R.L.Fellner",
@@ -7359,7 +7359,7 @@
     "founded": "2026-12-08",
     "description": "Storage dedicated servers with 24 TB to 160 TB of hard drives in Amsterdam, Bucharest and Chisinau. Monthly plans, online order management and multilingual documentation.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "disroot": {
     "name": "Disroot",
@@ -12713,7 +12713,7 @@
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
     "status": "Admitted",
-    "kycPolicy": "Rare KYC",
+    "kycPolicy": "Varies By Provider",
     "liquidity": "Third Party",
     "rates": "Fixed & Float",
     "javascript": "Optional",
@@ -12734,9 +12734,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-13",
-    "description": "Non-custodial swap aggregator comparing live rates across 9 liquidity routes, 600+ coins and Lightning corridors, with fixed, floating or exact-receive swaps and Tor access.",
+    "description": "Non-custodial swap aggregator comparing live rates across 11 liquidity routes, 600+ coins and Lightning corridors, with fixed, floating or exact-receive swaps and Tor access.",
     "added": "2026-12-20",
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   "kpowbit-exchange": {
     "name": "KpowBIT Exchange",
@@ -18002,7 +18002,7 @@
     "founded": "2026-12-19",
     "description": "A Monero-native casino. Seven provably fair games with up to 99.60% RTP. Monero in, Monero out.",
     "added": "2026-12-24",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "natural-ether": {
     "name": "Natural Ether",
@@ -21552,7 +21552,7 @@
     "founded": "2024-11-18",
     "description": "Residential proxies in 200+ countries at a flat $1 per GB. Country, city and ASN targeting, rotating or sticky sessions, HTTP and SOCKS5. Sign up with email or Telegram.",
     "added": "2026-12-17",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "proxmint": {
     "name": "Proxmint",
@@ -22124,7 +22124,7 @@
     "founded": "2026-12-08",
     "description": "Offshore dedicated servers with unmetered 1 and 10 Gbit/s ports in Reykjavik, Zurich, Bucharest and Amsterdam, with root access, a public plan catalog and online ordering.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "racktrek": {
     "name": "RackTrek",
@@ -22137,9 +22137,9 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-12-28",
-    "description": "No-KYC KVM VPS hosting with root access in 27 cities, plans with 2 vCPU, 4 GB ECC RAM, 60 GB NVMe and a dedicated IPv4, ordered without an account or email.",
+    "description": "No-KYC KVM VPS hosting in 27 cities with 2 vCPU, 4 GB ECC RAM, 60 GB NVMe and a dedicated IPv4, deployed instantly from a private order link.",
     "added": "2026-12-28",
-    "updated": "2026-12-28"
+    "updated": "2026-12-31"
   },
   "rackvela": {
     "name": "RackVela",
@@ -23099,7 +23099,7 @@
     "founded": "2026-12-08",
     "description": "Linux VPS hosting in the US and Europe with six city locations, five plans, one price across cities and a 12-month term. Instant provisioning, no ID document needed.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "sauce-nao": {
     "name": "Sauce Nao",
@@ -25067,7 +25067,7 @@
     "founded": "2026-07-01",
     "description": "Open-source, self-custody light wallet for Monero, Bitcoin, Ethereum and DAI on mobile and desktop. One seed for every asset, with Tor built in.",
     "added": "2026-12-16",
-    "updated": "2026-12-23"
+    "updated": "2026-12-30"
   },
   "spinatoshi": {
     "name": "Spinatoshi",
@@ -25353,9 +25353,9 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-10-28",
-    "description": "Domain registrar for .com, .net, .org, .ai, .xyz, .dev and 440 endings, with guest checkout, free WHOIS privacy, instant DNS and an API for developers and AI agents.",
+    "description": "Domain registrar for .com, .net, .org, .ai, .xyz, .dev and 502 endings, with guest checkout, free WHOIS privacy, instant DNS and an API for developers and AI agents.",
     "added": "2026-12-19",
-    "updated": "2026-12-26"
+    "updated": "2026-12-31"
   },
   "stack-wallet": {
     "name": "Stack Wallet",
@@ -27278,7 +27278,7 @@
     "founded": "2026-12-09",
     "description": "Virtual private server hosting with online plan ordering, customer account and invoice management, and service information in 24 languages.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "tiekoetter": {
     "name": "Tiekoetter",
@@ -27345,7 +27345,7 @@
     "founded": "2026-12-08",
     "description": "No-KYC domain registrar and extension guide comparing 225 extensions with first-year and renewal prices side by side, WHOIS privacy info and 25 languages.",
     "added": "2026-12-10",
-    "updated": "2026-12-24"
+    "updated": "2026-12-31"
   },
   "tlfhost": {
     "name": "TLFHost",
@@ -27389,7 +27389,7 @@
     "description": "Non-custodial swap aggregator that compares several providers and shows each one\u2019s real quote. No account, no KYC for standard swaps.",
     "rating": {
       "average": 4.7,
-      "reviews": 19
+      "reviews": 20
     },
     "added": "2026-06-11",
     "updated": "2026-12-27"
@@ -28886,9 +28886,9 @@
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
     "founded": "2026-12-25",
-    "description": "Dedicated GPU servers from RTX 4090 to H200 for LLM inference, ComfyUI and fine-tuning, with root SSH, prepaid hourly rental from 3 hours to 30 days and no auto-renewal.",
+    "description": "No-KYC dedicated GPU rental from RTX 4090 to H200, prepaid from 3 hours to 30 days with a private link, root SSH access and no auto-renewal.",
     "added": "2026-12-25",
-    "updated": "2026-12-25"
+    "updated": "2026-12-31"
   },
   "vuto": {
     "name": "Vuto",

@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-31T04:48:23Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "CoreSwaps",
+    "slug": "coreswaps",
+    "category": "Exchanges \u203a Atomic Swaps",
+    "profileUrl": "https://monerica.com/site/coreswaps",
+    "detail": "Status changed: Admitted \u2192 Verified"
+  },
+  {
+    "timestamp": "2026-12-31T04:48:23Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "KOVX",
+    "slug": "kovx",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/kovx",
+    "detail": "KYC policy changed: Rare KYC \u2192 Varies By Provider"
+  },
+  {
     "timestamp": "2026-12-30T23:13:07Z",
     "type": "KYC_CHANGE",
     "severity": "high",
@@ -1978,25 +1998,5 @@
     "category": "Web Hosting \u203a VPS Hosting",
     "profileUrl": "https://monerica.com/site/legionbox",
     "detail": "Status changed: Admitted \u2192 Questionable"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "LitePay",
-    "slug": "litepay",
-    "category": "Merchant Services \u203a Integrations",
-    "profileUrl": "https://monerica.com/site/litepay",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "MACH Engineering Monero Pool",
-    "slug": "mach-engineering-monero-pool",
-    "category": "Mining \u203a Pools",
-    "profileUrl": "https://monerica.com/site/mach-engineering-monero-pool",
-    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
   }
 ]

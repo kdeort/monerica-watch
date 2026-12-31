@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T22:41:37Z",
+  "generated": "2026-12-31T04:31:43Z",
   "total": 1555,
-  "verified": 289,
-  "admitted": 1096,
+  "verified": 290,
+  "admitted": 1095,
   "questionable": 116,
   "scam": 54,
   "no_kyc": 431,
@@ -16,6 +16,16 @@
       "status": "Scam",
       "kycPolicy": "Guaranteed No KYC",
       "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-30"
+    },
+    {
+      "name": "Bitfares",
+      "slug": "bitfares",
+      "profileUrl": "https://monerica.com/site/bitfares",
+      "category": "Businesses \u203a Travel & Accommodation",
+      "status": "Questionable",
+      "kycPolicy": "Not Stated",
+      "warning": "Marked as Questionable",
       "updated": "2026-12-30"
     },
     {
@@ -63,16 +73,6 @@
       "slug": "bigone",
       "profileUrl": "https://monerica.com/site/bigone",
       "category": "Exchanges \u203a Centralized Exchanges (Account Required)",
-      "status": "Questionable",
-      "kycPolicy": "Not Stated",
-      "warning": "Marked as Questionable",
-      "updated": "2026-12-29"
-    },
-    {
-      "name": "Bitfares",
-      "slug": "bitfares",
-      "profileUrl": "https://monerica.com/site/bitfares",
-      "category": "Businesses \u203a Travel & Accommodation",
       "status": "Questionable",
       "kycPolicy": "Not Stated",
       "warning": "Marked as Questionable",
