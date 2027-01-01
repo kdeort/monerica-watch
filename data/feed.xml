@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Thu, 31 Dec 2026 23:04:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:04:14 +0000</lastBuildDate>
+    <item>
+      <title>[STATUS_CHANGE] CypherGoat — Status changed: Verified → Admitted</title>
+      <link>https://monerica.com/site/cyphergoat</link>
+      <description>Category: Exchanges › Aggregators | Status changed: Verified → Admitted</description>
+      <guid isPermaLink="false">cyphergoat-STATUS_CHANGE-2027-01-01T05:04:14Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] NeoVPN — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/neovpn</link>
+      <description>Category: VPNs &amp; Proxies › Jurisdiction Not Disclosed | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">neovpn-NEW_LISTING-2027-01-01T05:04:14Z</guid>
+    </item>
+    <item>
+      <title>[STATUS_CHANGE] PayPerQ — Status changed: Verified → Admitted</title>
+      <link>https://monerica.com/site/payperq</link>
+      <description>Category: Businesses › AI Services | Status changed: Verified → Admitted</description>
+      <guid isPermaLink="false">payperq-STATUS_CHANGE-2027-01-01T05:04:14Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] PRISMA DEX — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/prisma-dex</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/goexme</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
       <guid isPermaLink="false">goexme-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] GPU Rent Hub — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/gpu-rent-hub</link>
-      <description>Category: Web Hosting › GPU Servers | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">gpu-rent-hub-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Haveno Android App — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/haveno-android-app</link>
-      <description>Category: Exchanges › Peer-to-Peer Exchanges | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">haveno-android-app-NEW_LISTING-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] HitBTC — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/hitbtc</link>
-      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">hitbtc-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>

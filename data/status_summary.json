@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-31T22:49:24Z",
-  "total": 1557,
-  "verified": 292,
-  "admitted": 1095,
+  "generated": "2027-01-01T04:27:08Z",
+  "total": 1558,
+  "verified": 290,
+  "admitted": 1098,
   "questionable": 115,
   "scam": 55,
   "no_kyc": 430,
-  "tor_enabled": 174,
+  "tor_enabled": 175,
   "active_warnings": [
+    {
+      "name": "AnonGiftCards",
+      "slug": "anongiftcards",
+      "profileUrl": "https://monerica.com/site/anongiftcards",
+      "category": "Cards \u203a Gift Cards",
+      "status": "Scam",
+      "kycPolicy": "Guaranteed No KYC",
+      "warning": "Listed as a scam: do not use.",
+      "updated": "2026-12-31"
+    },
     {
       "name": "Beluga",
       "slug": "beluga",
@@ -496,16 +506,6 @@
       "status": "Questionable",
       "kycPolicy": "Shotgun KYC",
       "warning": "Marked as Questionable",
-      "updated": "2026-12-27"
-    },
-    {
-      "name": "Changer-man",
-      "slug": "changer-man",
-      "profileUrl": "https://monerica.com/site/changer-man",
-      "category": "Exchanges \u203a Instant Swaps (No Account)",
-      "status": "Scam",
-      "kycPolicy": "Guaranteed No KYC",
-      "warning": "Listed as a scam: do not use.",
       "updated": "2026-12-27"
     }
   ]

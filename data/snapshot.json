@@ -622,7 +622,7 @@
     "founded": "2026-12-21",
     "description": "No-KYC VPS hosting in the Netherlands with KVM, NVMe storage and full root access. Email-only signup, Monero payments and a JavaScript-free Tor onion site.",
     "added": "2026-12-25",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01"
   },
   "advin-servers": {
     "name": "Advin Servers",
@@ -1172,11 +1172,14 @@
     "subcategory": "Seeds & Spores",
     "categoryUrl": "https://monerica.com/businesses/seeds-and-spores",
     "status": "Verified",
+    "restrictions": {
+      "other": "18+ only. Lost parcels reshipped/refunded only with shipping insurance (USD 9.99). No refunds/exchanges on returned seeds. Won't sell where germination is illegal."
+    },
     "country": "NL",
     "founded": "2002-03-04",
     "description": "Amsterdam seed bank selling feminized, autoflower and regular cannabis seeds for indoor and outdoor growing, with free discreet worldwide shipping.",
     "added": "2022-11-08",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "ankap-store": {
     "name": "AnKap Store",
@@ -1246,7 +1249,7 @@
       "reviews": 1
     },
     "added": "2026-12-17",
-    "updated": "2026-12-25"
+    "updated": "2026-12-31"
   },
   "anongpt": {
     "name": "AnonGPT",
@@ -1934,11 +1937,12 @@
     "subcategory": "Atomic Swaps",
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Admitted",
+    "liquidity": "Peer-to-Peer",
     "javascript": "Required",
     "founded": "2025-04-03",
     "description": "Decentralized orderbook exchange for trustless atomic swaps between Monero (XMR) and Bitcoin Cash (BCH), using adaptor signatures with maker and taker roles.",
     "added": "2025-07-18",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "axon": {
     "name": "Axon",
@@ -2162,11 +2166,12 @@
     "subcategory": "Atomic Swaps",
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Verified",
+    "liquidity": "Peer-to-Peer",
     "javascript": "Optional",
     "founded": "2022-07-22",
     "description": "Open-source decentralized exchange (DEX) for peer-to-peer atomic swaps between Bitcoin, Monero (XMR), Litecoin and other coins. Non-custodial desktop app, no account.",
     "added": "2023-10-31",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "bauruine": {
     "name": "bauruine",
@@ -4881,7 +4886,7 @@
       "reviews": 1
     },
     "added": "2026-12-25",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01"
   },
   "charityhost-org": {
     "name": "CharityHost.org",
@@ -5943,11 +5948,12 @@
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Peer-to-Peer",
     "javascript": "Required",
     "founded": "2026-11-12",
     "description": "Browser-based atomic swaps between Bitcoin, Monero (XMR) and Litecoin on BasicSwap. Non-custodial, no account or ID; swap keys stay on your device.",
     "added": "2026-12-11",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   "counseling-practice-r-l-fellner": {
     "name": "Counseling Practice R.L.Fellner",
@@ -6509,7 +6515,7 @@
     "founded": "2024-10-09",
     "description": "Compare live USPS, UPS, FedEx, DHL and Canada Post rates and buy printable shipping labels online, with bulk label upload, package tracking and an API.",
     "added": "2026-12-18",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01"
   },
   "cryptostamps": {
     "name": "Cryptostamps",
@@ -6873,7 +6879,7 @@
     "category": "Exchanges",
     "subcategory": "Aggregators",
     "categoryUrl": "https://monerica.com/exchanges/aggregators",
-    "status": "Verified",
+    "status": "Admitted",
     "kycPolicy": "Varies By Provider",
     "liquidity": "Varies By Provider",
     "rates": "Fixed & Float",
@@ -6884,7 +6890,8 @@
         "IR",
         "KP",
         "SY"
-      ]
+      ],
+      "tor": "Allowed"
     },
     "tags": [
       "Account Not Required",
@@ -6900,7 +6907,7 @@
       "reviews": 5
     },
     "added": "2025-03-13",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "cyphergoat-pro": {
     "name": "CypherGoat Pro",
@@ -7891,10 +7898,11 @@
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Peer-to-Peer",
     "founded": "2025-07-02",
     "description": "Open-source desktop and browser Monero (XMR) wallet for Linux, macOS and Windows with peer-to-peer Bitcoin-to-Monero atomic swaps and built-in Tor. Formerly UnstoppableSwap.",
     "added": "2022-06-22",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "el-capo": {
     "name": "El Capo",
@@ -18204,6 +18212,37 @@
     "added": "2026-12-02",
     "updated": "2026-12-27"
   },
+  "neovpn": {
+    "name": "NeoVPN",
+    "slug": "neovpn",
+    "profileUrl": "https://monerica.com/site/neovpn",
+    "website": "https://neovpn.sh",
+    "otherLinks": [
+      {
+        "label": "Tor",
+        "url": "http://neovpnf7vxchze4fjjhxfsnoxg4ascwqi2oozbqosbs2geg2uxd5qtyd.onion"
+      },
+      {
+        "label": "I2P",
+        "url": "http://neovpne7uevwyyyh5tnlvc52jujnmhnfdw2tndgulwpp43yzavdq.b32.i2p"
+      }
+    ],
+    "category": "VPNs & Proxies",
+    "subcategory": "Jurisdiction Not Disclosed",
+    "categoryUrl": "https://monerica.com/vpns/jurisdiction-not-disclosed",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "javascript": "None",
+    "tags": [
+      "Account Not Required",
+      "DMCA Ignored",
+      "Email Not Required"
+    ],
+    "founded": "2026-12-28",
+    "description": "WireGuard VPN config generator with servers in the U.S., Germany and the Netherlands, supporting Android, iOS, Windows, Mac and Linux, with a permanent config per location.",
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
   "neromail": {
     "name": "NeroMail",
     "slug": "neromail",
@@ -19867,6 +19906,7 @@
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Admitted",
     "kycPolicy": "Not Stated",
+    "liquidity": "Peer-to-Peer",
     "rates": "Fixed & Float",
     "tags": [
       "Account Not Required",
@@ -19875,7 +19915,7 @@
     "founded": "2026-11-15",
     "description": "Open source, non-custodial P2P desktop app for Bitcoin-to-Monero atomic swaps over Tor, with a built-in seller (ASB). Runs on Linux, macOS and Windows.",
     "added": "2026-12-07",
-    "updated": "2026-12-28"
+    "updated": "2027-01-01"
   },
   "ovd-info": {
     "name": "OVD.info",
@@ -20299,8 +20339,11 @@
     "category": "Businesses",
     "subcategory": "AI Services",
     "categoryUrl": "https://monerica.com/businesses/ai-services",
-    "status": "Verified",
+    "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
+    "restrictions": {
+      "other": "Users must be at least 18 years old, or the age of majority in their country if higher."
+    },
     "tags": [
       "Account Not Required",
       "Affiliate Program",
@@ -20315,7 +20358,7 @@
       "reviews": 1
     },
     "added": "2024-10-10",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "peace-and-quite": {
     "name": "Peace and Quite",
@@ -20553,9 +20596,9 @@
       "Email Not Required"
     ],
     "founded": "2026-12-24",
-    "description": "Non-custodial instant swap from USDT across 4 chains into native XMR, ZEC and others. No account, no email.",
+    "description": "Non-custodial instant swap from USDT across 4 chains into native XMR, ZEC and other privacy coins, with one deposit and live tracking from detection to delivery.",
     "added": "2026-12-29",
-    "updated": "2026-12-29"
+    "updated": "2027-01-01"
   },
   "phpdefender": {
     "name": "PHPDEFENDER",
@@ -26262,11 +26305,12 @@
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Peer-to-Peer",
     "javascript": "Optional",
     "founded": "2005-03-27",
     "description": "Cross-chain atomic swap exchange and wallet for Windows, macOS and Linux to trade BTC, ETH, Monero (XMR), USDT, USDC and ERC-20 tokens peer to peer, no signup required.",
     "added": "2026-01-28",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "swapscenter": {
     "name": "SwapsCenter",
@@ -31381,6 +31425,7 @@
     "categoryUrl": "https://monerica.com/exchanges/atomic-swaps",
     "status": "Verified",
     "kycPolicy": "Guaranteed No KYC",
+    "liquidity": "Peer-to-Peer",
     "javascript": "Required",
     "tags": [
       "Account Not Required",
@@ -31389,7 +31434,7 @@
     "founded": "2026-07-28",
     "description": "Non-custodial BTC to XMR atomic swaps in your browser. No account, no KYC, your keys never leave.",
     "added": "2026-08-05",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01"
   },
   "zhuk": {
     "name": "Zhuk",

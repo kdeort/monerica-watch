@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2027-01-01T05:04:14Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "CypherGoat",
+    "slug": "cyphergoat",
+    "category": "Exchanges \u203a Aggregators",
+    "profileUrl": "https://monerica.com/site/cyphergoat",
+    "detail": "Status changed: Verified \u2192 Admitted"
+  },
+  {
+    "timestamp": "2027-01-01T05:04:14Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "NeoVPN",
+    "slug": "neovpn",
+    "category": "VPNs & Proxies \u203a Jurisdiction Not Disclosed",
+    "profileUrl": "https://monerica.com/site/neovpn",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2027-01-01T05:04:14Z",
+    "type": "STATUS_CHANGE",
+    "severity": "info",
+    "name": "PayPerQ",
+    "slug": "payperq",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/payperq",
+    "detail": "Status changed: Verified \u2192 Admitted"
+  },
+  {
     "timestamp": "2026-12-31T23:04:30Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1968,35 +1998,5 @@
     "category": "Communities \u203a Forums",
     "profileUrl": "https://monerica.com/site/monero-observer-lounge",
     "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "aaprivacy",
-    "slug": "aaprivacy",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/aaprivacy",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "aloprivacy",
-    "slug": "aloprivacy",
-    "category": "Web Hosting \u203a Offshore & Privacy Hosting",
-    "profileUrl": "https://monerica.com/site/aloprivacy",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-15T13:39:09Z",
-    "type": "STATUS_CHANGE",
-    "severity": "high",
-    "name": "ByFiswap",
-    "slug": "byfiswap",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/byfiswap",
-    "detail": "Status changed: Questionable \u2192 Scam"
   }
 ]
