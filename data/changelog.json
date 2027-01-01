@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2027-01-01T23:11:05Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "Sky World",
+    "slug": "sky-world",
+    "category": "Businesses \u203a AI Services",
+    "profileUrl": "https://monerica.com/site/sky-world",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
+    "timestamp": "2027-01-01T23:11:05Z",
+    "type": "NEW_LISTING",
+    "severity": "info",
+    "name": "uramail",
+    "slug": "uramail",
+    "category": "Businesses \u203a Email Providers/ Forwarders",
+    "profileUrl": "https://monerica.com/site/uramail",
+    "detail": "Added to directory (Status: Admitted, KYC: Not Stated)"
+  },
+  {
     "timestamp": "2027-01-01T14:24:29Z",
     "type": "KYC_CHANGE",
     "severity": "medium",
@@ -1978,25 +1998,5 @@
     "category": "Exchanges \u203a Instant Swaps (No Account)",
     "profileUrl": "https://monerica.com/site/swapking",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-16T08:19:35Z",
-    "type": "KYC_CHANGE",
-    "severity": "high",
-    "name": "VelshoCards",
-    "slug": "velshocards",
-    "category": "Cards \u203a Reloadable Cards",
-    "profileUrl": "https://monerica.com/site/velshocards",
-    "detail": "KYC policy changed: Guaranteed No KYC \u2192 Not Stated"
-  },
-  {
-    "timestamp": "2026-12-16T08:19:35Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Archon Systems",
-    "slug": "archon-systems",
-    "category": "Businesses \u203a IT Services",
-    "profileUrl": "https://monerica.com/site/archon-systems",
-    "detail": "Removed from directory (was Admitted)"
   }
 ]

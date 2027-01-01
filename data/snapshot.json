@@ -20088,7 +20088,7 @@
     "founded": "2026-09-11",
     "description": "Residential, ISP and mobile proxies with Tor access. Residential Unlimited shows uptime, speed and blacklist records before you rent an IP.",
     "added": "2026-12-18",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01"
   },
   "p2p-isp": {
     "name": "P2P ISP",
@@ -24633,6 +24633,20 @@
     "added": "2023-10-01",
     "updated": "2026-12-27"
   },
+  "sky-world": {
+    "name": "Sky World",
+    "slug": "sky-world",
+    "profileUrl": "https://monerica.com/site/sky-world",
+    "website": "https://sky-sky-sky.com/en",
+    "category": "Businesses",
+    "subcategory": "AI Services",
+    "categoryUrl": "https://monerica.com/businesses/ai-services",
+    "status": "Admitted",
+    "founded": "2026-08-10",
+    "description": "Store for ready ChatGPT accounts and GPT, Claude and other model API credit for Codex and Claude Code, with automatic delivery, usage guides and Telegram support.",
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
   "skylight-wallet": {
     "name": "Skylight Wallet",
     "slug": "skylight-wallet",
@@ -26006,7 +26020,7 @@
     "founded": "2025-11-18",
     "description": "Swap aggregator comparing live quotes from 10+ exchange partners side by side, with fixed and floating rates, direct payouts to your own wallet and live swap status tracking.",
     "added": "2026-12-18",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01"
   },
   "swapcore": {
     "name": "Swapcore",
@@ -28202,6 +28216,22 @@
     "added": "2026-08-31",
     "updated": "2026-12-27"
   },
+  "uramail": {
+    "name": "uramail",
+    "slug": "uramail",
+    "profileUrl": "https://monerica.com/site/uramail",
+    "website": "https://uramail.cc",
+    "category": "Businesses",
+    "subcategory": "Email Providers/ Forwarders",
+    "categoryUrl": "https://monerica.com/businesses/email-providers-forwarders",
+    "status": "Admitted",
+    "kycPolicy": "Not Stated",
+    "country": "NL",
+    "founded": "2026-12-27",
+    "description": "Privacy-first European email provider with 250 MB mailboxes, custom domain support, IMAP, SMTP and webmail. One-time fee, no server logs, and no data collection.",
+    "added": "2027-01-01",
+    "updated": "2027-01-01"
+  },
   "urban-esim": {
     "name": "Urban eSIM",
     "slug": "urban-esim",
@@ -28536,7 +28566,7 @@
     "founded": "2026-11-26",
     "description": "Uncensored and abliterated open-weight AI models via chat and an OpenAI/Anthropic-compatible API, with prepaid credit, Tor onion access and no stored prompts.",
     "added": "2026-12-11",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01"
   },
   "veilrack": {
     "name": "VeilRack",
@@ -31324,7 +31354,7 @@
     "founded": "2026-09-08",
     "description": "End-to-end encrypted messenger with no phone number or email needed to sign up. Creators run paid channels with monthly memberships, paid messages and tips.",
     "added": "2026-12-25",
-    "updated": "2026-12-26"
+    "updated": "2027-01-01"
   },
   "zero-to-monero-second-edition": {
     "name": "Zero to Monero: Second Edition",

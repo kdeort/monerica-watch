@@ -4,7 +4,19 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:24:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:11:05 +0000</lastBuildDate>
+    <item>
+      <title>[NEW_LISTING] Sky World — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/sky-world</link>
+      <description>Category: Businesses › AI Services | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">sky-world-NEW_LISTING-2027-01-01T23:11:05Z</guid>
+    </item>
+    <item>
+      <title>[NEW_LISTING] uramail — Added to directory (Status: Admitted, KYC: Not Stated)</title>
+      <link>https://monerica.com/site/uramail</link>
+      <description>Category: Businesses › Email Providers/ Forwarders | Added to directory (Status: Admitted, KYC: Not Stated)</description>
+      <guid isPermaLink="false">uramail-NEW_LISTING-2027-01-01T23:11:05Z</guid>
+    </item>
     <item>
       <title>[KYC_CHANGE] Advin Servers — KYC policy changed: Not Stated → Shotgun KYC</title>
       <link>https://monerica.com/site/advin-servers</link>
@@ -232,18 +244,6 @@
       <link>https://monerica.com/site/cryptozilla</link>
       <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
       <guid isPermaLink="false">cryptozilla-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[NEW_LISTING] Defy The Grid — Added to directory (Status: Admitted, KYC: Not Stated)</title>
-      <link>https://monerica.com/site/defy-the-grid</link>
-      <description>Category: Businesses › Precious Metals | Added to directory (Status: Admitted, KYC: Not Stated)</description>
-      <guid isPermaLink="false">defy-the-grid-NEW_LISTING-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Duino-Coin — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/duino-coin</link>
-      <description>Category: Businesses › Blockchain Services | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">duino-coin-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>
