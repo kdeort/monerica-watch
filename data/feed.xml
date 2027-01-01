@@ -4,7 +4,25 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 01 Jan 2027 05:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:24:29 +0000</lastBuildDate>
+    <item>
+      <title>[KYC_CHANGE] Advin Servers — KYC policy changed: Not Stated → Shotgun KYC</title>
+      <link>https://monerica.com/site/advin-servers</link>
+      <description>Category: Web Hosting › Shared &amp; Cloud Hosting | KYC policy changed: Not Stated → Shotgun KYC</description>
+      <guid isPermaLink="false">advin-servers-KYC_CHANGE-2027-01-01T14:24:29Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] Cryptomus — KYC policy changed: Not Stated → Mandatory KYC</title>
+      <link>https://monerica.com/site/cryptomus</link>
+      <description>Category: Merchant Services › Integrations | KYC policy changed: Not Stated → Mandatory KYC</description>
+      <guid isPermaLink="false">cryptomus-KYC_CHANGE-2027-01-01T14:24:29Z</guid>
+    </item>
+    <item>
+      <title>[KYC_CHANGE] MonoVM — KYC policy changed: Not Stated → Shotgun KYC</title>
+      <link>https://monerica.com/site/monovm</link>
+      <description>Category: Web Hosting › VPS Hosting | KYC policy changed: Not Stated → Shotgun KYC</description>
+      <guid isPermaLink="false">monovm-KYC_CHANGE-2027-01-01T14:24:29Z</guid>
+    </item>
     <item>
       <title>[STATUS_CHANGE] CypherGoat — Status changed: Verified → Admitted</title>
       <link>https://monerica.com/site/cyphergoat</link>
@@ -226,24 +244,6 @@
       <link>https://monerica.com/site/duino-coin</link>
       <description>Category: Businesses › Blockchain Services | Status changed: Scam → Questionable</description>
       <guid isPermaLink="false">duino-coin-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] FMFW.io — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/fmfw-io</link>
-      <description>Category: Exchanges › Centralized Exchanges (Account Required) | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">fmfw-io-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[STATUS_CHANGE] Gamegram.com — Status changed: Scam → Questionable</title>
-      <link>https://monerica.com/site/gamegram-com</link>
-      <description>Category: Businesses › Gambling | Status changed: Scam → Questionable</description>
-      <guid isPermaLink="false">gamegram-com-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] GoExme — KYC policy changed: Guaranteed No KYC → Shotgun KYC</title>
-      <link>https://monerica.com/site/goexme</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
-      <guid isPermaLink="false">goexme-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>

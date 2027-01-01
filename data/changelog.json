@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2027-01-01T14:24:29Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "Advin Servers",
+    "slug": "advin-servers",
+    "category": "Web Hosting \u203a Shared & Cloud Hosting",
+    "profileUrl": "https://monerica.com/site/advin-servers",
+    "detail": "KYC policy changed: Not Stated \u2192 Shotgun KYC"
+  },
+  {
+    "timestamp": "2027-01-01T14:24:29Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "Cryptomus",
+    "slug": "cryptomus",
+    "category": "Merchant Services \u203a Integrations",
+    "profileUrl": "https://monerica.com/site/cryptomus",
+    "detail": "KYC policy changed: Not Stated \u2192 Mandatory KYC"
+  },
+  {
+    "timestamp": "2027-01-01T14:24:29Z",
+    "type": "KYC_CHANGE",
+    "severity": "medium",
+    "name": "MonoVM",
+    "slug": "monovm",
+    "category": "Web Hosting \u203a VPS Hosting",
+    "profileUrl": "https://monerica.com/site/monovm",
+    "detail": "KYC policy changed: Not Stated \u2192 Shotgun KYC"
+  },
+  {
     "timestamp": "2027-01-01T05:04:14Z",
     "type": "STATUS_CHANGE",
     "severity": "info",
@@ -1967,36 +1997,6 @@
     "slug": "archon-systems",
     "category": "Businesses \u203a IT Services",
     "profileUrl": "https://monerica.com/site/archon-systems",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-16T08:19:35Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Catbox",
-    "slug": "catbox",
-    "category": "Non-Profits \u203a Technologies",
-    "profileUrl": "https://monerica.com/site/catbox",
-    "detail": "Removed from directory (was Verified)"
-  },
-  {
-    "timestamp": "2026-12-16T08:19:35Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Devices",
-    "slug": "monero-devices",
-    "category": "Businesses \u203a Monero Merchandise & Hardware",
-    "profileUrl": "https://monerica.com/site/monero-devices",
-    "detail": "Removed from directory (was Admitted)"
-  },
-  {
-    "timestamp": "2026-12-16T08:19:35Z",
-    "type": "REMOVED_LISTING",
-    "severity": "medium",
-    "name": "Monero Observer Lounge",
-    "slug": "monero-observer-lounge",
-    "category": "Communities \u203a Forums",
-    "profileUrl": "https://monerica.com/site/monero-observer-lounge",
     "detail": "Removed from directory (was Admitted)"
   }
 ]
