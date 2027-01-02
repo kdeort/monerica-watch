@@ -3162,8 +3162,8 @@
     "founded": "2025-04-04",
     "description": "Privacy-focused exchange for Monero, Bitcoin, Ethereum & more. Wide pair selection. Fast swaps. 24/7 support.",
     "rating": {
-      "average": 3.7,
-      "reviews": 3
+      "average": 4,
+      "reviews": 4
     },
     "added": "2025-11-24",
     "updated": "2026-12-27"
@@ -4934,7 +4934,7 @@
     "founded": "2026-12-02",
     "description": "Free XMR price chart built only from peer-to-peer markets (Bisq, Haveno, BasicSwap, eigenwallet) with open-offer depth, no exchange data, a no-JS view and a Tor mirror.",
     "added": "2026-12-12",
-    "updated": "2026-12-26"
+    "updated": "2027-01-02"
   },
   "checki2p": {
     "name": "CheckI2P",
@@ -8200,30 +8200,6 @@
       "reviews": 3
     },
     "added": "2025-09-14",
-    "updated": "2026-12-27"
-  },
-  "eunobit": {
-    "name": "Eunobit",
-    "slug": "eunobit",
-    "profileUrl": "https://monerica.com/site/eunobit",
-    "website": "https://eunobit.com",
-    "category": "Exchanges",
-    "subcategory": "Instant Swaps (No Account)",
-    "categoryUrl": "https://monerica.com/exchanges/instant-swaps",
-    "status": "Admitted",
-    "kycPolicy": "Rare KYC",
-    "liquidity": "Third Party",
-    "rates": "Float",
-    "javascript": "Required",
-    "tags": [
-      "Account Not Required",
-      "Affiliate Program",
-      "Email Not Required"
-    ],
-    "country": "PA",
-    "founded": "2026-01-22",
-    "description": "A modern digital asset exchange service focused on security, transparency, and user convenience.",
-    "added": "2026-06-25",
     "updated": "2026-12-27"
   },
   "exc24": {
@@ -17685,8 +17661,8 @@
     "categoryUrl": "https://monerica.com/exchanges/peer-to-peer-exchanges",
     "status": "Admitted",
     "kycPolicy": "Guaranteed No KYC",
-    "liquidity": "Third Party",
-    "javascript": "Required",
+    "liquidity": "Peer-to-Peer",
+    "javascript": "Optional",
     "restrictions": {
       "vpn": "Allowed",
       "tor": "Allowed"
@@ -17698,7 +17674,7 @@
     "founded": "2017-08-20",
     "description": "Open-source peer-to-peer board for buying and selling Monero, Bitcoin and more. Non-custodial with no escrow; trades are arranged in end-to-end encrypted chat.",
     "added": "2026-12-19",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
   },
   "motiv-ngo": {
     "name": "Motiv NGO",
@@ -29080,7 +29056,7 @@
     "founded": "2026-07-12",
     "description": "Uncensored AI chat, coding agent and CLI, API with 524k context, image generation and editing, and an MCP server for developers.",
     "added": "2026-12-12",
-    "updated": "2026-12-26"
+    "updated": "2027-01-02"
   },
   "w3bs3c": {
     "name": "W3BS3C",

@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2027-01-02T04:37:28Z",
+    "type": "REMOVED_LISTING",
+    "severity": "medium",
+    "name": "Eunobit",
+    "slug": "eunobit",
+    "category": "Exchanges \u203a Instant Swaps (No Account)",
+    "profileUrl": "https://monerica.com/site/eunobit",
+    "detail": "Removed from directory (was Admitted)"
+  },
+  {
     "timestamp": "2027-01-01T23:11:05Z",
     "type": "NEW_LISTING",
     "severity": "info",
@@ -1987,16 +1997,6 @@
     "slug": "quiettld",
     "category": "Web Hosting \u203a Domains & DNS",
     "profileUrl": "https://monerica.com/site/quiettld",
-    "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
-  },
-  {
-    "timestamp": "2026-12-16T08:19:35Z",
-    "type": "NEW_LISTING",
-    "severity": "info",
-    "name": "SwapKing",
-    "slug": "swapking",
-    "category": "Exchanges \u203a Instant Swaps (No Account)",
-    "profileUrl": "https://monerica.com/site/swapking",
     "detail": "Added to directory (Status: Admitted, KYC: Guaranteed No KYC)"
   }
 ]

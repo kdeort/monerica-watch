@@ -4,7 +4,13 @@
     <title>Monerica Watch — KYC &amp; Scam Alert Feed</title>
     <link>https://monerica.com</link>
     <description>Automated alerts for status, KYC policy, and scam changes on Monerica.com</description>
-    <lastBuildDate>Fri, 01 Jan 2027 23:11:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:37:28 +0000</lastBuildDate>
+    <item>
+      <title>[REMOVED_LISTING] Eunobit — Removed from directory (was Admitted)</title>
+      <link>https://monerica.com/site/eunobit</link>
+      <description>Category: Exchanges › Instant Swaps (No Account) | Removed from directory (was Admitted)</description>
+      <guid isPermaLink="false">eunobit-REMOVED_LISTING-2027-01-02T04:37:28Z</guid>
+    </item>
     <item>
       <title>[NEW_LISTING] Sky World — Added to directory (Status: Admitted, KYC: Not Stated)</title>
       <link>https://monerica.com/site/sky-world</link>
@@ -238,12 +244,6 @@
       <link>https://monerica.com/site/cryptostamps</link>
       <description>Category: Businesses › Postage &amp; Shipping Services | Status changed: Scam → Questionable</description>
       <guid isPermaLink="false">cryptostamps-STATUS_CHANGE-2026-12-29T22:59:44Z</guid>
-    </item>
-    <item>
-      <title>[KYC_CHANGE] Cryptozilla — KYC policy changed: Guaranteed No KYC → Shotgun KYC</title>
-      <link>https://monerica.com/site/cryptozilla</link>
-      <description>Category: Exchanges › Instant Swaps (No Account) | KYC policy changed: Guaranteed No KYC → Shotgun KYC</description>
-      <guid isPermaLink="false">cryptozilla-KYC_CHANGE-2026-12-29T22:59:44Z</guid>
     </item>
   </channel>
 </rss>
